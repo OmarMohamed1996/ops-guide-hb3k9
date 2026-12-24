@@ -1,0 +1,2398 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0D233A">
+<title>2S | دليل الفرع التدريبي — SOP 2026</title>
+<meta name="description" content="منصة تدريب داخلية لفريق 2S Home Wear: وحدات الـ SOP بالترتيب، فيديو قصير وشرح مكتوب لكل وحدة، بحث سريع وبنك أسئلة بأجوبة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#111111; --ink-2:#3d4450; --muted:#6b7280;
+  --bg:#FBF9F5; --surface:#ffffff; --surface-2:#f4f4f5;
+  --navy:#0D233A; --navy-soft:#1b3a5c; --gold:#F59E0B; --gold-soft:#fff4de;
+  --line:#e7e1d6; --ok:#0f766e; --warn:#b45309; --danger:#b91c1c;
+  --shadow:0 1px 2px rgba(17,17,17,.06), 0 8px 24px -12px rgba(13,35,58,.18);
+  --r:16px; --r-sm:10px;
+  --head-h:56px; --nav-h:64px;
+}
+html[data-theme="dark"]{
+  --ink:#f4f4f5; --ink-2:#cfd3da; --muted:#9aa3af;
+  --bg:#0b0f14; --surface:#121821; --surface-2:#1a222d;
+  --navy:#f4f4f5; --navy-soft:#9fb3c8; --gold:#F59E0B; --gold-soft:#2a2113;
+  --line:#243040; --ok:#34d399; --warn:#fbbf24; --danger:#f87171;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"Cairo",Tahoma,"Segoe UI",Arial,sans-serif;
+  font-size:16px; line-height:1.75;
+  padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom));
+  -webkit-text-size-adjust:100%;
+}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;font-size:inherit;cursor:pointer}
+img{max-width:100%;display:block}
+mark{background:var(--gold-soft);color:inherit;border-radius:4px;padding:0 2px;box-shadow:inset 0 -2px 0 var(--gold)}
+::selection{background:var(--gold);color:#111}
+
+/* ---------- header ---------- */
+header.top{
+  position:sticky;top:0;z-index:40;height:var(--head-h);
+  display:flex;align-items:center;gap:10px;padding:0 14px;
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.brand .mark{
+  width:38px;height:38px;border-radius:10px;background:var(--navy);
+  display:grid;place-items:center;flex:0 0 auto;
+}
+.brand .mark span{font-family:Tahoma,"Segoe UI",Arial,sans-serif;font-weight:700;font-size:18px;color:var(--gold);letter-spacing:0}
+html[data-theme="dark"] .brand .mark{background:#f4f4f5}
+html[data-theme="dark"] .brand .mark span{color:#0D233A}
+.brand .txt{min-width:0}
+.brand .t1{font-weight:800;font-size:15px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand .t2{font-size:11px;color:var(--muted);line-height:1.3;letter-spacing:.4px}
+.icon-btn{
+  width:44px;height:44px;flex:0 0 auto;display:grid;place-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink)
+}
+.icon-btn:active{transform:scale(.96)}
+.icon-btn svg{width:20px;height:20px}
+
+/* ---------- layout ---------- */
+main{max-width:760px;margin:0 auto;padding:0 14px}
+.view{display:none}
+.view.active{display:block}
+.sec-title{display:flex;align-items:baseline;gap:8px;margin:26px 0 10px}
+.sec-title h2{font-size:16px;margin:0;font-weight:800}
+.sec-title .en{font-size:11px;color:var(--muted);letter-spacing:.5px;text-transform:uppercase}
+
+/* ---------- hero ---------- */
+.hero{
+  margin:14px 0 4px;padding:20px 18px 18px;border-radius:20px;color:#fff;
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgba(245,158,11,.35) 0%, rgba(245,158,11,0) 55%),
+    linear-gradient(160deg,#123152 0%, #0D233A 55%, #0a1b2d 100%);
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"2S";position:absolute;left:-6px;bottom:-34px;font-size:120px;font-weight:800;
+  color:rgba(255,255,255,.045);letter-spacing:-6px;pointer-events:none
+}
+.hero .eyebrow{font-size:11px;letter-spacing:1.5px;color:#F5C36B;font-weight:700}
+.hero h1{margin:6px 0 6px;font-size:23px;line-height:1.35;font-weight:800}
+.hero p{margin:0;font-size:13.5px;color:#d7e1ec;line-height:1.7}
+.hero .stats{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:7px 11px;font-size:11.5px;color:#eaf1f8;display:flex;gap:6px;align-items:center
+}
+.stat b{font-size:15px;color:#fff;font-weight:800}
+
+/* ---------- search box ---------- */
+.searchbox{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);
+  border-radius:14px;padding:0 12px;margin:14px 0 6px;box-shadow:var(--shadow)}
+.searchbox svg{width:18px;height:18px;color:var(--muted);flex:0 0 auto}
+.searchbox input{
+  flex:1;border:0;background:transparent;color:var(--ink);font-family:inherit;font-size:15px;
+  padding:13px 0;outline:none;min-width:0
+}
+.searchbox input::placeholder{color:var(--muted)}
+.searchbox .clear{background:none;border:0;color:var(--muted);font-size:20px;line-height:1;padding:8px;display:none}
+.searchbox.has-value .clear{display:block}
+
+/* ---------- progress ---------- */
+.progress-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:14px 16px;margin:14px 0;box-shadow:var(--shadow)}
+.progress-card .row{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-bottom:8px}
+.progress-card .row b{font-weight:800}
+.bar{height:8px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#fbbf24);border-radius:99px;width:0;transition:width .4s}
+
+/* ---------- module cards ---------- */
+.mod-list{display:flex;flex-direction:column;gap:10px}
+.mod{
+  display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);padding:13px 13px 13px 10px;box-shadow:var(--shadow);position:relative
+}
+.mod:active{transform:scale(.995)}
+.mod .num{
+  flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--gold);
+  display:grid;place-items:center;font-weight:800;font-size:17px
+}
+html[data-theme="dark"] .mod .num{background:var(--surface-2);color:var(--gold)}
+.mod .body{flex:1;min-width:0}
+.mod .ar{font-weight:800;font-size:15.5px;line-height:1.45;display:block}
+.mod .en{font-size:11px;color:var(--muted);letter-spacing:.3px;margin-top:1px;display:block}
+.mod .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.chip{font-size:10.5px;border-radius:99px;padding:3px 9px;background:var(--surface-2);color:var(--ink-2);
+  border:1px solid var(--line);white-space:nowrap;font-weight:600}
+.chip.video{background:var(--gold-soft);border-color:#f5d79b;color:#8a5a06}
+html[data-theme="dark"] .chip.video{color:#fbbf24;border-color:#4a3a17}
+.chip.ready{background:#e8f5f1;border-color:#c3e6dd;color:#0f766e}
+html[data-theme="dark"] .chip.ready{background:#10261f;border-color:#1d4a3c;color:#34d399}
+.mod .done-btn{
+  flex:0 0 auto;width:34px;height:34px;border-radius:10px;border:1.5px solid var(--line);
+  background:transparent;display:grid;place-items:center;color:var(--muted);margin-top:2px
+}
+.mod .done-btn svg{width:17px;height:17px;opacity:.18;transition:opacity .15s}
+.mod.is-done .done-btn{background:var(--ok);border-color:var(--ok);color:#fff}
+.mod.is-done .done-btn svg{opacity:1}
+.mod.is-done .ar{color:var(--ink)}
+.mod.is-done .num{background:var(--ok);color:#fff}
+html[data-theme="dark"] .mod.is-done .num{background:#134e4a;color:#fff}
+
+/* ---------- module page ---------- */
+.mod-head{margin:16px 0 12px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);padding:6px 0}
+.back svg{width:16px;height:16px}
+.mod-head .kicker{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);margin-top:4px}
+.mod-head .kicker .dot{width:4px;height:4px;border-radius:99px;background:var(--muted)}
+.mod-head h1{font-size:22px;line-height:1.4;margin:6px 0 2px;font-weight:800}
+.mod-head .en{font-size:12.5px;color:var(--muted);letter-spacing:.4px}
+.mod-head .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;
+  margin:12px 0;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:14.5px;font-weight:800;display:flex;align-items:center;gap:8px}
+.card h3 .ic{width:26px;height:26px;border-radius:8px;background:var(--gold-soft);color:#8a5a06;
+  display:grid;place-items:center;flex:0 0 auto}
+html[data-theme="dark"] .card h3 .ic{color:#fbbf24}
+.card h3 .ic svg{width:15px;height:15px}
+.card p{margin:0;font-size:14px;color:var(--ink-2);line-height:1.85}
+.card .lead{font-size:14.5px;color:var(--ink-2)}
+
+.video-wrap{margin:12px 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow)}
+.video-wrap video{width:100%;display:block;background:#000;max-height:70vh}
+.video-meta{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-size:12px;color:var(--muted);gap:10px}
+.video-meta b{color:var(--ink);font-weight:700}
+.video-empty{padding:18px 16px;display:flex;gap:12px;align-items:flex-start}
+.video-empty .badge{width:40px;height:40px;border-radius:12px;background:var(--surface-2);display:grid;place-items:center;flex:0 0 auto;color:var(--muted)}
+.video-empty .badge svg{width:20px;height:20px}
+.video-label{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);
+  background:var(--surface-2);font-size:13px;font-weight:800;color:var(--ink)}
+.video-label .vnum{width:22px;height:22px;border-radius:7px;background:var(--navy);color:var(--gold);
+  display:grid;place-items:center;font-size:11.5px;font-weight:800;flex:0 0 auto}
+html[data-theme="dark"] .video-label .vnum{background:var(--surface);color:var(--gold)}
+.video-note{padding:10px 14px;border-top:1px solid var(--line)}
+.video-note p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.85}
+.video-note ol.steps{margin:0}
+.video-empty p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.7}
+
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+ol.steps li{position:relative;padding:0 34px 12px 0;font-size:14px;color:var(--ink-2);line-height:1.8;counter-increment:s}
+ol.steps li:last-child{padding-bottom:0}
+ol.steps li::before{
+  content:counter(s);position:absolute;right:0;top:2px;width:24px;height:24px;border-radius:8px;
+  background:var(--navy);color:var(--gold);font-size:12px;font-weight:800;display:grid;place-items:center
+}
+html[data-theme="dark"] ol.steps li::before{background:var(--surface-2)}
+ol.steps li b{color:var(--ink);font-weight:700}
+
+ul.rules,ul.mistakes{margin:0;padding:0;list-style:none}
+ul.rules li,ul.mistakes li{position:relative;padding:0 22px 9px 0;font-size:13.5px;color:var(--ink-2);line-height:1.8}
+ul.rules li:last-child,ul.mistakes li:last-child{padding-bottom:0}
+ul.rules li::before{content:"";position:absolute;right:4px;top:10px;width:7px;height:7px;border-radius:2px;background:var(--gold)}
+ul.mistakes li::before{content:"×";position:absolute;right:2px;top:-1px;color:var(--danger);font-weight:800;font-size:16px}
+.src{font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.src .pg{background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-weight:700;color:var(--ink-2)}
+
+/* accordion */
+.acc{border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;background:var(--surface);margin-bottom:8px}
+.acc+.acc{margin-top:0}
+.acc>button{
+  width:100%;display:flex;gap:10px;align-items:flex-start;text-align:right;background:none;border:0;
+  padding:13px 14px;color:var(--ink);font-weight:700;font-size:14px;line-height:1.65
+}
+.acc>button .q-ic{flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:var(--gold-soft);color:#8a5a06;
+  display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:2px}
+html[data-theme="dark"] .acc>button .q-ic{color:#fbbf24}
+.acc>button .caret{margin-right:auto;flex:0 0 auto;color:var(--muted);transition:transform .2s;margin-top:4px}
+.acc>button .caret svg{width:16px;height:16px}
+.acc.open>button .caret{transform:rotate(180deg)}
+.acc .a{display:none;padding:0 14px 14px 14px;font-size:13.5px;color:var(--ink-2);line-height:1.9}
+.acc.open .a{display:block}
+.acc .a .a-lbl{font-size:11px;color:var(--ok);font-weight:800;letter-spacing:.5px;display:block;margin-bottom:2px}
+.acc .a .mod-link{display:flex;width:fit-content;align-items:center;gap:5px;margin-top:10px;font-size:11.5px;color:var(--navy-soft);
+  background:var(--surface-2);border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-weight:700}
+html[data-theme="dark"] .acc .a .mod-link{color:#9fb3c8}
+
+.pager{display:flex;gap:10px;margin:18px 0 8px}
+.pager a{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:var(--shadow)}
+.pager a .lbl{font-size:10.5px;color:var(--muted);display:block;margin-bottom:2px}
+.pager a .t{font-size:13px;font-weight:700;display:block;line-height:1.4}
+.pager a.next{text-align:left}
+.pager a.disabled{opacity:.4;pointer-events:none}
+
+/* search results */
+.search-head{position:sticky;top:var(--head-h);z-index:30;background:var(--bg);padding:10px 0 8px;margin:0 -14px;padding-right:14px;padding-left:14px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{
+  flex:0 0 auto;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:99px;
+  padding:7px 14px;font-size:12.5px;font-weight:700
+}
+.filters button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+html[data-theme="dark"] .filters button.on{background:var(--gold);color:#111;border-color:var(--gold)}
+.result{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:13px 14px;
+  margin-bottom:9px;box-shadow:var(--shadow)}
+.result .rt{display:flex;gap:6px;align-items:center;margin-bottom:4px}
+.result .kind{font-size:10px;font-weight:800;letter-spacing:.4px;border-radius:6px;padding:2px 7px;background:var(--surface-2);color:var(--ink-2);border:1px solid var(--line)}
+.result .kind.mod{background:var(--gold-soft);border-color:#f5d79b;color:#8a5a06}
+html[data-theme="dark"] .result .kind.mod{color:#fbbf24;border-color:#4a3a17}
+.result .title{font-weight:800;font-size:14.5px;line-height:1.5}
+.result .snip{font-size:12.5px;color:var(--muted);line-height:1.75;margin-top:4px}
+.empty{text-align:center;padding:36px 18px;color:var(--muted);font-size:13.5px}
+.empty .big{font-size:34px;margin-bottom:8px;opacity:.35}
+.count-line{font-size:12px;color:var(--muted);margin:4px 0 10px}
+
+/* bottom nav */
+nav.tabs{
+  position:fixed;bottom:0;left:0;right:0;z-index:50;height:calc(var(--nav-h) + env(safe-area-inset-bottom));
+  padding-bottom:env(safe-area-inset-bottom);
+  display:flex;background:color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter:blur(12px);border-top:1px solid var(--line)
+}
+nav.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  font-size:10.5px;color:var(--muted);font-weight:700;position:relative}
+nav.tabs a svg{width:21px;height:21px}
+nav.tabs a.on{color:var(--gold)}
+html[data-theme="dark"] nav.tabs a.on{color:var(--gold)}
+nav.tabs a.on::before{content:"";position:absolute;top:0;width:28px;height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
+
+/* footer note */
+.foot{margin:22px 0 10px;padding:14px;border-radius:var(--r);background:var(--surface-2);border:1px dashed var(--line);
+  font-size:11.5px;color:var(--muted);line-height:1.8}
+.foot b{color:var(--ink-2)}
+
+/* scenes (module 1 video breakdown) */
+.scenes{display:flex;flex-direction:column;gap:8px}
+.scene{display:flex;gap:10px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 12px}
+.scene .sn{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--surface);border:1px solid var(--line);
+  display:grid;place-items:center;font-size:11.5px;font-weight:800;color:var(--gold)}
+.scene .sd{font-size:13px;color:var(--ink-2);line-height:1.75}
+.scene .sd b{color:var(--ink)}
+
+
+/* ---- card link overlay + done button ---- */
+.mod{position:relative}
+.mod > .mod-link{position:absolute;inset:0;z-index:1;border-radius:var(--r)}
+.mod .body,.mod .num{position:relative;z-index:0}
+.mod .done-btn{position:relative;z-index:2}
+.mod:has(> .mod-link:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+#modDoneBtn.is-on{background:var(--ok)!important;border-color:var(--ok)!important;color:#fff!important}
+.acc{scroll-margin-top:76px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;background:var(--surface-2);padding:1px 5px;border-radius:5px;direction:ltr;display:inline-block}
+
+
+.card.pending{border-color:#f0cf8d;background:linear-gradient(180deg,var(--gold-soft),transparent 70%)}
+.card.pending h3 .ic{background:#fde9c2;color:#8a5a06}
+html[data-theme="dark"] .card.pending{border-color:#5a4519;background:linear-gradient(180deg,rgba(245,158,11,.08),transparent 70%)}
+.card.pending p{color:var(--ink)}
+
+/* ---------- الملف الشخصي على المتصفح ---------- */
+.icon-btn.who{background:var(--navy);border-color:var(--navy);color:var(--gold);font-weight:800;font-size:15px;line-height:1}
+html[data-theme="dark"] .icon-btn.who{background:var(--surface-2);border-color:var(--line);color:var(--gold)}
+.progress-card .row b.pct{font-size:19px;font-weight:800;color:var(--ink)}
+.progress-card .row.sub{font-size:11.5px;color:var(--muted);margin-top:8px;margin-bottom:0}
+.progress-card .row.sub button{background:none;border:0;color:var(--navy-soft);font-weight:700;font-size:11.5px;padding:2px 0;text-decoration:underline}
+html[data-theme="dark"] .progress-card .row.sub button{color:#9fb3c8}
+
+.my-strip{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--surface-2);border:1px solid var(--line);
+  border-radius:var(--r-sm);padding:9px 12px;margin:10px 0 2px;font-size:12px;color:var(--muted)}
+.my-strip b{color:var(--ink);font-weight:800}
+.my-strip .dotsep{width:4px;height:4px;border-radius:99px;background:var(--muted)}
+.my-strip .ok{color:var(--ok);font-weight:800}
+
+/* ---------- الاختبار ---------- */
+.card.quiz{border-color:#cfe7df}
+html[data-theme="dark"] .card.quiz{border-color:#1d4a3c}
+.card.quiz h3 .ic{background:#e8f5f1;color:#0f766e}
+html[data-theme="dark"] .card.quiz h3 .ic{background:#10261f;color:#34d399}
+.quiz-intro{font-size:12.5px!important;color:var(--muted)!important;line-height:1.8!important;margin-bottom:12px!important}
+.quiz-prev{background:var(--surface-2);border:1px dashed var(--line);border-radius:10px;padding:8px 11px;font-size:12px;color:var(--ink-2);margin-bottom:12px;font-weight:700}
+.quiz-prev.ok{color:var(--ok)}
+.qitem{border:1px solid var(--line);border-radius:var(--r-sm);padding:12px;margin-bottom:9px;background:var(--surface)}
+.qitem .qq{display:flex;gap:8px;font-size:13.5px;font-weight:700;line-height:1.7;color:var(--ink)}
+.qitem .qn{flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:11.5px;font-weight:800;margin-top:3px}
+html[data-theme="dark"] .qitem .qn{background:var(--surface-2)}
+.qitem .qtype{font-size:9.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:1px 7px;margin-right:auto;flex:0 0 auto;align-self:flex-start;margin-top:5px;white-space:nowrap}
+.qopts{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.qopt{display:flex;align-items:center;gap:9px;text-align:right;background:var(--surface-2);border:1px solid var(--line);
+  border-radius:10px;padding:9px 11px;font-size:13px;color:var(--ink-2);font-weight:600;line-height:1.6;font-family:inherit}
+.qopt .mk{flex:0 0 auto;width:18px;height:18px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);
+  display:grid;place-items:center;font-size:11px;font-weight:800;color:var(--muted)}
+.qitem.answered .qopt{pointer-events:none}
+.qopt.ok{background:#e8f5f1;border-color:#9fd6c7;color:#0f766e}
+html[data-theme="dark"] .qopt.ok{background:#10261f;border-color:#1d4a3c;color:#34d399}
+.qopt.bad{background:#fdeaea;border-color:#f0c2c2;color:#b91c1c}
+html[data-theme="dark"] .qopt.bad{background:#2a1414;border-color:#5a2222;color:#f87171}
+.qopt.ok .mk,.qopt.bad .mk{border-color:currentColor}
+.qfb{display:none;margin-top:9px;font-size:12.5px;line-height:1.8;border-radius:9px;padding:9px 11px;font-weight:600}
+.qitem.answered .qfb{display:block}
+.qfb.good{background:#e8f5f1;color:#0f766e}
+html[data-theme="dark"] .qfb.good{background:#10261f;color:#34d399}
+.qfb.bad{background:#fdeaea;color:#b91c1c}
+html[data-theme="dark"] .qfb.bad{background:#2a1414;color:#f87171}
+.qfb b{font-weight:800}
+.quiz-result{display:none;margin-top:10px;border-radius:var(--r-sm);padding:12px 14px;font-size:13.5px;font-weight:800;line-height:1.7}
+.quiz-result.show{display:block}
+.quiz-result.pass{background:#e8f5f1;border:1px solid #9fd6c7;color:#0f766e}
+html[data-theme="dark"] .quiz-result.pass{background:#10261f;border-color:#1d4a3c;color:#34d399}
+.quiz-result.fail{background:var(--gold-soft);border:1px solid #f0cf8d;color:#8a5a06}
+html[data-theme="dark"] .quiz-result.fail{border-color:#5a4519;color:#fbbf24}
+.quiz-result span{display:block;font-weight:600;font-size:12px;margin-top:3px;opacity:.9}
+.quiz-actions{display:flex;gap:8px;margin-top:11px;flex-wrap:wrap}
+.btn{background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:11px;padding:9px 15px;font-size:13px;font-weight:700}
+.btn.ghost{background:var(--surface);color:var(--ink-2);border-color:var(--line)}
+html[data-theme="dark"] .btn{background:var(--gold);color:#111;border-color:var(--gold)}
+html[data-theme="dark"] .btn.ghost{background:var(--surface);color:var(--ink-2);border-color:var(--line)}
+
+/* ---------- شيت الملف الشخصي ---------- */
+.sheet-bg{position:fixed;inset:0;background:rgba(10,20,30,.45);z-index:80;display:none;align-items:flex-end;justify-content:center}
+.sheet-bg.open{display:flex}
+.sheet{background:var(--surface);width:100%;max-width:520px;border-radius:20px 20px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 40px rgba(0,0,0,.25);max-height:88vh;overflow:auto}
+.sheet h3{margin:0 0 6px;font-size:16.5px;font-weight:800}
+.sheet p.hint{margin:0 0 12px;font-size:12.5px;color:var(--muted);line-height:1.8}
+.sheet label{display:block;font-size:12px;font-weight:700;color:var(--ink-2);margin:0 0 5px}
+.sheet input[type=text]{width:100%;border:1px solid var(--line);background:var(--surface-2);border-radius:11px;
+  padding:11px 12px;font-family:inherit;font-size:15px;color:var(--ink);outline:none}
+.sheet .acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.sheet .acts .btn{flex:1;min-width:110px}
+.plist{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.pitem{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:11px;padding:9px 11px;
+  background:var(--surface-2);font-size:13px;font-weight:700;color:var(--ink)}
+.pitem .av{width:26px;height:26px;border-radius:99px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:12px;font-weight:800;flex:0 0 auto}
+html[data-theme="dark"] .pitem .av{background:var(--surface);color:var(--gold)}
+.pitem.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.pitem .pv{margin-right:auto;font-size:11px;color:var(--muted);font-weight:800}
+.pitem button{background:none;border:0;color:var(--navy-soft);font-size:11px;font-weight:800;padding:4px;text-decoration:underline;font-family:inherit}
+html[data-theme="dark"] .pitem button{color:#9fb3c8}
+.sheet-note{font-size:11px;color:var(--muted);line-height:1.7;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+
+@media (min-width:720px){
+  body{font-size:16.5px}
+  main{max-width:820px}
+  .hero h1{font-size:28px}
+  .mod-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .mod-head h1{font-size:26px}
+  .video-wrap{max-width:400px;margin:12px auto}
+  nav.tabs{max-width:820px;margin:0 auto;border-radius:16px 16px 0 0;border:1px solid var(--line);border-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark"><span>2S</span></div>
+    <div class="txt">
+      <div class="t1">دليل الفرع التدريبي</div>
+      <div class="t2">2S HOME WEAR · SOP 2026</div>
+    </div>
+  </div>
+  <button class="icon-btn who" id="whoBtn" aria-label="الملف الشخصي والتقدم" title="تقدمي">؟</button>
+  <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+  </button>
+</header>
+
+<main>
+  <!-- ================= HOME ================= -->
+  <section id="view-home" class="view active">
+    <div class="hero">
+      <div class="eyebrow">2S HOME WEAR · STANDARD OPERATING PROCEDURES</div>
+      <h1>كل الـ SOP في مكان واحد.<br>اقرأ، شوف، واسأل.</h1>
+      <p>وحدات مرتبة من أول يوم لآخر بند: فيديو قصير لكل وحدة، وشرح مكتوب تقدر تقرأه في أي وقت، وبنك أسئلة بأجوبة جاهزة.</p>
+      <div class="stats">
+        <div class="stat"><b id="statMods">26</b> وحدة</div>
+        <div class="stat"><b id="statVids">1</b> فيديو جاهز</div>
+        <div class="stat"><b id="statQs">0</b> سؤال وجواب</div>
+      </div>
+    </div>
+
+    <form class="searchbox" id="homeSearchForm" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="homeSearch" type="search" placeholder="دوّر على بند أو خطوة أو سؤال…" aria-label="بحث في المنصة" enterkeyhint="search">
+    </form>
+
+    <div class="progress-card">
+      <div class="row"><span>تقدمك في الدليل — <b id="progName">بدون اسم</b></span><b class="pct" id="progPct">0%</b></div>
+      <div class="bar"><i id="progBar"></i></div>
+      <div class="row sub"><span id="progTxt">0 من 3 فيديو مكتمل</span><button type="button" id="progSwitch">تبديل الاسم</button></div>
+    </div>
+
+    <div id="homeList"></div>
+
+    <div class="foot">
+      <b>المصدر:</b> دليل الفرع الرسمي — Standard Operating Procedures، الإصدار 3 (نوفمبر 2026)، من إعداد Mostafa Nagy واعتماد Mohamed Shehata. كل وحدة مذكور فيها رقم الصفحة في الدليل المطبوع للمراجعة. <br>
+      <b>ملاحظة:</b> المنصة دي مادة تدريب مساعدة. النص الرسمي المعتمد هو الدليل المطبوع، وأي تعارض يُرجَع له.
+    </div>
+  </section>
+
+  <!-- ================= MODULE ================= -->
+  <section id="view-module" class="view"></section>
+
+  <!-- ================= SEARCH ================= -->
+  <section id="view-search" class="view">
+    <div class="search-head">
+      <form class="searchbox has-value" id="searchForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="اكتب كلمة أو سؤال…" aria-label="بحث" enterkeyhint="search" autocomplete="off">
+        <button type="button" class="clear" id="searchClear" aria-label="مسح">×</button>
+      </form>
+      <div class="filters" id="searchFilters">
+        <button data-f="all" class="on">الكل</button>
+        <button data-f="module">الوحدات</button>
+        <button data-f="question">الأسئلة</button>
+      </div>
+    </div>
+    <div class="count-line" id="searchCount"></div>
+    <div id="searchResults"></div>
+  </section>
+
+  <!-- ================= QUESTIONS ================= -->
+  <section id="view-questions" class="view">
+    <div class="search-head">
+      <div class="sec-title" style="margin:4px 0 8px"><h2>بنك الأسئلة</h2><span class="en">Q&amp;A BANK</span></div>
+      <form class="searchbox has-value" id="qForm" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="qInput" type="search" placeholder="دوّر في الأسئلة…" aria-label="بحث في بنك الأسئلة" autocomplete="off">
+        <button type="button" class="clear" id="qClear" aria-label="مسح">×</button>
+      </form>
+      <div class="filters" id="qFilters"></div>
+    </div>
+    <div class="count-line" id="qCount"></div>
+    <div id="qList"></div>
+  </section>
+</main>
+
+<nav class="tabs">
+  <a href="#/" data-tab="home" class="on">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>
+    <span>الرئيسية</span>
+  </a>
+  <a href="#/search" data-tab="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>بحث</span>
+  </a>
+  <a href="#/questions" data-tab="questions">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.6.2-.9.8-.9 1.4v.6"/><circle cx="12" cy="17.2" r=".9" fill="currentColor" stroke="none"/><path d="M4 5.5h16v11H9l-5 4z"/></svg>
+    <span>الأسئلة</span>
+  </a>
+</nav>
+
+<div class="sheet-bg" id="sheetBg"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+
+<script>
+/* ============================================================
+   2S | دليل الفرع التدريبي — بيانات الكورس
+   ------------------------------------------------------------
+   لإضافة وحدة جديدة: ضيف عنصر في modules[] بنفس الشكل،
+   وضيف أسئلتها في questions[] بالـ id بتاع الوحدة.
+   لإضافة فيديو: حط الملف في مجلد videos/ واكتب اسمه في video.
+   ============================================================ */
+const COURSE = {
+  meta: {
+    title: "دليل الفرع التدريبي",
+    edition: "الإصدار 3 — نوفمبر 2026",
+    owner: "2S Home Wear",
+    updated: "24 ديسمبر 2026"
+  },
+
+  sections: [
+    { id: "s1",  no: "1",  ar: "إجراءات فتح الفرع",              en: "Opening Procedures" },
+    { id: "s2",  no: "2",  ar: "التعامل مع النقدية",              en: "Cash Handling" },
+    { id: "s3",  no: "3",  ar: "العمليات اليومية",                en: "Day To Day Operation" },
+    { id: "s4",  no: "4",  ar: "التالف والأطقم الناقصة",          en: "Store Damage & Incomplete Sets" },
+    { id: "s5",  no: "5",  ar: "تحويلات البضائع",                 en: "Transfers" },
+    { id: "s6",  no: "6",  ar: "ريبلنش الفرع",                    en: "Branch Replenish" },
+    { id: "s7",  no: "7",  ar: "الجرد",                           en: "Stock Take" },
+    { id: "s8",  no: "8",  ar: "تعديل السعر",                     en: "Price Override" },
+    { id: "s9",  no: "9",  ar: "الخصومات",                        en: "Discounts" },
+    { id: "s10", no: "10", ar: "العطور",                          en: "Fragrances" }
+  ],
+
+  modules: [
+    {
+      id: "m1", no: 1, sec: "s1",
+      ar: "فتح السيشين", en: "Opening the Session",
+      pages: "3، 11",
+      status: "video",
+      video: "videos/01-opening-session.mp4",
+      poster: "videos/01-opening-session.jpg",
+      len: "39 ثانية",
+      summary: "أول سيشين في اليوم هو أول انطباع عن الفرع. الوحدة دي بتحدد مين يفتح، إيه اللي لازم يكون جاهز قبل مواعيد التداول، وإزاي الكاشير يبدأ السيشين صح على ODOO.",
+      why: "الفرع اللي بيفتح متأخر أو بشخص واحد أو بسيشين مش مسجل فيه الفكة، بيدخل اليوم كله في مشاكل: فروقات كاش، مخالفات أمنية، وعميل بيدخل فرع لسه مش جاهز. الوحدة دي بتقفل الباب ده من أول 15 دقيقة.",
+      steps: [
+        "<b>شخصين على الأقل</b> يفتحوا أو يقفلوا الفرع، والقفل والشيش بيبقوا جاهزين قبل معاد الفتح.",
+        "<b>الفلور وغرف القياس</b> جاهزين لاستقبال العميل قبل مواعيد التداول، والكهرباء على 50% من الفتح لحد التداول.",
+        "<b>الكاش كونتر:</b> كل أجهزة POS شغالة، الكونتر منضف ومرتب، وأكياس التسوق بكل المقاسات تحت الـ POS.",
+        "<b>البضاعة:</b> مبخّرة ومعلقة على الشماعات بالمقاسات الصح، واللوفتات والتكييف شغالين، وشاشة العرض شغالة، وسلات التسوق متاحة للعميل.",
+        "<b>الكاميرات:</b> كل CCTV شغالة وبتسجل قبل فتح الباب.",
+        "<b>الاجتماع الصباحي:</b> بريف سريع مع التيم عن المواعيد والترتيب، ومراجعة الـ grooming والتأكد إن كل واحد لابس اليونيفورم الصح والـ ID.",
+        "<b>الخزنة:</b> محتوى الخزنة مطابق لورقة محتوى الخزنة (safe content sheet).",
+        "<b>السيشين:</b> الكاشير يدخل ببصمته وباسمه على ODOO 19، ويسجل مبلغ الفكة أول اليوم قبل أي عملية بيع.",
+        "<b>فتح أول سيشين:</b> قاعدة الدليل المطبوعة هي فتح أول سيشين بحد أقصى <b>15 دقيقة</b> قبل مواعيد التداول (بند 12). وبعدها مثال تشغيلي من الفرع، مش قاعدة عامة: لو الفرع بيفتح 10:00، تفتح أول سيشين قبل 9:45."
+      ],
+      scenes: [
+        { t: "المشهد الافتتاحي", d: "الوحدة الأولى من دليل الفرع، صفحة 3." },
+        { t: "المشهد 1", d: "التنين على الأقل بيفتحوا الفرع سوا، والقفل والشيش جاهزين قبل معاد الفتح." },
+        { t: "المشهد 2", d: "جهاز الكاشير شغال والكونتر منضف، والفكة والباجات مكانها، وبريف سريع مع التيم عن المواعيد والترتيب." },
+        { t: "المشهد 3", d: "الكاشير يدخل باسمه وبصمته، ويسجل مبلغ الفكة أول اليوم." },
+        { t: "المشهد 4 (مثال تشغيلي)", d: "الفرع يفتح 10:00، فأول سيشين تفتح قبل 9:45. ده مثال على قاعدة الدليل (15 دقيقة قبل مواعيد التداول)، ومش نص الدليل نفسه." }
+      ],
+      rules: [
+        "فتح أو قفل الفرع لازم يكونوا <b>شخصين على الأقل</b> (بند 1).",
+        "<b>قاعدة الدليل المطبوعة:</b> أول سيشين تُفتح بحد أقصى <b>15 دقيقة</b> قبل مواعيد التداول (صفحة 3، بند 12).",
+        "مثال تشغيلي من الفرع، مش قاعدة عامة: الفرع اللي بيفتح 10:00 تفتح أول سيشين قبل 9:45. وباقي الفروع تمشي على 15 دقيقة قبل مواعيد التداول.",
+        "الكهرباء <b>50%</b> من وقت الفتح لحد مواعيد التداول (بند 3).",
+        "كل الكاميرات شغالة وبتسجل، ومحتوى الخزنة مطابق للورقة (بنود <span dir='ltr'>11، 13</span>).",
+        "تسجيل الفكة بداية اليوم مسؤولية الكاشير نفسه ببصمته على ODOO 19 (صفحة 11)."
+      ],
+      mistakes: [
+        "فتح الفرع بشخص واحد، أو فتح الباب قبل مراجعة الكاميرات.",
+        "تشغيل كل الكهرباء واللوفتات قبل مواعيد التداول.",
+        "بدء السيشين بعد مواعيد التداول أو قبل تسجيل مبلغ الفكة.",
+        "بريف صباحي شكلي من غير مراجعة يونيفورم، ID."
+      ],
+      quiz: [
+        { q: "الفرع ينفع يفتح بشخص واحد بس، لو التاني اتأخر.", tf: true, opts: ["صح", "غلط"], a: 1,
+          why: "قاعدة الدليل: فتح أو قفل الفرع لازم شخصين على الأقل (بند 1)." },
+        { q: "قاعدة الدليل المطبوعة لتوقيت أول سيشين؟", opts: ["قبل مواعيد التداول بـ 15 دقيقة", "قبل مواعيد التداول بـ 30 دقيقة", "بعد أول عملية بيع", "مع نهاية الشفت الأول"], a: 0,
+          why: "بند 12، صفحة 3. مثال الفرع اللي بيفتح 10:00 (سيشين قبل 9:45) مثال تشغيلي على القاعدة، مش بديل عنها." },
+        { q: "الكهرباء بتفضل على كام من وقت فتح الفرع لحد مواعيد التداول؟", opts: ["50%", "100%", "25%", "مقفولة خالص"], a: 0,
+          why: "بند 3: الكهرباء 50% من الفتح لحد مواعيد التداول." },
+        { q: "الكاشير ينفع يبدأ البيع قبل ما يسجل مبلغ الفكة.", tf: true, opts: ["صح", "غلط"], a: 1,
+          why: "تسجيل الفكة أول اليوم قبل أي عملية بيع، ومسؤولية الكاشير نفسه ببصمته على ODOO 19 (صفحة 11)." },
+        { q: "إيه اللي لازم يتأكد منه اللي بيفتح قبل ما يفتح الباب؟", opts: ["كل الكاميرات شغالة وبتسجل", "الليدات كلها مفتوحة", "الشاشة بتشغل موسيقى", "اللوفت شغال على أقصى درجة"], a: 0,
+          why: "بند 11: كل CCTV شغالة وبتسجل قبل فتح الباب." }
+      ]
+    },
+    {
+      id: "m2", no: 2, sec: "s2",
+      ar: "إدارة المفاتيح والخزنة", en: "Safe & Key Handling Management",
+      pages: "4",
+      status: "video",
+      video: "videos/02-safe-and-keys.mp4",
+      poster: "videos/02-safe-and-keys.jpg",
+      len: "39 ثانية",
+      summary: "مين معاه أنهي مفتاح، إزاي المفاتيح بتتسلم، وإزاي الخزنة بتتفتح وتتقفل وتتسلم بين الشفتين من غير ثغرات.",
+      why: "المفتاح اللي مش معروف صاحبه هو أول سبب للفقد. مصفوفة مفاتيح معتمدة + تسليم موثق = مسؤولية واضحة على كل مفتاح في الفرع.",
+      scenes: [
+        { t: "الخطوة 1", d: "كل مفتاح ليه صاحبه، والمصفوفة معتمدة من مدير المنطقة، HR: الشاتر، درج الكاش، الخزنة، المخزن، وبوابة الـ RFID." },
+        { t: "الخطوة 2", d: "التسليم بيتسجل في دفتر المفاتيح في وقته، ولو مفتاح ضاع: بلّغ Internal Audit ومدير المنطقة." },
+        { t: "الخطوة 3", d: "الصبح قارن ورقة محتوى الخزنة باللي جواها فعلاً، واتأكد إن الشفت اللي فات وقّع." },
+        { t: "الخطوة 4", d: "الخزنة تتقفل أول ما تخلص اللي جواها، والتسليم بين الشفتين كل يوم." }
+      ],
+      steps: [
+        "التعامل مع المفاتيح يمشي حسب <b>مصفوفة حاملي المفاتيح</b> المعتمدة من Area Manager، HR Manager لكل فرع.",
+        "المصفوفة تغطي كل مفتاح بيتعامل: الخزنة، الشيش، درج الكاش، المخزن الخارجي، باب الطوارئ، بوابة RFID — <b>بأرقام المجموعات الفعلية</b>.",
+        "أي تغيير في المصفوفة يتعدّل ويتعاد إرساله لاعتماد Area Manager، HR Manager، وتفضل محدثة دايمًا.",
+        "تسليم المفاتيح يتم حسب الجدول، وكل تسليم يتسجل في <b>دفتر التسليم</b>.",
+        "مفقود مفتاح: مدير الفرع يبلّغ <b>Internal Audit / LP</b>، Area Manager للإجراء.",
+        "تسليم مؤقت لأي حد: موافقة <b>Area Manager</b> مطلوبة.",
+        "الصبح: الـ duty in-charge يتأكد إن ورقة محتوى الخزنة متوقعة من الشفت الليلي، ويطابق كل بند مع الجرد الفعلي ويوقّع.",
+        "الخزنة تتقفل بعد أي شغل جواها، ومتتسابش مفتوحة أبدًا.",
+        "التسليم بين الشفت الصباحي والليلي يومي وإجباري.",
+        "لو نفس الشخص هو اللي فتح الفرع وهو اللي هيقفله: إيميل لـ <b>Audit Manager</b> يوضح إن تسليم الخزنة بين الشفتين مش حصل، وليه."
+      ],
+      rules: [
+        "مصفوفة المفاتيح لازم تكون معتمدة ومحدثة بأرقام المجموعات (مش وصف عام).",
+        "أي تسليم مؤقت = موافقة Area Manager قبل التسليم.",
+        "الخزنة مقفولة دايمًا بعد الشغل، والتسليم اليومي مسجل.",
+        "حالة نفس الشخص فاتح وقافل = إيميل إجباري لـ Audit Manager."
+      ],
+      mistakes: [
+        "مصفوفة قديمة أو مش محدثة بعد تغيير موظف.",
+        "تسليم مفتاح بدون تسجيل في الدفتر.",
+        "سيب الخزنة مفتوحة وقت الانشغال بالعميل.",
+        "عدم إرسال إيميل الـ handover في حالة نفس الشخص."
+      ],
+      quiz: [
+        { q: "مين اللي بيعتمد مصفوفة حاملي المفاتيح؟", opts: ["Area Manager، HR Manager", "الكاشير ومدير الفرع", "Internal Audit لوحده", "فريق الإدارة"], a: 0,
+          why: "المصفوفة معتمدة من مدير المنطقة، HR Manager لكل فرع، وبتتحدث بأرقام المجموعات الفعلية." },
+        { q: "التسليم المؤقت لمفتاح ينفع من غير موافقة Area Manager.", tf: true, opts: ["صح", "غلط"], a: 1,
+          why: "أي تسليم مؤقت محتاج موافقة Area Manager قبل التسليم." },
+        { q: "لو مفتاح ضاع، مين لازم يتبلّغ؟", opts: ["Internal Audit / LP، Area Manager", "الكاشير اللي كان في الشفت", "المخزن بس", "مفيش حد، يتكتب في الدفتر"], a: 0,
+          why: "مدير الفرع يبلّغ Internal Audit / LP، Area Manager للإجراء." },
+        { q: "الخزنة تنفع تفضل مفتوحة وقت الانشغال بالعميل.", tf: true, opts: ["صح", "غلط"], a: 1,
+          why: "الخزنة تتقفل بعد أي شغل جواها، ومتتسابش مفتوحة أبدًا." },
+        { q: "نفس الشخص فتح الفرع وقفله — إيه الإجراء؟", opts: ["إيميل لـ Audit Manager يوضح إن تسليم الخزنة بين الشفتين مش حصل وليه", "مفيش إجراء لأنه مسموح", "يتكتب في دفتر المفاتيح بس", "يتقال للكاشير يوقّع"], a: 0,
+          why: "الحالة دي بتحتاج إيميل إجباري لـ Audit Manager بالسبب." }
+      ]
+    },
+    {
+      id: "m3", no: 3, sec: "s2",
+      ar: "الصلاحيات", en: "Authorities",
+      pages: "5",
+      status: "video",
+      video: "videos/03-authorities.mp4",
+      poster: "videos/03-authorities.jpg",
+      len: "33 ثانية",
+      summary: "إزاي الصلاحيات بتتوزع على ODOO: حساب الفرع، المدير، المساعد، وفريق الإدارة — وكل صلاحية بتتعمل بالبصمة.",
+      why: "الصلاحية اللي في إيد الشخص الغلط بتتحول لفقد في يوم واحد. النظام هنا بيمنع الكاشير من صلاحيات المدير، وبيمنع المدير من الاعتماد لنفسه.",
+      scenes: [
+        { t: "الخطوة 1", d: "حساب مدير الفرع والمساعد بيتوقف، والصلاحية بتتحول لحساب الفرع." },
+        { t: "الخطوة 2", d: "الدخول بالبصمة، ومفيش حد داخل ببصمة حد تاني." },
+        { t: "الخطوة 3", d: "مدير الفرع: التقييم وباقي الصلاحيات. ومدير الفرع والمساعد: التخطيط، مرتجعات العملاء، Top Achieve، والكاش بوكس." },
+        { t: "الخطوة 4", d: "فريق الإدارة: رضا العميل، الأوردرات، السيشن، فروق الكاشير، الـ over and short، الإيداع البنكي، والكوبونات." }
+      ],
+      steps: [
+        "حسابات مدير الفرع والمساعد بتتعطل على ODOO.",
+        "الصلاحية بتنتقل إلى <b>حساب الفرع</b> على ODOO.",
+        "الصلاحيات كلها بالـ <b>بصمة</b>، وموزعة كالتالي:",
+        "مدير الفرع: Appraisal + كل الصلاحيات الأخرى.",
+        "مدير الفرع والمساعد: Planning، Customer returns، Top Achieve، Cash Box، وباقي الصلاحيات.",
+        "فريق الإدارة: Customer satisfaction، Order، Online order، Sessions، Cashier Differences، Over and short، Cash box، Bank Deposit، Coupons."
+      ],
+      rules: [
+        "Appraisal صلاحية مدير الفرع فقط.",
+        "Customer returns، Planning مش من صلاحيات فريق الإدارة.",
+        "أي صلاحية بتتعمل بالبصمة — مفيش صلاحية بالكلام أو بالكود.",
+        "حسابات المدير والمساعد الشخصية على ODOO معطلة."
+      ],
+      mistakes: [
+        "الكاشير بيعمل عملية بصلاحية مدير من حسابه.",
+        "صلاحية Cash Box أو Customer returns لموظف مش من حقه.",
+        "استخدام حساب شخصي قديم بدل حساب الفرع."
+      ],
+      quiz: [
+        { q: "حساب مدير الفرع الشخصي على ODOO بيفضل شغال زي ما هو.", tf: true, opts: ["صح", "غلط"], a: 1,
+          why: "حساب المدير والمساعد بيتعطلوا، والصلاحية بتتحول لحساب الفرع." },
+        { q: "صلاحية Appraisal لمين؟", opts: ["مدير الفرع", "فريق الإدارة", "المساعد لوحده", "الكاشير"], a: 0,
+          why: "Appraisal من صلاحيات مدير الفرع فقط." },
+        { q: "Customer returns من صلاحيات فريق الإدارة.", tf: true, opts: ["صح", "غلط"], a: 1,
+          why: "Customer returns، Planning لمدير الفرع والمساعد، مش لفريق الإدارة." },
+        { q: "إزاي الصلاحيات بتتعمل على ODOO؟", opts: ["بالبصمة", "بكود بيتبعت على الموبايل", "بكلمة سر مشتركة للفرع", "بموافقة شفهية من المدير"], a: 0,
+          why: "كل الصلاحيات بالبصمة، ومفيش حد داخل ببصمة حد تاني." },
+        { q: "أنهي مجموعة دي لمكتب المدير والمساعد (مش فريق الإدارة)؟", opts: ["Planning، Customer returns، Top Achieve، Cash Box", "Customer satisfaction، Order، Online order", "Bank Deposit، Coupons", "Cashier Differences، Over and short"], a: 0,
+          why: "فريق الإدارة: Customer satisfaction، Order، Online order، Sessions، Cashier Differences، Over and short، Cash box، Bank Deposit، Coupons." }
+      ]
+    },
+    {
+      id: "m4", no: 4, sec: "s2",
+      ar: "الجيفت كارد", en: "Gift Card Process",
+      pages: "6",
+      status: "ready",
+      summary: "إدارة الجيفت كارد على مستوى الفرع: المخزون، الإصدار، الاستخدام، والاستعلام — كلها على ODOO 19.",
+      why: "الجيفت كارد فلوس مدفوعة مقدمًا. لو المخزون مش متتبع أو ورقة المطابقة مش محدثة، الفرق بيظهر في الجرد على حساب الفرع.",
+      steps: [
+        "مدير الفرع يتأكد من وجود رصيد كافي من الجيفت كارد، ويطلب تجديد من المكتب عند الحاجة، ويبعت <b>إيميل تأكيد</b> عند الاستلام.",
+        "تتبع المخزون المستلم من المكتب الرئيسي بشكل صحيح.",
+        "تحديث <b>ورقة مطابقة الجيفت كارد</b> (soft copy) باستمرار.",
+        "الإصدار على ODOO 19: Action ← Gift Card ← Scan وحدد السعر على الكارت.",
+        "الاستخدام على ODOO 19: Action ← Gift Card ← Use a gift card (اسكان الكارت ثم حدد المبلغ).",
+        "الاستعلام: Action ← Gift Card ← Check a gift card."
+      ],
+      rules: [
+        "مفيش حد أدنى أو أقصى لقيمة الشحن.",
+        "الجيفت كارد تنتهي بعد <b>سنة</b>.",
+        "مينفعش تتشحن تاني أو تتعاد للاستخدام (لا reload ولا reuse).",
+        "كل العمليات من ODOO 19 مش من أي نظام تاني."
+      ],
+      mistakes: [
+        "نسيان تحديث ورقة المطابقة بعد الاستلام أو الإصدار.",
+        "محاولة إعادة شحن كارت مستخدم.",
+        "قبول كارت منتهي بدون مراجعة تاريخ الانتهاء."
+      ]
+    },
+    {
+      id: "m5", no: 5, sec: "s2",
+      ar: "نظام QBOON", en: "Gift Card SOP — QBOON System",
+      pages: "7، 8",
+      status: "ready",
+      summary: "كارت QBOON: إصداره، استخدامه كطريقة دفع، استرجاع عملية دفع بها، ومتابعة الرصيد من الفرع.",
+      why: "QBOON بيختلف عن الجيفت كارد في حاجات جوهرية: بيتشحن تاني، والاسترجاع بيتم من خانة exchange مش refund. الخطأ هنا معناه فلوس مش راجعة للعميل صح.",
+      steps: [
+        "مدير الفرع يتأكد من رصيد كافي من كروت QBOON، ويطلب تجديد من المكتب، ويبعت إيميل تأكيد عند الاستلام.",
+        "تتبع المخزون المستلم وتحديث ورقة مطابقة كروت QBOON (soft copy).",
+        "الإصدار على ODOO 19: بحث QBOON من POS ← اسكان الكارت ← إدخال PIN ← إدخال المبلغ ← إتمام العملية.",
+        "الاستخدام: مش مطلوب نفس الموبايل المسجل وقت الإصدار، ويتم كطريقة دفع (redeem).",
+        "الاسترجاع: من خانة <b>exchange</b> مش refund ← إدخال الموبايل المسجل في العملية ← اختيار المنتج وسبب الإرجاع ← بحث QBOON ← اسكان ← PIN ← المبلغ ← إتمام.",
+        "العميل يقدر يشوف الرصيد من <b>qboon.net/balance</b>، والكارت بيتقبل hard أو soft copy.",
+        "الفرع يقدر يتتبع ويشوف رصيد الكارت من بوابة التاجر <b>merchant.qboon.app</b> (بيانات الدخول مع Mr. Mohamad Abdelkader).",
+        "عند إغلاق السيشين أو تغيير الكاشير، مبلغ QBOON بيتسجل <b>أوتوماتيك</b>."
+      ],
+      rules: [
+        "الصلاحية سنة من تاريخ شحن المبلغ، وقابلة للتمديد بموافقة الفريق التقني <b>بإيميل</b>.",
+        "QBOON قابل لإعادة الشحن والاستخدام مرة تانية (عكس الجيفت كارد).",
+        "غير قابل للاسترداد نقدًا أو على الكارت.",
+        "بيتستخدم كطريقة دفع زي الكاش والكارد."
+      ],
+      mistakes: [
+        "استخدام خانة refund بدل exchange في المرتجع.",
+        "نسيان إدخال الموبايل المسجل في العملية الأصلية.",
+        "تسليم كارت بدون PIN واضح للعميل.",
+        "محاولة استرداد قيمة QBOON كاش."
+      ]
+    },
+    {
+      id: "m6", no: 6, sec: "s2",
+      ar: "التحصيل والإيداع البنكي", en: "Collection Banking",
+      pages: "9، 10",
+      status: "ready",
+      summary: "من استلام النقد من السيشينات لحد وصوله للبنك: التجميع، التوثيق، والطرق الأربع للإيداع.",
+      why: "كل جنيه بيمشي من الدرج للبنك لازم يكون متوثق ومتسجل ومصور. الطرق الأربع هنا بتغطي كل حالة، وأي طريق مش من دول معناه فلوس بلا أثر.",
+      steps: [
+        "مدير الفرع / المسؤول يجمع النقد من كل السيشينات مع سلايب الكارد، وكل مستند يترفق بسيشينه.",
+        "النقد يتجمع ويتحفظ في <b>الخزنة</b> جاهز للإيداع، ويتسجل في <b>ورقة محتوى الخزنة</b>.",
+        "الإيداع بطريقة من 4 حسب الحالة:",
+        "أ) <b>شركة تحصيل:</b> هويات المسؤولين، العملية تحت CCTV، تسجيل وقت الوصول والخروج في الإيصال، والاستلام بشنطة الشركة مع قفل السيل تحت الكاميرا.",
+        "ب) <b>موظف 2S:</b> استلام وتوقيع على الفورم، والتسليم تحت CCTV.",
+        "ج) <b>مندوب 2S أو ممثل المحاسبة:</b> تسليم بإيصال كورييه وتوقيع المستلم، وإيميل للمحاسبة بالإيصال لأخذ تأكيد الاستلام.",
+        "د) <b>عملة أجنبية</b> مع مندوب أو ممثل محاسبة: نفس خطوات (ج) بالكامل."
+      ],
+      rules: [
+        "التجميع دايمًا في الخزنة ومسجل في ورقة المحتوى.",
+        "كل إيداع لازم يكون موثق: إيصال، توقيع، وصورة/تسجيل تحت الكاميرا.",
+        "الإيداع بمندوب أو ممثل محاسبة = إيميل للمحاسبة بالإيصال + تأكيد استلام."
+      ],
+      mistakes: [
+        "إيداع نقد مش مسجل في ورقة محتوى الخزنة.",
+        "استلام من شركة تحصيل بدون تسجيل الهويات ووقت الوصول والخروج.",
+        "تسليم لمندوب بدون إيصال كورييه أو بدون تأكيد المحاسبة."
+      ]
+    },
+    {
+      id: "m7", no: 7, sec: "s2",
+      ar: "الفواتير", en: "Billing Process",
+      pages: "11، 12",
+      status: "ready",
+      summary: "إصدار الفاتورة على النظام خطوة بخطوة، والقواعد الصارمة للفواتير اليدوية لما النظام يقع.",
+      why: "الفاتورة هي المستند اللي بيرجع له العميل والفرع والمحاسبة بعد شهرين. رقم موبايل غلط أو سياسة مش موضحة = مشكلة استرجاع ملهاش حل.",
+      steps: [
+        "الكاشير يدخل على ODOO 19 باسمه وبصمته، ويتأكد من <b>الفكة</b> بداية اليوم.",
+        "الكاشير مش مسموح يبقى معاه مفتاح درج الكاش أثناء العمل.",
+        "تفعيل طريقة الدفع الصح، وأي خطأ في العملية يتعمل بموافقة مدير الفرع / المسؤول.",
+        "افتح الفاتورة، اسكان القطع واحدة واحدة، وتأكد من السعر وعدد القطع وربط RFID.",
+        "بلّغ العميل بالإجمالي من شاشة السيشين، وأكد طريقة الدفع: كاش، كارد، جيفت كارد، تقسيط.",
+        "كاش: مراجعة مزدوجة وتأكيد الباقي مع العميل. كارد: اطلب هوية العميل بلطف لو الـ PIN اتلغى. جيفت: راجع تاريخ الانتهاء. تقسيط: اتبع خطوات كل شركة.",
+        "قبل الحفظ: سجّل <b>رقم موبايل العميل</b> الصح على الفاتورة (لازم للاسترجاع أو الاستبدال بعد كده).",
+        "قبل الحفظ: بلّغ العميل بسياسة الاستبدال والاسترجاع."
+      ],
+      rules: [
+        "الفواتير اليدوية: الكتب معتمدة من المحاسبة، وغير المستخدم بيتحفظ في الخزنة.",
+        "الفواتير اليدوية تُستخدم <b>بالترتيب التسلسلي</b>، وبسبب مكتوب وتاريخ على كل فاتورة.",
+        "كل فاتورة يدوية: اسم وموبايل العميل + توقيع المدير/المسؤول + توقيع الكاشير + رقم السيشين.",
+        "كل الكوبي تفضل في الكتاب حتى الفواتير الملغية، وأي شطب أو تعديل بتوقيع المدير.",
+        "الفواتير اليدوية تُدخل على النظام خلال <b>24 ساعة</b>، وتترفق بالفاتورة النظامية ورقمها."
+      ],
+      mistakes: [
+        "حفظ الفاتورة بدون رقم موبايل صحيح.",
+        "عدم توضيح سياسة الاستبدال والاسترجاع للعميل.",
+        "كاشير شايل مفتاح درج الكاش.",
+        "فاتورة يدوية مش مسجلة على النظام خلال 24 ساعة."
+      ]
+    },
+    {
+      id: "m8", no: 8, sec: "s2",
+      ar: "الكاش أوت", en: "Cash Out",
+      pages: "13 – 15",
+      status: "ready",
+      summary: "خروج فلوس من السيشين أو من الإيداع: مين المسؤول، أنهي سقف موافقات، وإزاي العملية تتسجل على ODOO بمرفق.",
+      pending: "سقف موافقات الكاش أوت في الدليل المطبوع فيه تداخل بين بندين: بند 3 بيقول المصاريف أقل من 2000 جنيه موافقة مدير الفرع، وبند 5 بيقول المصاريف أقل من 5000 جنيه موافقة Area Manager. الاتنين موجودين في النص الرسمي، ومفيش نص بيحسم أنهي واحد يسري. البند ده محتاج تأكيد الإدارة قبل ما يتستخدم كقاعدة في الفرع، ولحد ما يجي التأكيد ارجع لـ Area Manager في أي مصروف داخل النطاق المتداخل.",
+      why: "ده أكتر بند بيتسأل عنه في الفرع، وأكتر بند بيتعمل غلط. سقف موافقة غلط = مخالفة إدارية، ومرفق ناقص = مبلغ مش معروف رايح فين.",
+      steps: [
+        "<b>من السيشين:</b> المسؤول (store in-charge) هو الوحيد المخوّل بسحب فلوس من السيشينات، ويتم في الكاش كونتر.",
+        "<b>سقف الموافقات كما ورد في الدليل</b> (فيه تداخل بين بندين، شوف الملاحظة تحت): مصاريف أقل من 2000 جنيه: موافقة مدير الفرع.",
+        "مصاريف 2000 جنيه أو أكثر: <b>موافقة مسبقة</b> من Area Manager.",
+        "مصاريف أقل من 2000 جنيه بس بدون فاتورة: موافقة مسبقة من Area Manager.",
+        "مصاريف أقل من 5000 جنيه: موافقة Area Manager. أكثر من 5000 جنيه: موافقة Regional Retail Manager.",
+        "مصاريف خاصة بقسم معين: موافقة مسبقة من رئيس القسم.",
+        "الخطوات على ODOO: Close register ← Cash in / Cash out ← بصمة المدير ← اختيار cash out ← المبلغ بدون (+/-) ← اختيار السبب وكتابة وصف ← رفع المرفق ← تأكيد، والدرج يفتح أوتوماتيك.",
+        "<b>من الإيداع:</b> مدير الفرع / المسؤول فقط، بموافقة Area أو RR Manager <b>بإيميل</b> حسب المبلغ، والاستلام بـ <b>IOU</b>، مع إبلاغ المحاسبة بإيميل الإيداع.",
+        "<b>تسويات الفواتير (Adjustment):</b> بعد طلب Stock Control بإيميل، الفرع يعمل Cash in بالمبلغ ويرفق الإيميل، ويسجل بيانات الفاتورة كاملة (تاريخ، كود الصنف، الكود الجديد، موظف ستوك كونترول، موبايل العميل).",
+        "لو العميل حاضر: تسليم المبلغ بعد Cash out (-) وإرفاق الفاتورة بعد توقيعه. لو مش هيحضر: Cash out (-) وتحويل بـ <b>InstaPay</b> وإرفاق إيصال التحويل."
+      ],
+      rules: [
+        "الفاتورة الرسمية لازم تحتوي: اسم المحل، العنوان، التليفون، ولوجو أو ختم.",
+        "فاتورة غير رسمية = موافقة حسب السقف المالي.",
+        "فواتير الكهرباء وإيصالات الشحن والإيصالات الإلكترونية من جهات حكومية تُعتبر موافقة، وتُرسل FYI لـ Regional Retail Manager بدون موافقة إضافية.",
+        "مصاريف الصيانة بتمر عن طريق Project Manager حسب عقود الصيانة، وموافقته مطلوبة لو الفرع هو اللي هيدفع."
+      ],
+      mistakes: [
+        "Cash out بدون رفع المرفق على ODOO.",
+        "تجاوز السقف المالي بدون موافقة مكتوبة.",
+        "سحب من الإيداع بدون IOU.",
+        "تسوية فاتورة بدون تسجيل بياناتها كاملة."
+      ]
+    },
+    {
+      id: "m9", no: 9, sec: "s2",
+      ar: "الـ IOU", en: "IOU Process",
+      pages: "16، 17",
+      status: "ready",
+      summary: "سحب مبلغ مؤقت من السيشين قبل ما الفاتورة تكون معروفة: الحدود، المستند، وإقفال الـ IOU على النظام.",
+      why: "الـ IOU هو الفلوس اللي بتخرج قبل ما تعرف بالظبط هتصرف إيه. لو مسجلش ومتقفلش في نفس اليوم، بيبقى عجز في السيشين بلا تفسير.",
+      steps: [
+        "مدير الفرع / المسؤول فقط هم المخوّلين بعملية الـ IOU.",
+        "الحد الأدنى للسحب <b>500 جنيه</b> والحد الأقصى <b>2000 جنيه</b>.",
+        "أقصى مدة للسحب <b>نفس اليوم</b>.",
+        "مستند الـ IOU يكون دفتر (booklet).",
+        "املأ كل البيانات المطلوبة وقت السحب على ODOO.",
+        "صوّر مستند الـ IOU وارفعه على ODOO أثناء عملية السحب.",
+        "لما تجيب الفاتورة: ارفع صورة الفاتورة على ODOO من خلال take money out <b>بمبلغ صفر</b> واكتب سيريال الـ IOU المرتبط.",
+        "لو فيه فلوس باقية من المبلغ المسحوب: Cash in وارفع الفاتورة واكتب سيريال الـ IOU.",
+        "لو المبلغ مش كافي: Cash out بالفرق بنفس السبب واكتب سيريال الـ IOU.",
+        "سحب فلوس لتغيير الفكة: مش محتاج خطوات ODOO، لكن لازم تسجيل <b>تاريخ ووقت</b> رجوع الفلوس.",
+        "سحب من الإيداع: الحد الأدنى والأقصى <b>مش</b> بيتطبقوا."
+      ],
+      rules: [
+        "500 إلى 2000 جنيه، وفي نفس اليوم.",
+        "مدير الفرع / المسؤول فقط.",
+        "إقفال الـ IOU بمبلغ صفر + سيريال المستند.",
+        "تغيير الفكة مسجل بتاريخ ووقت الرجوع."
+      ],
+      mistakes: [
+        "سحب IOU بدون صورة المستند على ODOO.",
+        "إقفال الـ IOU بدون كتابة السيريال.",
+        "ترك المبلغ مفتوح لأكثر من نفس اليوم.",
+        "تطبيق حدود الـ IOU على السحب من الإيداع."
+      ]
+    },
+    {
+      id: "m10", no: 10, sec: "s3",
+      ar: "شكاوى وملاحظات العملاء", en: "Customer Complain & Feedback Management",
+      pages: "18، 19",
+      status: "ready",
+      summary: "إزاي تستقبل شكوى على الفلور، تحوّلها للجهة الصح، وتقفلها في المدة المحددة — وشكاوى الجودة في 7 أيام، والفيدباك في 24 ساعة.",
+      why: "الشكوى اللي بتتحل بسرعة بتتحول لعميل دائم. اللي بتتنسى بتتحول لتقييم سلبي على الفرع وعلى الشركة كلها.",
+      steps: [
+        "المسؤول (store in-charge) هو المسؤول عن التعامل مع شكاوى العملاء على الفلور.",
+        "شكوى خاصة بجودة المنتج: اعتذر للعميل، بلّغه إنها هتتحول لـ Quality Control وهتحل خلال <b>7 أيام</b>.",
+        "فاتورة Quality Control لازم تكون بنفس تاريخ رفع التذكرة.",
+        "أداة الفيدباك معروضة عند الكاش كونتر، ومعاها خطوات الحصول على كوبون <b>5%</b> خصم.",
+        "شكاوى الفيدباك بتتحل من مدير الفرع خلال <b>24 ساعة</b>.",
+        "لو الفيدباك لفرع تاني أو للأونلاين: الفرع يبعت الفيدباك للفرع أو قسم الأونلاين، ويتواصلوا مع العميل خلال 24 ساعة.",
+        "لو الشكوى محتاجة قرار من إدارة أعلى: بلّغ Area Manager، واعتذر للعميل بلطف لحد ما الرد يرجع."
+      ],
+      rules: [
+        "شكوى جودة: 7 أيام من رفع التذكرة.",
+        "فيدباك: 24 ساعة للحل أو التحويل.",
+        "كوبون الفيدباك 5% وبيتعرض عند الكاش كونتر.",
+        "العميل لازم ياخد اعتذار واضح لحد ما الشكوى تقفل."
+      ],
+      mistakes: [
+        "رفع تذكرة جودة بتاريخ مختلف عن تاريخ الشكوى.",
+        "تحويل الشكوى لفرع تاني بدون متابعة الرد.",
+        "سيب العميل من غير اعتذار لحد الرد.",
+        "عدم عرض أداة الفيدباك وخطوات الكوبون."
+      ]
+    },
+    {
+      id: "m11", no: 11, sec: "s3",
+      ar: "المفقودات", en: "Lost & Found",
+      pages: "20، 21",
+      status: "ready",
+      summary: "الفلوس والمقتنيات الثمينة والأغراض الشخصية اللي بتتنسى في الفرع: مكانها، تسجيلها، وتسليمها للعميل.",
+      why: "مفقودات مش مسجلة = مقتنيات ضايعة، وفي حالة الكاش أو الذهب الموضوع مسؤولية قانونية على الفرع.",
+      steps: [
+        "أي حاجة بتتلاقي (كاش، مقتنيات ثمينة، أغراض شخصية) تُسلّم <b>فورًا</b> لإدارة الفرع من الموظف اللي لقيها.",
+        "إدارة الفرع تعمل قيد في <b>دفتر المفقودات</b>.",
+        "المقتنيات الثمينة (موبايل، ذهب، كارت بنكي…): تتخزن في <b>الخزنة</b> مع ملاحظة في ورقة محتوى الخزنة تحت بند المفقودات.",
+        "الكاش: يتحفظ في <b>مظروف منفصل</b> بسجل واضح.",
+        "الأغراض الشخصية العادية (نظارة، زمزمية، لعبة…): مكان منفصل مغطى بالكاميرات مع القيد في الدفتر.",
+        "التسليم للعميل بعد أخذ بياناته: صورة <b>بطاقة الهوية</b> ورقم الموبايل، والتوقيع في دفتر المفقودات.",
+        "العميل يستلم خلال <b>30 يوم</b>. بعد المدة: الثمين والكاش يتبعتوا للمكتب الرئيسي بتتبع وإيميل لقسم المحاسبة.",
+        "المحاسبة تحتفظ بالمفقودات <b>30 يوم</b> إضافية، وبعدها التبرع (للأغراض الشخصية).",
+        "لو العميل رجع بعد المدة: إيميل للمحاسبة بكل بيانات العميل لإعادة إرسال المقتنيات أو الكاش."
+      ],
+      rules: [
+        "تسليم فوري لإدارة الفرع — مفيش حاجة بتفضل مع الموظف.",
+        "الكاش دايمًا في مظروف منفصل، والثمين في الخزنة.",
+        "التسليم بصورة هوية ورقم موبايل وتوقيع في الدفتر.",
+        "30 يوم في الفرع + 30 يوم في المحاسبة."
+      ],
+      mistakes: [
+        "سيب الكاش أو الموبايل في درج الكاشير.",
+        "تسليم مقتنيات بدون هوية العميل.",
+        "عدم تسجيل القيد في دفتر المفقودات.",
+        "إهمال إرسال المفقودات للمكتب بعد 30 يوم."
+      ]
+    },
+    {
+      id: "m12", no: 12, sec: "s3",
+      ar: "الاستبدال والاسترجاع", en: "Exchange and Refund Policy & SOP",
+      pages: "22، 23",
+      status: "ready",
+      summary: "السياسة اللي لازم تكون ظاهرة للعميل، وإجراء الاسترجاع بفاتورة، والحالات الاستثنائية اللي محتاجة موافقة مكتوبة.",
+      why: "ده أكتر بند فيه خلاف مع العميل. السياسة مكتوبة وواضحة = نقاش قصير. استرجاع بطريقة دفع غلط = فرق في السيشين ومشكلة محاسبية.",
+      steps: [
+        "<b>السياسة</b> تكون ظاهرة للعميل أمام الكاش كونتر: استبدال أو استرجاع خلال <b>30 يوم</b> من تاريخ الشراء بفاتورة، الاسترجاع بنفس طريقة الدفع، والقطعة في حالتها الأصلية.",
+        "ممنوع استبدال أو استرجاع: الملابس الداخلية، اللانجيري، المايوهات، العطور، ومستحضرات التجميل.",
+        "القطع المعيبة: استبدال أو استرجاع خلال 30 يوم بعد فحص القسم المختص (Quality Control)، والرد في <b>7 أيام</b> كحد أقصى.",
+        "<b>بفاتورة أصلية:</b> فحص فعلي ومطابقة القطعة مع فاتورة POS من إدارة الفرع أو الكاشير، ووضع hard tag على المرتجع لو مطلوب.",
+        "الاسترجاع بنفس طريقة الدفع: <b>ممنوع</b> استرجاع كاش لعملية مدفوعة بكارد أو أي وسيلة غير نقدية.",
+        "استثناء الاسترجاع كاش لعملية غير نقدية: لازم <b>تأكيد قسم المحاسبة</b>.",
+        "<b>بعد المدة أو بدون فاتورة (WOI):</b> استثناء للعميل ← إيميل لـ Area Manager للموافقة المسبقة.",
+        "استبدال قطعة معيبة بعد المدة: موافقة Quality Control Manager + تأكيد Area Manager <b>بإيميل</b>.",
+        "مرتجع داخل عرض bundle: لازم كل أكواد القطع في إيميل طلب الموافقة من Area Manager.",
+        "تعديل SOH لأي قطعة: تعليمات Stock Control أولًا، ثم تأكيد Area Manager."
+      ],
+      rules: [
+        "30 يوم للاستبدال والاسترجاع بفاتورة، 7 أيام للرد على العيب.",
+        "الاسترجاع بنفس طريقة الدفع — الكاش للكاش فقط.",
+        "كل حالة استثنائية = إيميل وموافقة مكتوبة قبل التنفيذ.",
+        "السياسة معلقة وظاهرة للعميل أمام الكاش كونتر."
+      ],
+      mistakes: [
+        "استرجاع كاش لعملية كارد.",
+        "قبول استرجاع ملابس داخلية أو عطور.",
+        "تنفيذ استثناء قبل وصول موافقة الإيميل.",
+        "تعديل SOH بدون تعليمات Stock Control."
+      ]
+    },
+    {
+      id: "m13", no: 13, sec: "s3",
+      ar: "الحجز", en: "Reservation Process",
+      pages: "24، 25",
+      status: "ready",
+      summary: "حجز القطع داخل الفرع أو من فرع تاني (PCR): المدد، كارت الحجز، وإمتى الحجز بيتلغي.",
+      why: "الحجز غير المسجل بيحوّل قطعة محجوزة لقطعة متباعة بالغلط. والـ PCR اللي مش بيتنفذ في 48 ساعة معناه عميل مستني على الفاضي.",
+      steps: [
+        "<b>حجز من نفس الفرع:</b> يتم عند الكاش كونتر بدون دفعة مقدمًا.",
+        "حجز الموظف لازم بموافقة وتوقيع إدارة الفرع.",
+        "كارت الحجز جزئين: جزء للفرع (تاريخ الحجز وتاريخ انتهائه، اسم العميل، الموبايل، عدد القطع، الفرع، اسم الموظف)، وجزء للعميل (تاريخ الحجز والانتهاء، عدد القطع، الفرع، اسم الموظف).",
+        "مدة الحجز: <b>48 ساعة</b> للقطع بالسعر الكامل، و<b>24 ساعة</b> للقطع المخفضة، من تاريخ الحجز.",
+        "ممنوع الحجز أو التمديد بالتليفون.",
+        "<b>الحجز من فرع تاني (PCR):</b> لازم بيانات عميل صحيحة، والفرع اللي اتبعت له الطلب ينفّذ الـ PCR خلال <b>48 ساعة</b>.",
+        "مدة الحجز بالـ PCR: 48 ساعة من استلام الفرع للـ PCR، والنظام بيبعت SMS للعميل ولمدير الفرع والمساعد.",
+        "لو القطعة المحجوزة بالـ PCR رجعت من عميل تاني: الحجز 48 ساعة من الـ SMS المرسل لمدير الفرع.",
+        "ورقة الـ PCR تتحفظ عند الكاش كونتر."
+      ],
+      rules: [
+        "48 ساعة للسعر الكامل، 24 ساعة للمخفض، 48 ساعة لتنفيذ الـ PCR.",
+        "ممنوع الحجز أو التمديد بالتليفون.",
+        "حجز الموظف بموافقة وتوقيع الإدارة.",
+        "كارت الحجز بجزئين وبيانات كاملة."
+      ],
+      mistakes: [
+        "حجز بالتليفون أو تمديد بدون كارت جديد.",
+        "تأخير إرسال الـ PCR لأكثر من 48 ساعة.",
+        "كارت حجز بدون موبايل العميل.",
+        "حجز قطعة مخفضة 48 ساعة بدل 24."
+      ]
+    },
+    {
+      id: "m14", no: 14, sec: "s3",
+      ar: "النظافة والزي والكاميرات", en: "Hygiene, Staff Uniform & Surveillance",
+      pages: "26 – 29",
+      status: "ready",
+      summary: "المظهر اللي العميل بيشوفه أول ما يدخل: نظافة الفرع، يونيفورم واضح ومحدد بالتفصيل، وكاميرات شغالة ومحدش بيتحكم فيها غير الإدارة.",
+      why: "اليونيفورم هو أول رسالة عن الشركة قبل أي كلمة. والقواعد هنا مفصلة بالممنوع والمقبول، عشان مفيش اجتهاد شخصي في المظهر.",
+      steps: [
+        "<b>النظافة:</b> أعلى مستوى نظافة للعميل والموظف، والمخزن الخلفي نظيف من الكراتين الفاضية (بتمنع الفئران والحشرات)، وتنظيف دوري للمطبخ لو موجود.",
+        "<b>شنطة الإسعافات:</b> متاحة بقائمة قياسية، وفحص تواريخ الصلاحية مسؤولية مدير الفرع أو من ينوب عنه، والحد الأدنى من كل منتج متوفر.",
+        "تجديد منتج في شنطة الإسعافات أو شراء بديل بنفس المواصفات: بموافقة <b>إيميل</b> من Area Manager، والقائمة تتحدث مع كل تغيير وتتحفظ في مكان آمن بالباك روم.",
+        "<b>اليونيفورم:</b> كامل مع <b>كارت الـ ID</b>، ونظيف ومكوي وسليم من غير تلف أو بهتان.",
+        "البنطلون: سادة بالأسود أو الكحلي أو الأزرق الغامق أو الرمادي. السيدات: جيبات كحلي أو أسود أو رمادي، والحجاب سادة أسود أو أبيض أو كحلي غامق.",
+        "<b>ممنوع للرجال:</b> بنطلون مقطع، ضيق جدًا، واسع جدًا، كارجو بجيب جانبي، رياضي أو جوجر، ليقن، وسط منخفض، جينز باهت أو متدرج، بنطلون بشعارات أو رسومات أو سلاسل، وإسورة أو سلسلة أو باند شعر.",
+        "<b>ممنوع للسيدات:</b> جيبات مطبوعة أو برسومات، جيبات قصيرة، إكسسوارات زيادة (خواتم/سلاسل/حلق/أسورة)، بيرسينج، ومكياج زيادة.",
+        "<b>الأحذية:</b> كاجوال أو رياضي سادة بلون واحد وتصميم بسيط. ممنوع مفتوح من الأمام أو الخلف، شبشب أو فلِب فلوب، أحذية شاطئ، ألوان فسفورية، رسومات أو شعارات، وأحذية الجري.",
+        "ممنوع اللبان على الشغل، والأظافر نظيفة ومقصوصة، والتواصل محترم ومهني، وممنوع مكالمات التليفون على صالة البيع.",
+        "<b>الكاميرات:</b> كل CCTV شغالة وبتسجل، وخصوصًا الكاش كونتر والباك ستور وأمام غرف القياس، مع متابعة يومية.",
+        "الحوادث غير العادية (زي حالات السرقة) تُسجل فيديو على كمبيوتر الفرع، وفريق الإدارة فقط هو اللي يراجع الكاميرات ويملك الباسورد."
+      ],
+      rules: [
+        "اليونيفورم + كارت الـ ID إجباري لكل موظف على الشغل.",
+        "قائمة الممنوع في المظهر مفصلة وملزمة — مفيش اجتهاد.",
+        "باسورد الكاميرات ومراجعتها لفريق الإدارة فقط.",
+        "شراء أو تجديد أدوات الإسعافات بإيميل Area Manager."
+      ],
+      mistakes: [
+        "موظف بيشتغل بدون كارت ID أو بيونيفورم غير مكوي.",
+        "بنطلون كارجو أو جينز باهت أو حذاء مفتوح.",
+        "باسورد الكاميرا مع موظف مش من الإدارة.",
+        "سيب كراتين فاضية في الباك ستور."
+      ]
+    },
+    {
+      id: "m15", no: 15, sec: "s3",
+      ar: "الأصول الثابتة", en: "Fixed Assets",
+      pages: "30",
+      status: "ready",
+      summary: "قائمة أصول الفرع، الجرد الدوري عليها، وإجراء التسليم عند تغيير المدير أو غيابه.",
+      why: "بدون سجل أصول معتمد، مفيش طريقة تثبت بيها إيه اللي اشتُري وإيه اللي اتلف أو اختفى. السجل هو الحماية القانونية للفرع والمدير.",
+      steps: [
+        "قائمة أصول الفرع تحتوي الأصول الثابتة المشتراة، وهي الأساس في متابعة أصول الشركة.",
+        "لازم يكون في الفرع <b>تقرير أصول معتمد</b> من Area Manager.",
+        "إدارة الفرع تعمل جرد دوري وتقارن مع التقرير المعتمد، وتسجل كل الفروقات على المستند.",
+        "قسم Audit & LP يعمل جرد للتحقق من الأصول الموجودة فعليًا مقابل السجل.",
+        "أي تغيير (حذف، تلف، إضافة) يتسجل ويتبعت لـ Area Manager للموافقة.",
+        "تسليم الأصول يتم عند تسليم الفرع لمدير جديد، أو لو المدير غاب أكثر من <b>10 أيام</b> يتم التسليم للمساعد."
+      ],
+      rules: [
+        "تقرير أصول معتمد من Area Manager موجود في الفرع.",
+        "كل تغيير في الأصول بموافقة Area Manager.",
+        "غياب أكثر من 10 أيام = تسليم للمساعد."
+      ],
+      mistakes: [
+        "الفرع شغال بدون تقرير أصول معتمد.",
+        "تغيير أو إضافة أصل بدون تسجيل وإرسال للموافقة.",
+        "تسليم الفرع بدون جرد أصول."
+      ]
+    },
+    {
+      id: "m16", no: 16, sec: "s3",
+      ar: "تصريح خروج البضائع RGP", en: "Goods Sent on Returnable & Non-Returnable Gate Pass",
+      pages: "31",
+      status: "ready",
+      summary: "أي حاجة بتخرج من الفرع لازم تصريح: الفيترين الخارجي، التعديل، التنظيف الجاف، التصوير، والتصليح.",
+      why: "البضاعة اللي بتخرج بدون ورقة هي بضاعة مفقودة في الجرد. والـ RGP هو اللي بيرجعها بحساب واضح.",
+      steps: [
+        "عملية الخروج القابلة للإرجاع تنطبق على: بضاعة خرجت لعرض فيترين خارجي (Visual Merchandiser)، بضاعة خرجت للتعديل أو التنظيف الجاف، بضاعة خرجت لقسم الماركتنج للتصوير، وأصول غير تجارية خرجت للتصليح.",
+        "ممنوع أي فرع يخرج أي صنف لأي جهة <b>بدون نموذج RGP</b>.",
+        "عند الاستلام مرة تانية: راجع البيانات والتوقيعات، وأي فرق يتبعت لـ Area Manager.",
+        "الشخص اللي بيستلم لازم يكون <b>مختلف</b> عن الشخص المسؤول عن الخروج."
+      ],
+      rules: [
+        "مفيش خروج بضاعة بدون RGP.",
+        "المستلم غير المسؤول — فصل مسؤولية إجباري.",
+        "أي فرق عند الرجوع يتبعت لـ Area Manager."
+      ],
+      mistakes: [
+        "خروج قطعة للتصوير أو التنظيف بدون RGP.",
+        "نفس الشخص مسؤول ومستلم.",
+        "الرجوع بدون مراجعة التوقيعات."
+      ]
+    },
+    {
+      id: "m17", no: 17, sec: "s3",
+      ar: "التفتيش والإبلاغ عن الحوادث", en: "Inspection & Incident Reporting Management",
+      pages: "32، 33",
+      status: "ready",
+      summary: "تفتيش الموظفين عند الخروج، تفتيش الزبالة، وطريقة الإبلاغ عن الحوادث بالبيانات المطلوبة.",
+      why: "التفتيش اللي بيتعمل بطريقة غلط بيتحول لمشكلة قانونية. والقواعد هنا محددة: إيه اللي مسموح، إيه اللي ممنوع تمامًا، ومين لازم يكون حاضر.",
+      steps: [
+        "<b>تفتيش الموظفين:</b> رجال يفتشوا رجال، ونساء يفتشوا نساء.",
+        "تفتيش عند كل خروج من الفرع، بلطف، مع طلب فتح الشنطة للنظر للمحتوى وتفريغ الجيوب.",
+        "لو فيه شك: اطلب من الموظف نفسه إنه يطلع المحتوى المشتبه فيه من الشنطة.",
+        "التفتيش يكون بحضور <b>شاهد واحد</b> وتحت تغطية <b>CCTV</b>.",
+        "ممنوع تمامًا: التفتيش الجسدي (body frisking)، وإدخال اليد في شنطة أو جيوب أي حد.",
+        "<b>تفتيش الزبالة:</b> الباك ستور نظيف من الكراتين، والمطبخ بيتنظف دوري، والزبالة بتترمي يوميًا.",
+        "المسؤول (store in-charge) هو المسؤول عن تفتيش الزبالة وقت خروجها من الفرع، والتفتيش بحضور موظف 2S.",
+        "العامل (أو اللي بيعمل شغله) يفضي محتوى كيس الزبالة في كيس تاني <b>تحت الكاميرا</b>، والتسجيل في الشيت (تاريخ، وقت، مكان التفتيش).",
+        "<b>الإبلاغ عن الحادث:</b> البيانات الأساسية: الفرع، التاريخ، الوقت، المسؤول وقت الحادث، ونوع الحادث (سرقة، قطع كهرباء، نقص مياه، مشكلة شيش، وجود هارد تاج، أدوات تالفة، شفت ليلي).",
+        "في حالات السرقة والهارد تاج: عدد القطع، كود كل قطعة (SKU)، سعر القطعة، صورة هوية السارق، محضر الاعتراف، وصورة السارق."
+      ],
+      rules: [
+        "شاهد + كاميرا شرط في كل تفتيش.",
+        "ممنوع التفتيش الجسدي أو إدخال اليد في الشنطة/الجيب.",
+        "الزبالة تتفضى تحت الكاميرا بحضور موظف 2S.",
+        "حادثة السرقة أو الهارد تاج بكل مستنداتها وصورها."
+      ],
+      mistakes: [
+        "تفتيش بدون شاهد أو خارج الكاميرا.",
+        "تفتيش جسدي أو إدخال اليد في الشنطة.",
+        "الإبلاغ عن حادثة بدون بيانات أو مستندات.",
+        "تفتيش الزبالة بدون تسجيل تاريخ ووقت ومكان."
+      ]
+    },
+    {
+      id: "m18", no: 18, sec: "s3",
+      ar: "غرف القياس", en: "Fitting Rooms",
+      pages: "34",
+      status: "ready",
+      summary: "تعليمات العميل داخل غرفة القياس، وتعليمات الفرع لمراقبة القطع الداخلة والخارجة.",
+      why: "غرفة القياس هي أكتر نقطة بتحصل فيها محاولات خروج بضاعة بدون دفع. والمراقبة هنا بسيطة: عدّ القطع داخلة وخارجة.",
+      steps: [
+        "تعليمات العميل تكون <b>معلقة وظاهرة</b>: 4 قطع كحد أقصى، ممنوع شنط تسوق، ممنوع أي حاجة بتتلبس مباشرة على الجسم (نظافة)، والعناية بالمقتنيات وعدم تركها بدون مراقبة.",
+        "التنظيف يتم بشكل منتظم.",
+        "الموظفين يفضّوا القطع من غرف القياس بانتظام.",
+        "ممنوع أي موظف يسيب حاجاته في غرفة القياس، وممنوع تخزين ستوك أو non-trading stock فيها.",
+        "لو الموظف محتاج يغير ملابسه: مدير الشفت يفحص الملابس، ويفحص شنطة الموظف قبل دخوله.",
+        "تخصيص موظف في <b>ساعات الذروة</b> لغرف القياس، يراقب عدد القطع الداخلة ويقارنها بالخارجة."
+      ],
+      rules: [
+        "4 قطع كحد أقصى للعميل.",
+        "ممنوع شنط تسوق أو قطع بتتلبس مباشرة على الجسم.",
+        "مراقبة عدد القطع داخلة وخارجة في الذروة.",
+        "فحص ملابس وشنطة الموظف قبل الدخول."
+      ],
+      mistakes: [
+        "غرفة قياس بدون تعليمات معلقة.",
+        "تخزين ستوك في غرفة القياس.",
+        "غياب موظف المراقبة في الذروة.",
+        "موظف بيغير هدومه بدون فحص."
+      ]
+    },
+    {
+      id: "m19", no: 19, sec: "s3",
+      ar: "مرتجع العملاء (SAHLA)", en: "Customer Return — SAHLA App",
+      pages: "35 – 37",
+      status: "ready",
+      summary: "استلام القطع المرتجعة من العميل، معالجتها على تطبيق SAHLA، وإقفال النواقص.",
+      why: "المرتجع اللي مش بيتعالج على SAHLA بيفضل مش موجود في النظام، فيبقى قطعة على الفلور مش في الرصيد. والنواقص اللي مش بتتقفل بتتحول لفقد.",
+      steps: [
+        "<b>المسؤولية:</b> المدير والكاشير اللي عملوا المرتجع أو الاستبدال <b>ممنوع</b> يستلموا القطع من العميل — الاستلام مسؤولية فريق البيع.",
+        "<b>الخطوات على SAHLA:</b> Customer returns ← New Task ← اسكان القطع ← اسكان ID الموظف ← اختيار RFID أو باركود ← Start reading ← اختيار مكان القطعة (على الفلور أو لا) ← Finish Task.",
+        "كل المرتجعات بتتجمع وتتعالج على SAHLA <b>يوميًا</b> بدون تأخير، وجدولة المهام على مدار اليوم حسب ساعات الذروة.",
+        "القطع السليمة القابلة للبيع فقط هي اللي ترجع للفلور، والقطع المعيبة تتعامل حسب إجراء التالف.",
+        "للتحقق من رجوع القطعة بالـ RFID: اضغط على القطعة. ولو محتاج تعيد السكان، اعمل ده <b>قبل</b> Finish Task.",
+        "لو فيه قطع ناقصة: اضغط Finish Task، وهتظهر رسالة، بعدها Send &amp; Finish.",
+        "أي قطع مرتجعة في الفترة بين مهمة وأخرى بتظهر لما تتعمل مهمة جديدة.",
+        "<b>النواقص:</b> مدير الفرع والمساعد مسؤولين عن متابعتها ولهم صلاحية تحديد الأسباب — New (مفيش سبب) أو Closed (فيه سبب).",
+        "الأسباب: Sold Again، Branch Adjustment، Stock Control Adjustment، Bundle Offer، Other — وفي كل سبب تُسجل تفاصيل العملية الجديدة في الملاحظات.",
+        "القطع المرتجعة خلال اليوم تُستلم في <b>نفس اليوم</b>، والنواقص تتقفل خلال <b>24 ساعة</b> من إنشاء المهمة."
+      ],
+      rules: [
+        "الاستلام من العميل لفريق البيع فقط — مش للمدير أو الكاشير اللي عمل المرتجع.",
+        "المعالجة يومية، والنواقص تتقفل خلال 24 ساعة.",
+        "كل سبب نقص لازم يتسجل بتفاصيل العملية في الملاحظات.",
+        "القطع المعيبة مش بترجع للفلور."
+      ],
+      mistakes: [
+        "المدير أو الكاشير بيستلم القطعة بنفسه من العميل.",
+        "ترك المرتجع يوم أو أكتر بدون معالجة على SAHLA.",
+        "إقفال النقص بدون تسجيل السبب والتفاصيل.",
+        "إرجاع قطعة معيبة للفلور."
+      ]
+    },
+    {
+      id: "m20", no: 20, sec: "s4",
+      ar: "التالف والأطقم الناقصة", en: "Store Damage & Incomplete Sets",
+      pages: "38، 39",
+      status: "ready",
+      summary: "مكان القطع التالفة، الليبل، تذكرة الجودة، وإرسالها للمخزن شهريًا — وقرار الأطقم الناقصة.",
+      why: "التالف المخزّن وسط البضاعة السليمة بيتحسب في الجرد كأنه قابل للبيع. الفصل والليبل هو اللي بيمنع الفرق ده.",
+      steps: [
+        "<b>التالف:</b> يتخزن في مكان منفصل في الفرع، وتتكتب تفاصيل القطعة على ليبل مخصص لكل قطعة.",
+        "ليبل التالف يتلصق على كل قطعة، وكل قطعة تُسلّم للكاش كونتر <b>تحت CCTV</b>.",
+        "التالف الوارد من عميل: الفرع يرفع تذكرة لـ Quality Control في <b>نفس يوم</b> الاستلام.",
+        "مرتجعات التالف من العملاء لازم موافقة Quality Control خلال <b>7 أيام</b>.",
+        "التالف يتبعت للمخزن (WH) <b>شهريًا</b>.",
+        "<b>الأطقم الناقصة:</b> بتتحفظ في مكان منفصل، وتتعمل ليها قائمة.",
+        "Stock Controller يراجع ويقارن بين القطع والقائمة، ويبعت إيميل لـ Area Manager، LP & Audit Manager بحالة القطع وإضافتها لنقص الفرع.",
+        "مدير الفرع يبعت إيميل لـ Area Manager، LP & Audit Manager بالقطع وصورها، موضحًا قراره: توزيعها على موظفي الفرع، أو إرسالها للمكتب للتبرع لجمعية."
+      ],
+      rules: [
+        "مكان منفصل + ليبل على كل قطعة تالفة.",
+        "تسليم التالف للكاش كونتر تحت الكاميرا.",
+        "تذكرة جودة في نفس اليوم، وموافقة في 7 أيام، وإرسال شهري للمخزن.",
+        "قرار الأطقم الناقصة بإيميل رسمي بالصور."
+      ],
+      mistakes: [
+        "تالف مخزّن وسط السليم أو بدون ليبل.",
+        "تأخير تذكرة الجودة عن يوم الاستلام.",
+        "إرسال تالف للمخزن بدون جدول شهري.",
+        "التخلص من أطقم ناقصة بدون قرار مكتوب."
+      ]
+    },
+    {
+      id: "m21", no: 21, sec: "s5",
+      ar: "التحويلات", en: "Transfers — Trading & Non-Trading",
+      pages: "40، 41",
+      status: "ready",
+      summary: "استقبال عربيات المخزن، السيل، الفروقات، وتأكيد التحويل على ODOO — وتحويلات الأصول غير التجارية.",
+      why: "الفرق بين اللي في car sheet واللي في العربية هو أول مصدر للنقص في الفرع. والـ 48 ساعة هي المدة اللي بعدها التحويل بيتحول لمشكلة.",
+      steps: [
+        "تحويلات البضاعة من المخزن بتيجي حسب الجدول (لو ممكن)، والاستثناءات حسب احتياج العمل، والنقل بسيارات الشركة أو سيارات إيجار حسب الحاجة.",
+        "عدد التحويلات والقطع من المخزن بيتبعت <b>بإيميل</b> للفروع قبل إرسال العربية، عشان الفرع يجهّز الاستقبال حسب جدول الموظفين وفتح الفرع.",
+        "العربية بتتقفل <b>بسيل من المخزن</b> ويتسجل في car sheet، وموظف الفرع يتأكد من السيل قبل فتح العربية.",
+        "لو فيه اختلاف: الفرع يصوّر السيل والـ car sheet ويبعت إيميل للمخزن، Stock Control، Audit، Area Manager.",
+        "مرتجعات الفروع (تحويلات، PCR، تالف) بترجع للمخزن أو لفرع تاني بسيل ورقمه مكتوب على الـ car sheet.",
+        "موظف الفرع يقارن بين التحويلات في الـ car sheet والاستلام الفعلي، ويستلم الـ car sheet على <b>ODOO</b> بالـ ID بتاعه.",
+        "أي فرق في الاستلام: إيميل للمخزن، Stock Control، Audit، Area Manager.",
+        "تأكيد (validate) التحويل على ODOO خلال <b>48 ساعة</b> من الوصول، والاستثناء بطلب إيميل لـ Area Manager بسبب منطقي وموافقته.",
+        "الـ back orders من عربيات المخزن والتحويلات بين الفروع تتوثق وتُبلّغ للمخزن خلال 48 ساعة من الإرسال + Stock Controller، Area Manager، Audit.",
+        "الـ PCR: الفروع المطلوب منها ترسل القطع تنفّذ خلال 48 ساعة، ولو مش هتتنفذ لازم سبب منطقي مسجل.",
+        "تحويلات merchandise planner على ODOO تتنفذ خلال <b>7 أيام</b>، والاستثناء بموافقة Area Manager."
+      ],
+      rules: [
+        "48 ساعة لتأكيد التحويل على ODOO ولتنفيذ الـ PCR.",
+        "7 أيام لتحويلات merchandise planner.",
+        "العربية بسيل ورقمه على car sheet — مفيش فتح بدون مراجعة السيل.",
+        "أي فرق أو back order بإيميل للمخزن، Stock Control، Audit، Area Manager."
+      ],
+      mistakes: [
+        "فتح العربية قبل مراجعة السيل.",
+        "تأكيد التحويل على ODOO بعد 48 ساعة بدون موافقة.",
+        "استلام بدون مقارنة الـ car sheet بالقطع الفعلية.",
+        "مرتجع لفرع تاني بدون سيل ورقمه."
+      ]
+    },
+    {
+      id: "m22", no: 22, sec: "s6",
+      ar: "ريبلنش الفرع", en: "Branch Replenish",
+      pages: "42",
+      status: "ready",
+      summary: "نقل البضاعة من المخزن للفلور على ODOO: الأنماط، السكان، الحد الأدنى، وشاشة الملخص.",
+      why: "الريبلنش الصح بيمنع حالتين: منتج موجود في المخزن ومش موجود على الفلور، ومنتج على الفلور بكمية أقل من الحد اللي بيبيع.",
+      steps: [
+        "الأنماط: <b>Daily</b> للمنتجات اللي كانت في الفرع قبل كده، و<b>New Arrival</b> للمنتجات اللي وصلت الفرع لأول مرة من عربية أو فرع تاني.",
+        "الفلترة بالكاتيجوري: رجالي، حريمي، بناتي، ولادي، إكسسوار.",
+        "اضغط Scan، اختار <b>Floor</b>، واسكان الفلور كله — وابعد عن المخزن أثناء السكان.",
+        "حدد <b>الحد الأدنى</b> للفلور، وأي منتج تحت الحد هيظهر بالكمية المطلوب ريبلنشها.",
+        "اضغط Find Item، وجيب المنتجات من المخزن واسكانها على الفلور في مكان بعيد عن المخزن، وبعدين Finish.",
+        "شاشة الملخص بتوريك كام قطعة اتنقلت للفلور وكام كانت موجودة أصلًا.",
+        "<b>القطع اللي ماتنقلتش:</b> Sold (اتباعت)، Unknown code (التاج مش مربوط أو مربوط بمنتج غلط ← Tap to see ← Find it ← اربطه بالمنتج الصح)، Not Sold (مرتجعات في الفرع مش RFID).",
+        "أعمدة الشاشة: Floor (الكمية على الفلور)، Stock (كمية المخزن)، Floor + Stock (الإجمالي في الفرع)، Not localized (كمية مش مربوطة أو مربوطة غلط أو تاجها بلا مكان).",
+        "سكان الفلور والمخزن بالكامل بيدي كل تاج مكان في الفرع، وده اللي بيقلل Not localized."
+      ],
+      rules: [
+        "السكان بعيد عن المخزن — شرط لدقة النتيجة.",
+        "الحد الأدنى لكل منتج على الفلور لازم يتحدد.",
+        "Not localized لازم تقل بسكان الفلور والمخزن بالكامل.",
+        "Unknown code يتصلح من Tap to see ← Find it."
+      ],
+      mistakes: [
+        "سكان الفلور وأنت واقف جانب المخزن.",
+        "تشغيل Daily لمنتج جديد أول مرة.",
+        "ترك Unknown code بدون إعادة ربط.",
+        "تجاهل عمود Not localized في الملخص."
+      ]
+    },
+    {
+      id: "m23", no: 23, sec: "s7",
+      ar: "الجرد", en: "Stock Take",
+      pages: "43، 44",
+      status: "ready",
+      summary: "التحضير للجرد قبل يومه، وإجراء الجرد بالمسح والعد اليدوي وتسوية الفروقات.",
+      why: "الجرد بيتقاس بالتحضير مش باليوم نفسه. تحويل في الطريق أو باركود مش شغال أو فاتورة يدوية مش مرفوعة = فرق مش هيتفسر.",
+      steps: [
+        "<b>التحضير:</b> تأكد إن كل الباركودات شغالة، واستبدل الناقص منها.",
+        "خطة الفلور كاملة (توزيع أرقام الرفوف).",
+        "ممنوع إرسال أي تحويلات <b>24 ساعة</b> قبل الجرد.",
+        "حل فروقات النظام (تحويلات، negative on hand، إلخ)، والفواتير اليدوية مرفوعة على النظام.",
+        "فصل التالف والقابل للتصليح وحجوزات العملاء، ووضع رقم رف لكل مجموعة للعد.",
+        "الأطقم الناقصة في مكان منفصل، والتأكد إن كل القطع مربوطة صح بالـ RFID، وتفريغ كل غرف القياس.",
+        "عمل <b>unlink</b> لكل الهارد تاجات اللي مش على منتج.",
+        "<b>الجرد:</b> توزيع مناطق مسح لكل موظف، والمسح لكل رف، وتوزيع مناطق العد اليدوي لكل موظف، والعد اليدوي لكل رف.",
+        "تحديد الفروقات قبل الاعتماد بمقارنة العد اليدوي مع المسح، وتسوية الفروقات بعد العد والمسح.",
+        "أي فرق: إعادة عد الرف وإعادة مسحه عند الحاجة لتصحيح الخطأ.",
+        "ممنوع تحريك أي قطعة بدون علم مسؤول الجرد."
+      ],
+      rules: [
+        "مفيش تحويلات 24 ساعة قبل الجرد.",
+        "كل القطع مربوطة RFID، وكل هارد تاج غير مربوط يتعمل له unlink.",
+        "كل رف بيتعد ويتقاس مرتين لو فيه فرق.",
+        "مفيش تحريك قطع بدون علم مسؤول الجرد."
+      ],
+      mistakes: [
+        "إرسال أو استلام تحويل قريب من الجرد.",
+        "باركود تالف أو مش مربوط أثناء الجرد.",
+        "فواتير يدوية مش مرفوعة على النظام.",
+        "الاعتماد قبل تسوية فروقات العد اليدوي والمسح."
+      ]
+    },
+    {
+      id: "m24", no: 24, sec: "s8",
+      ar: "تعديل السعر", en: "Price Override",
+      pages: "45، 46",
+      status: "ready",
+      summary: "مين يقدر يعدّل السعر، إزاي على ODOO، والحالات السبعة المسموح فيها التعديل.",
+      why: "تعديل السعر هو أكتر ثغرة خصم في الفرع. القاعدة هنا واضحة: موافقة Area Manager بإيميل، ومستخدم المدير فقط — مش الكاشير.",
+      steps: [
+        "كل الفروع تراجع الأسعار بشكل دوري، وتحديث وتنفيذ الأسعار يمشي بنفس الطريقة في كل الفروع.",
+        "تعديل السعر يتم بموافقة <b>Area Manager</b> وإيميل يؤكد الموافقة.",
+        "التعديل على <b>مستخدم المدير فقط</b> — ممنوع على مستخدم الكاشير.",
+        "الخطوات على ODOO: اختار الصنف المطلوب (واحد واحد) ← اضغط خانة Discount أو Price ← بصمة المدير."
+      ],
+      cases: [
+        "قطعة اتباعت بخصم من الأونلاين، والعميل عايز يستبدل مقاس بس داخل فترة الاستبدال، والفرع مش عنده نفس الخصم ← التعديل بنفس النسبة.",
+        "نفس الحالة بس الاستبدال بسبب عيب بعد فترة الاستبدال ← التعديل بنفس النسبة (بيع/استرجاع).",
+        "قطعة اتباعت بخصم من فرع، والعميل عايز يستبدل مقاس داخل فترة الاستبدال بس فترة الخصم خلصت ← بنفس النسبة.",
+        "نفس الحالة بس بسبب عيب بعد فترة الاستبدال وفترة الخصم خلصت ← بنفس النسبة (بيع/استرجاع).",
+        "فرق بين سعر النظام وسعر الليبل وقت الفاتورة، والعميل رفض ياخدها بسعر النظام ← تعديل السعر.",
+        "استرجاع عرض bundle (زي Buy 2 Get 1) بعد فترة الاستبدال ← إدارة الفرع تستخدم manual discount عشان المبلغ يرجع زي المدفوع.",
+        "خلال الاستبدال فقط: لو العملية استخدمت نقاط SHUKRAN ← التعديل بنفس قيمة نقاط SHUKRAN."
+      ],
+      rules: [
+        "موافقة Area Manager بإيميل قبل أي تعديل سعر.",
+        "مستخدم المدير فقط — الكاشير ممنوع.",
+        "التعديل حالة بحالة، مش قاعدة عامة.",
+        "بنفس النسبة أو نفس قيمة النقاط — مش رقم تقديري."
+      ],
+      mistakes: [
+        "تعديل سعر بدون إيميل موافقة.",
+        "كاشير بيعمل تعديل من حسابه.",
+        "تعديل بنسبة مختلفة عن نسبة الخصم الأصلي.",
+        "استخدام التعديل في حالة مش من الحالات السبعة."
+      ]
+    },
+    {
+      id: "m25", no: 25, sec: "s9",
+      ar: "الخصومات", en: "Discounts",
+      pages: "47، 48",
+      status: "ready",
+      summary: "خصم الموظف، خصم عيد الميلاد، نقاط SHUKRAN، كوبون السيرفي، وخصم البورد — وإعادة إرسال الكوبون.",
+      why: "كل كوبون في الشركة بيتصرف مرة واحدة وعلى السعر الكامل. لو الموظف مش عارف الفرق بينهم، بيدّي خصم مش من حقه والفرق بيتحسب على الفرع.",
+      steps: [
+        "<b>خصم الموظف:</b> كوبون بيتبعت لكل موظف شهريًا، يُستخدم <b>مرة واحدة</b>، على السعر الكامل فقط، بنسبة <b>10% بحد أقصى 200 جنيه</b>.",
+        "<b>خصم عيد الميلاد:</b> بيتبعت للعميل اللي سجل تاريخ ميلاده في السيرفي، مرة واحدة، وينتهي بعد <b>30 يوم</b> من عيد الميلاد، 10% على السعر الكامل فقط.",
+        "<b>نقاط SHUKRAN:</b> كارت بيتبعت مع كل عملية على موبايل العميل، وكل 1000 جنيه = 1000 نقطة تُستبدل بـ <b>20 جنيه</b>، والكارت بدون تاريخ انتهاء.",
+        "<b>كوبون السيرفي (Cust-Redeem-Discount):</b> لينك السيرفي بيتبعت مع رسالة الفاتورة على واتساب أو SMS، والكوبون للعميل اللي عمل السيرفي، مرة واحدة، وعلى السعر الكامل فقط.",
+        "عند استرجاع قطعة اتباعت بكوبون السيرفي: المدير يختار الكوبون كمان عشان الاسترجاع يبقى بنفس المبلغ.",
+        "<b>خصم البورد:</b> البورد هيحدد المستحقين والنسبة وتاريخ الانتهاء، والخصم على السعر الكامل فقط، وعند الاسترجاع المدير يختار الكوبون كمان.",
+        "<b>إعادة إرسال كوبون</b> (كوبون السيرفي أو عيد الميلاد): المدير أو المساعد فقط من حسابه على ODOO ← Point Of Sale ← Catalog ← Coupons ← Filter ← اختار For Customer وأدخل موبايل العميل ← Apply ← اختار الكوبون الساري فقط ← Action ← Send SMS/WhatsApp.",
+        "مينفعش تعيد إرسال كوبون حالته Expired أو Canceled أو Used."
+      ],
+      rules: [
+        "كل كوبون يُستخدم مرة واحدة وعلى السعر الكامل فقط.",
+        "خصم الموظف 10% بحد أقصى 200 جنيه.",
+        "خصم عيد الميلاد 10% وصالح 30 يوم من عيد الميلاد.",
+        "SHUKRAN: 1000 نقطة = 20 جنيه، وبدون انتهاء.",
+        "إعادة إرسال الكوبون من حساب المدير أو المساعد فقط، وللكوبونات السارية فقط."
+      ],
+      mistakes: [
+        "استخدام كوبون على منتج مخفض.",
+        "استخدام كوبون أكتر من مرة.",
+        "إعادة إرسال كوبون مستخدم أو منتهي.",
+        "استرجاع قطعة بكوبون بدون اختيار الكوبون في عملية الاسترجاع."
+      ]
+    },
+    {
+      id: "m26", no: 26, sec: "s10",
+      ar: "العطور", en: "Fragrances",
+      pages: "49",
+      status: "ready",
+      summary: "مكان العطور، تقفيلها، عينة Try Me، الجرد اليومي، ومتابعة تواريخ الانتهاء.",
+      why: "العطور أغلى بند في أقل مساحة، وسياسة الاستبدال فيها مختلفة (ممنوع). التقفيل والعينة والمتابعة الشهرية هي اللي بتحمي القيمة دي.",
+      steps: [
+        "العطور تكون <b>قريبة من الكاش كونتر</b>.",
+        "كل العطور (فلور وباك ستور) بتتقفل بشريط صغير، ما عدا عينة واحدة من كل نوع على الفلور.",
+        "العطور تتخزن في كراتين مقفولة ومنفصلة عن الملابس.",
+        "الصق كلمة <b>Try Me</b> على واحدة من كل نوع، واعرضها على يمين النوع.",
+        "العرض مستمر لحد ما الـ Try Me توصل <b>3 سم</b>.",
+        "ممنوع فتح Try Me جديدة بدون موافقة Area Manager، والتخلص من الـ Try Me الفاضية بيتم عن طريق Area Manager.",
+        "ممنوع الاستبدال أو الاسترجاع في العطور.",
+        "جرد يومي للقطع المعروضة حسب الـ review log المرسل بالإيميل.",
+        "مراجعة تاريخ الانتهاء <b>شهريًا</b> وإرسال إيميل لـ Area Manager شهريًا.",
+        "العطور اللي هتنتهي بعد شهر تتشال من العرض، وعند إرجاع العطور المنتهية يتم التنسيق مع Area Manager ومدير المخزن."
+      ],
+      rules: [
+        "ممنوع الاستبدال أو الاسترجاع في العطور.",
+        "مفيش فتح Try Me جديدة بدون موافقة Area Manager.",
+        "جرد يومي للعرض ومراجعة شهرية لتواريخ الانتهاء بإيميل.",
+        "عطر هينتهي بعد شهر = يتشال من العرض فورًا."
+      ],
+      mistakes: [
+        "عطور مفتوحة على الفلور بدون شريط.",
+        "قبول استرجاع عطر.",
+        "ترك Try Me أقل من 3 سم على العرض.",
+        "عدم إرسال مراجعة الصلاحية الشهرية."
+      ]
+    }
+  ],
+
+  /* ================= بنك الأسئلة ================= */
+  questions: [
+    { id: "q1",  m: "m1",  q: "الفرع بيفتح الساعة 10:00 — أول سيشين تتفتح إمتى؟", a: "قاعدة الدليل المطبوعة (صفحة 3، بند 12): فتح أول سيشين بحد أقصى 15 دقيقة قبل مواعيد التداول. وبعدها مثال تشغيلي من الفرع، مش نص الدليل: لو الفرع بيفتح 10:00، تفتح أول سيشين قبل 9:45." },
+    { id: "q2",  m: "m1",  q: "كام شخص لازم يفتح الفرع؟", a: "شخصين على الأقل، سواء للفتح أو للقفل." },
+    { id: "q3",  m: "m1",  q: "الكاشير بيسجل مبلغ الفكة إمتى؟", a: "أول اليوم، قبل أي عملية بيع، ببصمته وباسمه على ODOO 19." },
+    { id: "q4",  m: "m1",  q: "الكهرباء بتشتغل بكاملها من أول اليوم؟", a: "لأ. من وقت الفتح لحد مواعيد التداول بنستخدم 50% من الكهرباء، وبعد التداول تشتغل كاملة." },
+    { id: "q5",  m: "m2",  q: "مين يقدر يستلم مفتاح مؤقتًا؟", a: "أي تسليم مؤقت لازم موافقة Area Manager قبل التسليم، وكل تسليم يتسجل في دفتر التسليم." },
+    { id: "q6",  m: "m2",  q: "ضاع مفتاح — أعمل إيه؟", a: "مدير الفرع يبلّغ Internal Audit / LP، Area Manager فورًا للإجراء." },
+    { id: "q7",  m: "m2",  q: "نفس الشخص فتح الفرع وهو اللي هيقفله — فيه إجراء؟", a: "أيوه. لازم إيميل لـ Audit Manager يوضح إن تسليم الخزنة بين الشفتين مش حصل، وسبب كده." },
+    { id: "q8",  m: "m3",  q: "مين له صلاحية Appraisal؟", a: "مدير الفرع فقط. المساعد وفريق الإدارة مش من صلاحياتهم." },
+    { id: "q9",  m: "m3",  q: "حساب المدير الشخصي على ODOO شغال؟", a: "لأ. حسابات مدير الفرع والمساعد بتتعطل، والصلاحية بتنتقل لحساب الفرع، وكل صلاحية بتتعمل بالبصمة." },
+    { id: "q10", m: "m4",  q: "الجيفت كارد صلاحيتها كام؟", a: "سنة من الإصدار، ومينفعش تتشحن تاني أو تتعاد للاستخدام." },
+    { id: "q11", m: "m4",  q: "فيه حد أدنى أو أقصى لقيمة الجيفت كارد؟", a: "لأ، مفيش حد أدنى ولا أقصى لقيمة الشحن." },
+    { id: "q12", m: "m4",  q: "إزاي أستخدم جيفت كارد على ODOO 19؟", a: "Action ← Gift Card ← Use a gift card، اسكان الكارت وحدد المبلغ." },
+    { id: "q13", m: "m5",  q: "QBOON ينفع يتشحن تاني؟", a: "أيوه، QBOON قابل لإعادة الشحن والاستخدام مرة تانية — عكس الجيفت كارد." },
+    { id: "q14", m: "m5",  q: "عميل عايز يرجع عملية دفع بـ QBOON — من أنهي خانة؟", a: "من خانة exchange مش refund، وبعدها الموبايل المسجل في العملية ← المنتج والسبب ← بحث QBOON ← اسكان ← PIN ← المبلغ ← إتمام." },
+    { id: "q15", m: "m5",  q: "QBOON ينفع يتصرف كاش؟", a: "لأ. غير قابل للاسترداد نقدًا أو على الكارت، وبيتستخدم كطريقة دفع بس." },
+    { id: "q16", m: "m5",  q: "العميل يشوف رصيد QBOON منين؟", a: "من qboon.net/balance. والفرع يقدر يتابع الرصيد من بوابة التاجر merchant.qboon.app." },
+    { id: "q17", m: "m6",  q: "إيه المستندات اللي تترفق مع إيداع الكاش؟", a: "كل سيشين بمستنداته (نقد + سلايب الكارد)، والنقد يتسجل في ورقة محتوى الخزنة قبل الإيداع." },
+    { id: "q18", m: "m6",  q: "الإيداع مع مندوب الشركة — إيه المطلوب؟", a: "إيصال كورييه وتوقيع المستلم، وإيميل للمحاسبة بالإيصال لأخذ تأكيد الاستلام. ونفس الشيء مع العملة الأجنبية." },
+    { id: "q19", m: "m7",  q: "لازم أسجل رقم موبايل العميل على الفاتورة؟", a: "أيوه، قبل الحفظ. الرقم هو اللي بيمكّن الاسترجاع أو الاستبدال بعد كده." },
+    { id: "q20", m: "m7",  q: "الفاتورة اليدوية بتدخل على النظام في كام ساعة؟", a: "خلال 24 ساعة من العملية، مع إرفاق الفاتورة النظامية ورقمها كدليل." },
+    { id: "q21", m: "m7",  q: "الكاشير ينفع يبقى معاه مفتاح درج الكاش؟", a: "لأ. الكاشير ممنوع يبقى معاه مفتاح درج الكاش أثناء التعامل مع العملاء." },
+    { id: "q22", m: "m8",  q: "مصروف 1800 جنيه بفاتورة رسمية — مين يعتمده؟", a: "محتاج تأكيد من الإدارة: الدليل فيه نصّين متداخلين. بند 3: المصاريف أقل من 2000 جنيه موافقة مدير الفرع. بند 5: المصاريف أقل من 5000 جنيه موافقة Area Manager. المبلغ ده داخل النطاق المتداخل، فارجع لـ Area Manager قبل التنفيذ لحد ما الإدارة تحدد السقف اللي يسري." },
+    { id: "q23", m: "m8",  q: "مصروف 4000 جنيه من غير فاتورة رسمية — مين يعتمده؟", a: "فاتورة غير رسمية = موافقة مسبقة من Area Manager في كل الأحوال. لكن سقف الموافقات نفسه (<span dir='ltr'>2000، 5000</span> جنيه) فيه تداخل بين بند 3 وبند 5 في الدليل، ومحتاج تأكيد الإدارة، فخد موافقة Area Manager كتابةً قبل التنفيذ." },
+    { id: "q24", m: "m8",  q: "مصروف 6000 جنيه — مين يعتمده؟", a: "حسب الدليل: أكثر من 5000 جنيه موافقة Regional Retail Manager. خد بالك إن سقف الـ 5000 نفسه داخل تداخل بين بندين في الدليل ومحتاج تأكيد الإدارة، فاعتبرها قراءة مؤقتة لحد التأكيد." },
+    { id: "q25", m: "m8",  q: "سحب فلوس من الإيداع — إيه المطلوب؟", a: "مدير الفرع أو المسؤول فقط، بموافقة Area أو RR Manager بإيميل حسب المبلغ، والاستلام بـ IOU، وإبلاغ المحاسبة بإيميل الإيداع." },
+    { id: "q26", m: "m8",  q: "فواتير الكهرباء محتاجة موافقة؟", a: "لأ. فواتير الكهرباء وإيصالات الشحن والإيصالات الإلكترونية من جهات حكومية تُعتبر موافقة، وتُرسل FYI لـ Regional Retail Manager." },
+    { id: "q27", m: "m8",  q: "العميل مش هيحضر يستلم فلوس تسوية الفاتورة — أعمل إيه؟", a: "Cash out (-) وتحويل المبلغ للعميل بـ InstaPay، مع إرفاق إيصال التحويل على ODOO." },
+    { id: "q28", m: "m9",  q: "حدود الـ IOU كام؟", a: "الحد الأدنى 500 جنيه والأقصى 2000 جنيه، ولازم يتقفل في نفس اليوم." },
+    { id: "q29", m: "m9",  q: "جبت فاتورة الـ IOU — إزاي أقفله؟", a: "ارفع صورة الفاتورة على ODOO من خلال take money out بمبلغ صفر، واكتب سيريال الـ IOU المرتبط." },
+    { id: "q30", m: "m9",  q: "سحب فلوس لتغيير الفكة محتاج خطوات ODOO؟", a: "لأ، بس لازم تسجيل تاريخ ووقت رجوع الفلوس." },
+    { id: "q31", m: "m10", q: "شكوى جودة منتج بتتحل في كام يوم؟", a: "7 أيام من رفع التذكرة، وتذكرة Quality Control لازم تكون بنفس تاريخ الشكوى." },
+    { id: "q32", m: "m10", q: "شكاوى الفيدباك بتتحل في كام ساعة؟", a: "24 ساعة. ولو الشكوى لفرع تاني أو للأونلاين، الفرع يبعت الفيدباك والجهة المعنية تتواصل مع العميل في 24 ساعة." },
+    { id: "q33", m: "m10", q: "كوبون الفيدباك كام؟", a: "5% خصم، وأداة الفيدباك وخطوات الحصول على الكوبون معروضة عند الكاش كونتر." },
+    { id: "q34", m: "m11", q: "عميل نسي موبايله في الفرع — بيتحفظ فين؟", a: "في الخزنة، مع ملاحظة في ورقة محتوى الخزنة تحت بند المفقودات، وقيد في دفتر المفقودات." },
+    { id: "q35", m: "m11", q: "الكاش المفقود بيتحفظ إزاي؟", a: "في مظروف منفصل بسجل واضح، وقيد في دفتر المفقودات." },
+    { id: "q36", m: "m11", q: "العميل يستلم مفقوداته في كام يوم؟", a: "خلال 30 يوم. بعد كده المقتنيات الثمينة والكاش تتبعت للمكتب الرئيسي بإيميل للمحاسبة، والمحاسبة تحتفظ 30 يوم إضافية." },
+    { id: "q37", m: "m11", q: "التسليم للعميل محتاج إيه؟", a: "صورة بطاقة الهوية، رقم الموبايل، والتوقيع في دفتر المفقودات." },
+    { id: "q38", m: "m12", q: "مدة الاستبدال والاسترجاع كام؟", a: "30 يوم من تاريخ الشراء بفاتورة، والقطعة في حالتها الأصلية، والاسترجاع بنفس طريقة الدفع." },
+    { id: "q39", m: "m12", q: "إيه الأصناف اللي ممنوع استبدالها أو استرجاعها؟", a: "الملابس الداخلية، اللانجيري، المايوهات، العطور، ومستحضرات التجميل." },
+    { id: "q40", m: "m12", q: "العميل دفع بكارد وعايز استرجاع كاش — ينفع؟", a: "لأ. ممنوع استرجاع كاش لعملية غير نقدية. الاستثناء محتاج تأكيد قسم المحاسبة." },
+    { id: "q41", m: "m12", q: "عميل عايز استبدال بعد انتهاء المدة — إيه المطلوب؟", a: "إيميل لـ Area Manager للموافقة المسبقة (حالة WOI / بدون فاتورة). ولو القطعة معيبة: موافقة Quality Control Manager + تأكيد Area Manager بإيميل." },
+    { id: "q42", m: "m12", q: "مرتجع داخل عرض bundle — إيه المطلوب؟", a: "إيميل لـ Area Manager فيه كل أكواد القطع في العرض لطلب الموافقة." },
+    { id: "q43", m: "m13", q: "مدة الحجز كام ساعة؟", a: "48 ساعة للقطع بالسعر الكامل، 24 ساعة للقطع المخفضة، من تاريخ الحجز." },
+    { id: "q44", m: "m13", q: "ينفع أحجز بالتليفون؟", a: "لأ. ممنوع الحجز أو التمديد بالتليفون، الحجز عند الكاش كونتر وبكارت حجز بجزئين." },
+    { id: "q45", m: "m13", q: "فرع طلب مني قطعة PCR — أنفذها في كام ساعة؟", a: "خلال 48 ساعة من استلام الطلب. ومدة الحجز 48 ساعة من استلام الفرع للـ PCR." },
+    { id: "q46", m: "m14", q: "إيه المسموح في البنطلون؟", a: "سادة بالأسود أو الكحلي أو الأزرق الغامق أو الرمادي. ممنوع كارجو، جوجر، ليقن، وسط منخفض، جينز باهت أو متدرج، وبنطلون بشعارات أو سلاسل." },
+    { id: "q47", m: "m14", q: "إيه المسموح في الحذاء؟", a: "كاجوال أو رياضي سادة بلون واحد وتصميم بسيط. ممنوع مفتوح من الأمام أو الخلف، شبشب، أحذية شاطئ، ألوان فسفورية، رسومات أو شعارات، وأحذية الجري." },
+    { id: "q48", m: "m14", q: "مين له حق مراجعة الكاميرات؟", a: "فريق الإدارة فقط، وهو الوحيد اللي يملك باسورد الكاميرات." },
+    { id: "q49", m: "m14", q: "شراء بديل لمنتج في شنطة الإسعافات — مين يعتمده؟", a: "Area Manager بإيميل رسمي، بشرط إن البديل بنفس مواصفات المنتج." },
+    { id: "q50", m: "m15", q: "المدير غايب أكتر من 10 أيام — الأصول تتسلم لمين؟", a: "للمساعد (deputy store manager) مع تسليم موثق للأصول." },
+    { id: "q51", m: "m15", q: "أصل اتلف أو اتشال — أعمل إيه؟", a: "أسجله على تقرير الأصول المعتمد وأبعته لـ Area Manager للموافقة. أي تغيير لازم موافقة." },
+    { id: "q52", m: "m16", q: "بضاعة خارجة للتصوير — محتاجة تصريح؟", a: "أيوه. ممنوع خروج أي صنف لأي جهة بدون نموذج RGP، والمستلم لازم يكون غير المسؤول." },
+    { id: "q53", m: "m17", q: "التفتيش مسموح فيه إيه وممنوع إيه؟", a: "مسموح: فتح الشنطة للنظر وتفريغ الجيوب بلطف، والموظف نفسه يطلع المحتوى المشتبه فيه. ممنوع: التفتيش الجسدي وإدخال اليد في الشنطة أو الجيوب. ولازم شاهد + CCTV." },
+    { id: "q54", m: "m17", q: "حادثة سرقة — إيه البيانات المطلوبة في البلاغ؟", a: "الفرع، التاريخ، الوقت، المسؤول وقت الحادث، ونوع الحادث. وفي حالات السرقة والهارد تاج: عدد القطع، كود SKU، السعر، صورة هوية السارق، محضر الاعتراف، وصورة السارق." },
+    { id: "q55", m: "m18", q: "العميل يدخل غرفة القياس بكام قطعة؟", a: "4 قطع كحد أقصى، وممنوع شنط تسوق، وممنوع أي حاجة بتتلبس مباشرة على الجسم." },
+    { id: "q56", m: "m18", q: "مين يراقب غرف القياس في الذروة؟", a: "موظف مخصص في ساعات الذروة، يعدّ القطع الداخلة ويقارنها بالخارجة." },
+    { id: "q57", m: "m19", q: "مين يستلم القطعة المرتجعة من العميل؟", a: "فريق البيع. المدير أو الكاشير اللي عملوا المرتجع أو الاستبدال ممنوع يستلموها — والنظام بيطلع error لو حاولوا." },
+    { id: "q58", m: "m19", q: "خطوات المرتجع على SAHLA؟", a: "Customer returns ← New Task ← اسكان القطع ← اسكان ID الموظف ← RFID أو باركود ← Start reading ← اختيار المكان ← Finish Task." },
+    { id: "q59", m: "m19", q: "فيه قطع ناقصة في المهمة — أعمل إيه؟", a: "اضغط Finish Task، هتظهر رسالة، وبعدها Send &amp; Finish. والنواقص تتقفل خلال 24 ساعة بتحديد السبب." },
+    { id: "q60", m: "m19", q: "إيه أسباب إقفال النواقص؟", a: "Sold Again، Branch Adjustment، Stock Control Adjustment، Bundle Offer، Other — وكل سبب بتتسجل فيه تفاصيل العملية الجديدة في الملاحظات." },
+    { id: "q61", m: "m20", q: "التالف بيتخزن فين؟", a: "في مكان منفصل، وبتتكتب تفاصيل كل قطعة على ليبل مخصص وليبل التالف يتلصق على القطعة، والتسليم للكاش كونتر تحت CCTV." },
+    { id: "q62", m: "m20", q: "تالف وارد من عميل — إمتى أرفع تذكرة الجودة؟", a: "نفس يوم الاستلام. والموافقة من Quality Control خلال 7 أيام، والإرسال للمخزن شهريًا." },
+    { id: "q63", m: "m20", q: "الأطقم الناقصة — مين يقرر مصيرها؟", a: "مدير الفرع يبعت إيميل لـ Area Manager، LP & Audit Manager بالقطع وصورها وقراره: توزيع على موظفي الفرع أو إرسال للمكتب للتبرع." },
+    { id: "q64", m: "m21", q: "استلمت عربية وفيها اختلاف مع الـ car sheet — أعمل إيه؟", a: "صوّر السيل والـ car sheet، وابعت إيميل للمخزن، Stock Control، Audit، Area Manager." },
+    { id: "q65", m: "m21", q: "تأكيد التحويل على ODOO في كام ساعة؟", a: "خلال 48 ساعة من الوصول. والاستثناء بطلب إيميل لـ Area Manager بسبب منطقي وموافقته." },
+    { id: "q66", m: "m21", q: "تحويل merchandise planner — المدة كام؟", a: "7 أيام. والاستثناء بموافقة Area Manager." },
+    { id: "q67", m: "m21", q: "أصول غير تجارية زيادة — تروح فين؟", a: "فرع النحاس، بعد إيميل لـ VM team مع CC لـ Area Manager، RR Manager، WH Manager." },
+    { id: "q68", m: "m22", q: "الفرق بين Daily، New Arrival؟", a: "Daily لمنتج كان في الفرع قبل كده، New Arrival لمنتج وصل الفرع لأول مرة من عربية أو فرع تاني." },
+    { id: "q69", m: "m22", q: "إيه معنى Unknown code؟", a: "التاج مش مربوط أو مربوط بمنتج غلط. اضغط Tap to see ← Find it، واربطه بالمنتج الصح." },
+    { id: "q70", m: "m22", q: "إيه معنى Not localized؟", a: "كمية مش مربوطة، أو مربوطة غلط، أو تاجها بلا مكان. سكان الفلور والمخزن بالكامل بيدي كل تاج مكانه وبيقللها." },
+    { id: "q71", m: "m23", q: "ينفع أرسل تحويل قبل الجرد؟", a: "لأ. ممنوع إرسال أي تحويلات 24 ساعة قبل الجرد." },
+    { id: "q72", m: "m23", q: "إيه تحضيرات الجرد الأساسية؟", a: "باركودات شغالة، خطة فلور بأرقام رفوف، حل فروقات النظام، رفع الفواتير اليدوية، فصل التالف والقابل للتصليح والحجوزات، ربط RFID صحيح، تفريغ غرف القياس، unlink للهارد تاجات غير المربوطة." },
+    { id: "q73", m: "m23", q: "طلع فرق بين العد اليدوي والمسح — أعمل إيه؟", a: "أعيد عد الرف وأعيد مسحه عند الحاجة لتصحيح الخطأ، قبل الاعتماد النهائي." },
+    { id: "q74", m: "m24", q: "مين يقدر يعمل تعديل سعر؟", a: "مستخدم المدير فقط (مش الكاشير)، وبموافقة Area Manager بإيميل قبل التعديل." },
+    { id: "q75", m: "m24", q: "خطوات تعديل السعر على ODOO؟", a: "اختار الصنف واحد واحد ← اضغط خانة Discount أو Price ← بصمة المدير." },
+    { id: "q76", m: "m24", q: "قطعة أونلاين بخصم والعميل عايز يستبدل مقاس — التعديل بكام؟", a: "بنفس نسبة الخصم الأصلي، بشرط إن الفرع مش عنده نفس الخصم (داخل فترة الاستبدال، أو بعدها لو فيه عيب)." },
+    { id: "q77", m: "m25", q: "خصم الموظف كام؟", a: "10% بحد أقصى 200 جنيه، كوبون شهري بيتبعت لكل موظف، يُستخدم مرة واحدة وعلى السعر الكامل فقط." },
+    { id: "q78", m: "m25", q: "خصم عيد الميلاد صالح كام يوم؟", a: "30 يوم من تاريخ عيد الميلاد، 10% على السعر الكامل فقط، ويُستخدم مرة واحدة." },
+    { id: "q79", m: "m25", q: "نقاط SHUKRAN بتتحول لكام؟", a: "كل 1000 جنيه = 1000 نقطة = 20 جنيه، والكارت بدون تاريخ انتهاء." },
+    { id: "q80", m: "m25", q: "العميل مش لاقي كوبونه — إزاي أبعتهوله تاني؟", a: "من حساب المدير أو المساعد فقط: POS ← Catalog ← Coupons ← Filter ← For Customer + الموبايل ← Apply ← كوبون ساري ← Action ← Send SMS/WhatsApp. ممنوع إعادة إرسال كوبون Expired أو Canceled أو Used." },
+    { id: "q81", m: "m25", q: "استرجاع قطعة اتباعت بكوبون سيرفي — إيه المطلوب؟", a: "المدير يختار الكوبون كمان في عملية الاسترجاع، عشان المبلغ يرجع بنفس قيمته. نفس القاعدة لخصم البورد." },
+    { id: "q82", m: "m26", q: "العطور بتتعرض فين؟", a: "قريبة من الكاش كونتر، وكل العطور متقفلة بشريط صغير ما عدا عينة واحدة Try Me من كل نوع." },
+    { id: "q83", m: "m26", q: "الـ Try Me توصل لكام سم وأغيرها؟", a: "3 سم. وممنوع فتح Try Me جديدة بدون موافقة Area Manager، والتخلص من الفاضية عن طريقه." },
+    { id: "q84", m: "m26", q: "ينفع أرجّع عطر؟", a: "لأ. العطور ممنوع استبدالها أو استرجاعها." },
+    { id: "q85", m: "m26", q: "متابعة تواريخ انتهاء العطور — كل إمتى؟", a: "مراجعة شهرية وإيميل شهري لـ Area Manager، وأي عطر هينتهي بعد شهر يتشال من العرض." }
+  ]
+};
+
+</script>
+<script>
+/* ============================================================
+   التطبيق: توجيه، عرض، بحث، بنك أسئلة، تقدم
+   ============================================================ */
+(function () {
+  "use strict";
+
+  var MODS = COURSE.modules;
+  var QS = COURSE.questions;
+  var SECS = COURSE.sections;
+  var byId = {}, secById = {}, qById = {};
+  MODS.forEach(function (m) { byId[m.id] = m; });
+  SECS.forEach(function (s) { secById[s.id] = s; });
+  QS.forEach(function (q) { qById[q.id] = q; });
+  var MOD_INDEX = {};
+  MODS.forEach(function (m, i) { MOD_INDEX[m.id] = i; });
+
+  var LS_THEME = "sop2s.theme.v1";
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* ---------------- helpers ---------------- */
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function stripTags(s) { return String(s).replace(/<[^>]*>/g, " "); }
+  function clean(s) { return stripTags(s).replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim(); }
+
+  function normChar(ch) {
+    var c = ch.charCodeAt(0);
+    if ((c >= 0x064B && c <= 0x0652) || c === 0x0670 || c === 0x0640) return ""; // تشكيل وتطويل
+    if (ch === "أ" || ch === "إ" || ch === "آ" || ch === "ٱ") return "ا";
+    if (ch === "ى") return "ي";
+    if (ch === "ة") return "ه";
+    if (ch === "ؤ") return "و";
+    if (ch === "ئ" || ch === "ی") return "ي";
+    if (ch === "ک") return "ك";
+    return ch.toLowerCase();
+  }
+  function normMap(s) {
+    var out = "", map = [];
+    for (var i = 0; i < s.length; i++) {
+      var n = normChar(s[i]);
+      if (!n) continue;
+      if (!/[\u0621-\u064Aa-z0-9]/.test(n)) { n = " "; }
+      out += n; map.push(i);
+    }
+    return { n: out, map: map };
+  }
+  function norm(s) { return normMap(s).n.replace(/\s+/g, " ").trim(); }
+  function tokens(q) {
+    return norm(q).split(" ").filter(function (t) { return t.length > 0; });
+  }
+  function escReg(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+  function highlight(text, toks) {
+    if (!toks || !toks.length) return esc(text);
+    var nm = normMap(text), n = nm.n;
+    var ranges = [];
+    toks.forEach(function (t) {
+      var re = new RegExp(escReg(t), "g"), m;
+      while ((m = re.exec(n)) !== null) {
+        ranges.push([nm.map[m.index], nm.map[m.index + m[0].length - 1] + 1]);
+        if (m[0].length === 0) break;
+      }
+    });
+    if (!ranges.length) return esc(text);
+    ranges.sort(function (a, b) { return a[0] - b[0]; });
+    var merged = [ranges[0]];
+    for (var i = 1; i < ranges.length; i++) {
+      var last = merged[merged.length - 1];
+      if (ranges[i][0] <= last[1]) last[1] = Math.max(last[1], ranges[i][1]);
+      else merged.push(ranges[i]);
+    }
+    var html = "", pos = 0;
+    merged.forEach(function (r) {
+      html += esc(text.slice(pos, r[0])) + "<mark>" + esc(text.slice(r[0], r[1])) + "</mark>";
+      pos = r[1];
+    });
+    html += esc(text.slice(pos));
+    return html;
+  }
+
+
+  function bestField(fields, toks) {
+    var best = null, bestScore = -1;
+    fields.forEach(function (f) {
+      var n = norm(f.text);
+      var score = 0;
+      toks.forEach(function (t) { if (n.indexOf(t) > -1) score++; });
+      if (score > bestScore) { bestScore = score; best = f; }
+    });
+    return bestScore > 0 ? best : fields[0];
+  }
+
+  function snippet(text, toks) {
+    var plain = clean(text);
+    if (!toks.length) return esc(plain.slice(0, 140));
+    var nm = normMap(plain), n = nm.n, at = -1, hit = "";
+    for (var i = 0; i < toks.length; i++) {
+      at = n.indexOf(toks[i]);
+      if (at > -1) { hit = toks[i]; break; }
+    }
+    if (at < 0) return esc(plain.slice(0, 140));
+    var start = Math.max(0, at - 70), end = Math.min(plain.length, at + 150);
+    var frag = plain.slice(start, end);
+    return (start > 0 ? "… " : "") + highlight(frag, toks) + (end < plain.length ? " …" : "");
+  }
+
+  /* ---------------- index ---------------- */
+  var docs = [];
+  MODS.forEach(function (m) {
+    var parts = [m.ar, m.en, m.summary, m.why, (m.steps || []).join(" "), (m.rules || []).join(" "),
+      (m.mistakes || []).join(" "), (m.cases || []).join(" "), (m.scenes || []).map(function (s) { return s.t + " " + s.d; }).join(" "),
+      videoList(m).map(function (v) { return (v.title || "") + " " + (v.summary || "") + " " + ((v.steps || []).join(" ")); }).join(" "),
+      (QS.filter(function (q) { return q.m === m.id; })).map(function (q) { return q.q + " " + q.a; }).join(" ")];
+    var body = clean(parts.join(" \n "));
+    var fields = [
+      { label: "الخلاصة", text: clean(m.summary) },
+      { label: "ليه الوحدة مهمة", text: clean(m.why) },
+      { label: "خطوات الشغل", text: clean((m.steps || []).join(" ")) },
+      { label: "قواعد وحدود", text: clean((m.rules || []).join(" ")) },
+      { label: "الحالات المسموح بها", text: clean((m.cases || []).join(" ")) },
+      { label: "أخطاء شائعة", text: clean((m.mistakes || []).join(" ")) }
+    ];
+    docs.push({
+      kind: "module", id: m.id, mod: m, url: "#/module/" + m.id,
+      title: m.ar, sub: m.en, body: body, fields: fields,
+      tn: norm(m.ar + " " + m.en), bn: norm(body)
+    });
+  });
+  QS.forEach(function (q) {
+    var m = byId[q.m] || {};
+    var body = clean(q.q + " " + q.a);
+    docs.push({
+      kind: "question", id: q.id, mod: m, q: q, url: "#/module/" + q.m + "?q=" + q.id,
+      title: clean(q.q), sub: m.ar || "", body: body,
+      tn: norm(clean(q.q)), bn: norm(body)
+    });
+  });
+
+  function search(q, filter) {
+    var toks = tokens(q);
+    if (!toks.length) return [];
+    var pool = docs.filter(function (d) {
+      if (filter === "module") return d.kind === "module";
+      if (filter === "question") return d.kind === "question";
+      return true;
+    });
+    function run(requireAll) {
+      var out = [];
+      pool.forEach(function (d) {
+        var hits = 0, inTitle = 0;
+        toks.forEach(function (t) {
+          if (d.tn.indexOf(t) > -1) { hits++; inTitle++; }
+          else if (d.bn.indexOf(t) > -1) { hits++; }
+        });
+        if (requireAll ? hits === toks.length : hits > 0) {
+          out.push({ d: d, score: hits + inTitle * 2.5 + (d.kind === "module" ? 0.4 : 0) });
+        }
+      });
+      return out;
+    }
+    var res = run(true);
+    if (!res.length && toks.length > 1) res = run(false);
+    res.sort(function (a, b) { return b.score - a.score; });
+    return res;
+  }
+
+  /* ---------------- storage: ملف شخصي على المتصفح + تقدم ---------------- */
+  var LS_STORE = "sop2s.store.v2", LS_DONE_OLD = "sop2s.done.v1";
+  var store = null;
+
+  function uid() { return "p" + Date.now().toString(36).slice(-4) + Math.random().toString(36).slice(2, 6); }
+  function freshProg() { return { done: [], quiz: {} }; }
+
+  function loadStore() {
+    var raw = null;
+    try { raw = localStorage.getItem(LS_STORE); } catch (e) {}
+    if (raw) {
+      try {
+        var s = JSON.parse(raw);
+        if (s && s.profiles && s.profiles.length) {
+          if (!s.prog) s.prog = {};
+          if (!s.prog[s.active]) s.prog[s.active] = freshProg();
+          return s;
+        }
+      } catch (e) {}
+    }
+    var id = uid();
+    var st = { active: id, seen: false, profiles: [{ id: id, name: "", ts: Date.now() }], prog: {} };
+    st.prog[id] = freshProg();
+    try {
+      var old = JSON.parse(localStorage.getItem(LS_DONE_OLD) || "[]");
+      if (old && old.length) st.prog[id].done = old.filter(function (x) { return !!byId[x]; });
+    } catch (e) {}
+    return st;
+  }
+  function saveStore() { try { localStorage.setItem(LS_STORE, JSON.stringify(store)); } catch (e) {} }
+  function prog() {
+    if (!store.prog[store.active]) store.prog[store.active] = freshProg();
+    return store.prog[store.active];
+  }
+  function activeProfile() {
+    for (var i = 0; i < store.profiles.length; i++) if (store.profiles[i].id === store.active) return store.profiles[i];
+    return store.profiles[0];
+  }
+  function displayName() { var p = activeProfile(); return (p && p.name) ? p.name : "بدون اسم"; }
+
+  function isDone(id) { return prog().done.indexOf(id) > -1; }
+  function setDoneFlag(id, on) {
+    var p = prog(), i = p.done.indexOf(id);
+    if (on && i < 0) p.done.push(id);
+    if (!on && i > -1) p.done.splice(i, 1);
+    saveStore();
+  }
+  function toggleDone(id) { setDoneFlag(id, !isDone(id)); renderProgress(); syncDoneUI(); }
+  function quizRes(id) { return prog().quiz[id] || null; }
+  function setQuizRes(id, res) { prog().quiz[id] = res; saveStore(); }
+
+  function videoMods() { return MODS.filter(function (m) { return videoList(m).length > 0; }); }
+  function doneCount() { return videoMods().filter(function (m) { return isDone(m.id); }).length; }
+  function progressPct() {
+    var v = videoMods();
+    return v.length ? Math.round((doneCount() / v.length) * 100) : 0;
+  }
+  function profilePct(id) {
+    var v = videoMods();
+    if (!v.length) return 0;
+    var p = store.prog[id] || { done: [] };
+    var d = p.done || [];
+    var n = v.filter(function (m) { return d.indexOf(m.id) > -1; }).length;
+    return Math.round((n / v.length) * 100);
+  }
+
+  function renderProgress() {
+    var v = videoMods(), n = doneCount(), pct = progressPct();
+    var pt = $("#progPct"), pb = $("#progBar"), tx = $("#progTxt"), nm = $("#progName");
+    if (pt) pt.textContent = pct + "%";
+    if (pb) pb.style.width = pct + "%";
+    if (tx) tx.textContent = n + " من " + v.length + " فيديو مكتمل";
+    if (nm) nm.textContent = displayName();
+    var wb = $("#whoBtn");
+    if (wb) {
+      var s = (activeProfile().name || "").trim();
+      wb.textContent = s ? s.charAt(0) : "؟";
+      wb.setAttribute("title", s ? ("تقدم " + s) : "تقدمي");
+    }
+  }
+
+  function syncDoneUI() {
+    $$(".mod").forEach(function (el) {
+      var id = el.getAttribute("data-id");
+      var m = byId[id] || {};
+      var done = isDone(id);
+      el.classList.toggle("is-done", done);
+      var b = $(".done-btn", el);
+      if (b) b.setAttribute("aria-pressed", done ? "true" : "false");
+      var chip = $(".quiz-chip", el);
+      if (chip) {
+        var res = quizRes(id);
+        chip.className = "chip quiz-chip" + (done ? " ready" : "");
+        chip.textContent = done ? "✓ مكتملة" : (res ? ("الاختبار: " + res.score + "/" + res.total) : ("اختبار " + ((m.quiz || []).length) + " أسئلة"));
+      }
+    });
+    var mb = $("#modDoneBtn");
+    if (mb) {
+      var mid = mb.getAttribute("data-id");
+      mb.classList.toggle("is-on", isDone(mid));
+      mb.innerHTML = (isDone(mid) ? "✓ تم القراءة" : "علّم كمقروء");
+    }
+    var qc = $("#modQuizChip");
+    if (qc) {
+      var qid = qc.getAttribute("data-id");
+      if (isDone(qid)) { qc.className = "chip ready"; qc.textContent = "✓ الوحدة مكتملة"; }
+    }
+  }
+
+  /* ---------------- theme ---------------- */
+  function applyTheme(t) {
+    document.documentElement.setAttribute("data-theme", t);
+    try { localStorage.setItem(LS_THEME, t); } catch (e) {}
+  }
+  (function initTheme() {
+    var t = null;
+    try { t = localStorage.getItem(LS_THEME); } catch (e) {}
+    if (!t) t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) ? "dark" : "light";
+    applyTheme(t);
+  })();
+
+  /* ---------------- render: home ---------------- */
+  function modCard(m) {
+    var chips = "";
+    var vids = videoList(m);
+    if (vids.length > 1) chips += '<span class="chip video">فيديو × ' + vids.length + "</span>";
+    else if (vids.length) chips += '<span class="chip video">فيديو ' + esc(m.len || vids[0].len || "") + "</span>";
+    else chips += '<span class="chip">الفيديو قريبًا</span>';
+    if (m.quiz && m.quiz.length) {
+      var res = quizRes(m.id);
+      chips += '<span class="quiz-chip chip' + (isDone(m.id) ? " ready" : "") + '">' +
+        (isDone(m.id) ? "✓ مكتملة" : (res ? ("الاختبار: " + res.score + "/" + res.total) : ("اختبار " + m.quiz.length + " أسئلة"))) + "</span>";
+    }
+    chips += '<span class="chip">صفحة <span dir="ltr">' + esc(m.pages) + "</span></span>";
+    var nq = QS.filter(function (q) { return q.m === m.id; }).length;
+    if (nq) chips += '<span class="chip">' + nq + " سؤال</span>";
+    var tail = (m.quiz && m.quiz.length) ? "" :
+      '<button class="done-btn" type="button" aria-pressed="false" aria-label="علّم ' + esc(m.ar) + ' كمقروء" data-toggle="' + m.id + '">' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg></button>';
+    return '<div class="mod' + (isDone(m.id) ? " is-done" : "") + '" data-id="' + m.id + '">' +
+      '<div class="num">' + m.no + "</div>" +
+      '<div class="body"><span class="ar">' + esc(m.ar) + '</span><span class="en">' + esc(m.en) + "</span>" +
+      '<div class="meta">' + chips + "</div></div>" +
+      '<a class="mod-link" href="#/module/' + m.id + '" aria-label="' + esc(m.ar) + '"></a>' +
+      tail +
+      "</div>";
+  }
+
+  function renderHome() {
+    var html = "";
+    SECS.forEach(function (s) {
+      var mods = MODS.filter(function (m) { return m.sec === s.id; });
+      if (!mods.length) return;
+      html += '<div class="sec-title"><h2>' + esc(s.no + ") " + s.ar) + '</h2><span class="en">' + esc(s.en) + "</span></div>";
+      html += '<div class="mod-list">' + mods.map(modCard).join("") + "</div>";
+    });
+    $("#homeList").innerHTML = html;
+    $("#statMods").textContent = MODS.length;
+    $("#statVids").textContent = MODS.filter(function (m) { return videoList(m).length > 0; }).length;
+    $("#statQs").textContent = QS.length;
+    renderProgress();
+    syncDoneUI();
+  }
+
+  /* ---------------- render: module ---------------- */
+  function card(title, icon, inner, extraClass) {
+    return '<div class="card ' + (extraClass || "") + '"><h3><span class="ic">' + icon + "</span>" + esc(title) + "</h3>" + inner + "</div>";
+  }
+  var IC = {
+    info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".8" fill="currentColor" stroke="none"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z"/></svg>',
+    steps: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M4 12h13M4 17h7"/></svg>',
+    rules: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v6c0 4-3 6.5-7 9-4-2.5-7-5-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>',
+    warn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4 3 20h18z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".8" fill="currentColor" stroke="none"/></svg>',
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h9a3 3 0 0 1 3 3v13H8a3 3 0 0 0-3 3z"/><path d="M17 20h2V4h-2"/></svg>',
+    qa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9.5 9a2.5 2.5 0 1 1 3.4 2.3c-.6.2-.9.8-.9 1.4v.6"/><circle cx="12" cy="17" r=".9" fill="currentColor" stroke="none"/></svg>',
+    scenes: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5v14M16 5v14"/></svg>',
+    cases: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>',
+    quiz: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/><path d="M4 4h6M4 4v6"/></svg>'
+  };
+
+  function videoList(m) {
+    if (m.videos && m.videos.length) return m.videos;
+    if (m.status === "video" && m.video) return [{ video: m.video, poster: m.poster, len: m.len }];
+    return [];
+  }
+
+  function videoBlock(m) {
+    var list = videoList(m);
+    if (!list.length) {
+      return '<div class="video-wrap"><div class="video-empty">' +
+        '<div class="badge">' + IC.play + "</div>" +
+        "<p><b>فيديو الوحدة لسه في الإنتاج.</b><br>الشرح المكتوب تحت جاهز للمراجعة والتدريب، والفيديو هيتضاف هنا أول ما يتم اعتماده.</p>" +
+        "</div></div>";
+    }
+    return list.map(function (v, i) {
+      var vid = "modVideo" + (i === 0 ? "" : (i + 1));
+      var h = '<div class="video-wrap">';
+      if (list.length > 1) {
+        h += '<div class="video-label"><span class="vnum">' + (i + 1) + "</span><span>" +
+          esc(v.title || ("الفيديو " + (i + 1))) + "</span></div>";
+      }
+      h += '<video id="' + vid + '" controls playsinline preload="metadata" poster="' + esc(v.poster || "") + '">' +
+        '<source src="' + esc(v.video) + '" type="video/mp4">' +
+        "المتصفح مش قادر يشغل الفيديو. الملف موجود في مجلد videos داخل نفس المشروع." +
+        "</video>" +
+        '<div class="video-meta"><span>فيديو الوحدة · <b>' + esc(v.len || m.len || "") + "</b></span>" +
+        "<span>مبني على دليل الفرع الرسمي</span></div>";
+      if (v.summary) h += '<div class="video-note"><p>' + v.summary + "</p></div>";
+      if (v.steps && v.steps.length) {
+        h += '<div class="video-note"><ol class="steps">' + v.steps.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol></div>";
+      }
+      h += "</div>";
+      return h;
+    }).join("");
+  }
+
+  function qaBlock(list, openFirst) {
+    return list.map(function (q, i) {
+      return '<div class="acc' + (openFirst && i === 0 ? " open" : "") + '" id="qa-' + q.id + '">' +
+        '<button type="button" data-acc="' + q.id + '"><span class="q-ic">؟</span><span>' + esc(clean(q.q)) + "</span>" +
+        '<span class="caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></button>' +
+        '<div class="a"><span class="a-lbl">الإجابة</span>' + clean(q.a) + "</div></div>";
+    }).join("");
+  }
+
+  /* ---------------- quiz ---------------- */
+  function quizNeed(n) { return Math.ceil(n * 0.8); }
+
+  function quizBlock(m) {
+    var qs = m.quiz, need = quizNeed(qs.length), res = quizRes(m.id);
+    var html = '<div class="card quiz" id="quizCard">';
+    html += '<h3><span class="ic">' + IC.quiz + "</span>اختبار سريع على الوحدة</h3>";
+    html += '<p class="quiz-intro">' + qs.length + " أسئلة على محتوى الفيديو. النجاح " + need + " من " + qs.length +
+      "، وتقدر تعيده زي ما تحب. النجاح بيحسب الوحدة مكتملة." +
+      (m.status === "video" ? "" : " (الاختبار جاهز حتى لو الفيديو لسه في الإنتاج.)") + "</p>";
+    if (res) {
+      html += '<div class="quiz-prev' + (res.passed ? " ok" : "") + '">آخر محاولة: ' + res.score + " من " + res.total +
+        (res.passed ? " — ناجح ✓" : " — محتاج " + need) + "</div>";
+    }
+    html += qs.map(function (item, i) {
+      return '<div class="qitem" data-qi="' + i + '">' +
+        '<div class="qq"><span class="qn">' + (i + 1) + "</span><span>" + esc(item.q) + "</span>" +
+        '<span class="qtype">' + (item.tf ? "صح / غلط" : "اختيار") + "</span></div>" +
+        '<div class="qopts">' + item.opts.map(function (o, j) {
+          return '<button type="button" class="qopt" data-qi="' + i + '" data-o="' + j + '"><span class="mk"></span><span>' + esc(o) + "</span></button>";
+        }).join("") + "</div>" +
+        '<div class="qfb"></div></div>';
+    }).join("");
+    html += '<div class="quiz-result" id="quizResult"></div>';
+    html += '<div class="quiz-actions"><button type="button" class="btn ghost" id="quizRetake">أعد الاختبار</button></div>';
+    html += "</div>";
+    return html;
+  }
+
+  function finishQuiz(m, st, need, resEl) {
+    st.done = true;
+    var passed = st.score >= need;
+    setQuizRes(m.id, { score: st.score, total: m.quiz.length, passed: passed, ts: Date.now() });
+    if (passed) setDoneFlag(m.id, true);
+    resEl.className = "quiz-result show " + (passed ? "pass" : "fail");
+    resEl.innerHTML = (passed
+      ? "نجحت " + st.score + " من " + m.quiz.length + " ✓"
+      : st.score + " من " + m.quiz.length + " — محتاج " + need + " عشان تنجح") +
+      "<span>" + (passed ? "الوحدة دي اتحسبت مكتملة في تقدمك." : "اقرا الشرح تاني وجرّب من جديد، الاختبار مفتوح على طول.") + "</span>";
+    if (passed) {
+      var qc = $("#modQuizChip");
+      if (qc) {
+        qc.className = "chip ready";
+        qc.textContent = "✓ الوحدة مكتملة";
+      }
+    }
+    var strip = $("#stripState");
+    if (strip && passed) strip.innerHTML = '<span class="ok">الوحدة دي مكتملة ✓</span>';
+    renderProgress();
+    syncDoneUI();
+  }
+
+  function wireQuiz(m) {
+    var cardEl = $("#quizCard");
+    if (!cardEl) return;
+    var need = quizNeed(m.quiz.length);
+    var resEl = $("#quizResult", cardEl);
+    var st = { answered: 0, score: 0, done: false };
+
+    $$(".qopt", cardEl).forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (st.done) return;
+        var i = parseInt(btn.getAttribute("data-qi"), 10);
+        var j = parseInt(btn.getAttribute("data-o"), 10);
+        var item = m.quiz[i];
+        var qi = cardEl.querySelector('.qitem[data-qi="' + i + '"]');
+        if (!qi || qi.classList.contains("answered")) return;
+        qi.classList.add("answered");
+        var opts = $$(".qopt", qi);
+        opts[item.a].classList.add("ok");
+        opts[item.a].querySelector(".mk").textContent = "✓";
+        var ok = j === item.a;
+        if (!ok) {
+          opts[j].classList.add("bad");
+          opts[j].querySelector(".mk").textContent = "×";
+        }
+        var fb = $(".qfb", qi);
+        fb.className = "qfb " + (ok ? "good" : "bad");
+        fb.innerHTML = (ok ? "صح ✓" : "مش صح — الإجابة الصح: <b>" + esc(item.opts[item.a]) + "</b>") +
+          (item.why ? "<br>" + esc(item.why) : "");
+        st.answered++;
+        if (ok) st.score++;
+        if (st.answered === m.quiz.length) finishQuiz(m, st, need, resEl);
+      });
+    });
+
+    $("#quizRetake", cardEl).addEventListener("click", function () {
+      st.answered = 0; st.score = 0; st.done = false;
+      resEl.className = "quiz-result";
+      resEl.innerHTML = "";
+      $$(".qitem", cardEl).forEach(function (qi) {
+        qi.classList.remove("answered");
+        $$(".qopt", qi).forEach(function (o) {
+          o.classList.remove("ok", "bad");
+          o.querySelector(".mk").textContent = "";
+        });
+        var fb = $(".qfb", qi);
+        fb.className = "qfb";
+        fb.innerHTML = "";
+      });
+      var y = cardEl.getBoundingClientRect().top + (window.pageYOffset || 0) - 70;
+      window.scrollTo(0, Math.max(0, y));
+    });
+  }
+
+  /* ---------------- الملف الشخصي (شيت) ---------------- */
+  function closeSheet() { $("#sheetBg").classList.remove("open"); }
+
+  function openSheet(mode) {
+    var bg = $("#sheetBg"), box = $("#sheet");
+    var nm = (activeProfile().name || "");
+    var html = "";
+    if (mode === "name") {
+      html = '<h3>إنت مين؟</h3>' +
+        '<p class="hint">اكتب اسمك عشان المنصة تفتكر تقدمك على المتصفح ده. الاسم اختياري، وكل حاجة محفوظة على الجهاز ده بس — مفيش حساب ومفيش سيرفر.</p>' +
+        '<label for="nameIn">الاسم (اختياري)</label>' +
+        '<input id="nameIn" type="text" autocomplete="name" maxlength="24" placeholder="مثال: أحمد">' +
+        '<div class="acts"><button class="btn" id="nameSave" type="button">يلا نبدأ</button>' +
+        '<button class="btn ghost" id="nameSkip" type="button">تخطي</button></div>';
+    } else {
+      var rows = store.profiles.map(function (p) {
+        return '<div class="pitem' + (p.id === store.active ? " on" : "") + '">' +
+          '<span class="av">' + esc((p.name || "؟").charAt(0)) + "</span>" +
+          "<span>" + esc(p.name || "بدون اسم") + "</span>" +
+          '<span class="pv">' + profilePct(p.id) + "%</span>" +
+          (p.id === store.active ? "" : '<button type="button" data-switch="' + p.id + '">تبديل</button>') +
+          "</div>";
+      }).join("");
+      html = '<h3>تقدمك على الجهاز ده</h3>' +
+        '<p class="hint">التقدم محفوظ على المتصفح ده لوحده. لو الموبايل بيتشارك بين أكتر من حد، اعمل اسم جديد لكل واحد — كل اسم ليه تقدمه.</p>' +
+        '<label for="nameIn">اسمك</label>' +
+        '<input id="nameIn" type="text" maxlength="24" value="' + esc(nm) + '" placeholder="اكتب اسمك">' +
+        '<div class="acts"><button class="btn" id="nameSave" type="button">حفظ</button>' +
+        '<button class="btn ghost" id="whoNew" type="button">اسم جديد</button></div>' +
+        (store.profiles.length > 1 ? '<div class="plist">' + rows + "</div>" : "") +
+        '<div class="acts"><button class="btn ghost" id="whoReset" type="button">امسح تقدمي</button>' +
+        '<button class="btn ghost" id="sheetClose" type="button">إغلاق</button></div>' +
+        '<div class="sheet-note">التقدم هنا على المتصفح ده بس، مش على سيرفر. لو حد فتح المنصة من موبايله أو متصفح تاني، هيبدأ من صفر بتقدمه هو.</div>';
+    }
+    box.innerHTML = html;
+    bg.classList.add("open");
+    wireSheet(mode);
+  }
+
+  function refresh() {
+    renderProgress();
+    var h = location.hash.replace(/^#/, "") || "/";
+    if (h.indexOf("/module/") === 0) route(); else renderHome();
+  }
+
+  function wireSheet(mode) {
+    var box = $("#sheet");
+    var input = $("#nameIn", box);
+    function save() {
+      activeProfile().name = (input ? input.value : "").trim().slice(0, 24);
+      store.seen = true;
+      saveStore();
+      closeSheet();
+      refresh();
+    }
+    if (input) {
+      input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); save(); } });
+      setTimeout(function () { try { input.focus(); } catch (e) {} }, 60);
+    }
+    var sb = $("#nameSave", box);
+    if (sb) sb.addEventListener("click", save);
+    var sk = $("#nameSkip", box);
+    if (sk) sk.addEventListener("click", function () { store.seen = true; saveStore(); closeSheet(); });
+    var nw = $("#whoNew", box);
+    if (nw) nw.addEventListener("click", function () {
+      var id = uid();
+      store.profiles.push({ id: id, name: "", ts: Date.now() });
+      store.prog[id] = freshProg();
+      store.active = id;
+      store.seen = true;
+      saveStore();
+      closeSheet();
+      refresh();
+      openSheet("who");
+    });
+    var rs = $("#whoReset", box);
+    if (rs) rs.addEventListener("click", function () {
+      if (!window.confirm("متأكد؟ هيتمسح تقدمك ونتايج الاختبارات على الجهاز ده.")) return;
+      store.prog[store.active] = freshProg();
+      saveStore();
+      closeSheet();
+      refresh();
+    });
+    var cl = $("#sheetClose", box);
+    if (cl) cl.addEventListener("click", closeSheet);
+    $$("[data-switch]", box).forEach(function (b) {
+      b.addEventListener("click", function () {
+        store.active = b.getAttribute("data-switch");
+        saveStore();
+        closeSheet();
+        refresh();
+      });
+    });
+  }
+
+  function scrollToEl(el, offset) {
+    setTimeout(function () {
+      var y = el.getBoundingClientRect().top + (window.pageYOffset || 0) - (offset || 0);
+      window.scrollTo(0, Math.max(0, y));
+    }, 120);
+  }
+
+  function renderModule(id, focusQ) {
+    var m = byId[id];
+    if (!m) { location.hash = "#/"; return; }
+    var s = secById[m.sec] || {};
+    var idx = MOD_INDEX[id];
+    var prev = MODS[idx - 1], next = MODS[idx + 1];
+    var modQs = QS.filter(function (q) { return q.m === id; });
+
+    var html = "";
+    html += '<div class="mod-head">';
+    html += '<a class="back" href="#/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg> كل الوحدات</a>';
+    html += '<div class="kicker"><span>' + esc(s.no + ") " + (s.ar || "")) + '</span><span class="dot"></span><span>' + esc(s.en || "") + "</span></div>";
+    html += "<h1>" + esc(m.ar) + "</h1><div class=\"en\">" + esc(m.en) + "</div>";
+    html += '<div class="tags">';
+    var mvids = videoList(m);
+    if (mvids.length > 1) html += '<span class="chip video">فيديو × ' + mvids.length + "</span>";
+    else if (mvids.length) html += '<span class="chip video">فيديو ' + esc(m.len || mvids[0].len || "") + "</span>";
+    else html += '<span class="chip">الفيديو قريبًا</span>';
+    html += '<span class="chip">صفحة <span dir="ltr">' + esc(m.pages) + "</span> في الدليل</span>";
+    if (m.quiz && m.quiz.length) {
+      html += isDone(m.id)
+        ? '<span class="chip ready" id="modQuizChip" data-id="' + m.id + '">✓ الوحدة مكتملة</span>'
+        : '<span class="chip" id="modQuizChip" data-id="' + m.id + '">اختبار ' + m.quiz.length + " أسئلة</span>";
+    } else {
+      html += '<button class="chip" id="modDoneBtn" data-id="' + m.id + '" type="button" style="cursor:pointer;font-family:inherit">علّم كمقروء</button>';
+    }
+    html += "</div></div>";
+
+    html += '<div class="my-strip"><span>تقدمك في الدليل: <b>' + progressPct() + '%</b></span><span class="dotsep"></span>' +
+      '<span id="stripState">' + (isDone(m.id)
+        ? '<span class="ok">الوحدة دي مكتملة ✓</span>'
+        : (m.quiz && m.quiz.length ? "الوحدة دي لسه — كمّل الاختبار تحت" : "الوحدة دي لسه — علّمها كمقروء لما تخلص")) + "</span></div>";
+
+    html += videoBlock(m);
+
+    if (m.scenes && m.scenes.length) {
+      html += card("إيه اللي الفيديو بيغطيه", IC.scenes,
+        '<div class="scenes">' + m.scenes.map(function (sc, i) {
+          return '<div class="scene"><div class="sn">' + (i + 1) + '</div><div class="sd"><b>' + esc(sc.t) + ":</b> " + esc(sc.d) + "</div></div>";
+        }).join("") + "</div>");
+    }
+
+    html += card("الخلاصة", IC.info, '<p class="lead">' + m.summary + "</p>");
+    html += card("ليه الوحدة دي مهمة", IC.info, "<p>" + m.why + "</p>");
+
+    if (m.steps && m.steps.length) {
+      html += card("خطوات الشغل", IC.steps, '<ol class="steps">' + m.steps.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>");
+    }
+    if (m.cases && m.cases.length) {
+      html += card("الحالات المسموح فيها التعديل", IC.cases, '<ol class="steps">' + m.cases.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>");
+    }
+    if (m.pending) {
+      html += '<div class="card pending"><h3><span class="ic">' + IC.warn + "</span>محتاج تأكيد من الإدارة</h3><p>" + m.pending + "</p></div>";
+    }
+    if (m.rules && m.rules.length) {
+      html += card("قواعد وحدود لازم تفتكرها", IC.rules, '<ul class="rules">' + m.rules.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>");
+    }
+    if (m.mistakes && m.mistakes.length) {
+      html += card("أخطاء شائعة", IC.warn, '<ul class="mistakes">' + m.mistakes.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>");
+    }
+
+    if (m.quiz && m.quiz.length) {
+      html += quizBlock(m);
+    }
+
+    if (modQs.length) {
+      html += '<div class="card"><h3><span class="ic">' + IC.qa + "</span>أسئلة على الوحدة (" + modQs.length + ")</h3>" + qaBlock(modQs, false) + "</div>";
+    }
+
+    html += '<div class="card"><h3><span class="ic">' + IC.book + "</span>المرجع</h3>" +
+      '<p class="src">دليل الفرع الرسمي — الإصدار 3، نوفمبر 2026 <span class="pg">صفحة <span dir="ltr">' + esc(m.pages) + "</span></span></p>" +
+      '<p style="margin-top:8px;font-size:12.5px;color:var(--muted)">النص الرسمي المعتمد هو الدليل المطبوع. الشرح هنا ملخص تدريبي مبني عليه.</p></div>';
+
+    html += '<div class="pager">';
+    html += prev ? '<a href="#/module/' + prev.id + '"><span class="lbl">الوحدة السابقة</span><span class="t">' + esc(prev.ar) + "</span></a>" : '<a class="disabled"><span class="lbl">الوحدة السابقة</span><span class="t">—</span></a>';
+    html += next ? '<a class="next" href="#/module/' + next.id + '"><span class="lbl">الوحدة التالية</span><span class="t">' + esc(next.ar) + "</span></a>" : '<a class="next disabled"><span class="lbl">الوحدة التالية</span><span class="t">—</span></a>';
+    html += "</div>";
+
+    var view = $("#view-module");
+    view.innerHTML = html;
+    syncDoneUI();
+
+    var mdb = $("#modDoneBtn");
+    if (mdb) mdb.addEventListener("click", function () { toggleDone(m.id); });
+
+    $$(".acc > button", view).forEach(function (b) {
+      b.addEventListener("click", function () {
+        var acc = b.parentNode;
+        acc.classList.toggle("open");
+      });
+    });
+
+    if (m.quiz && m.quiz.length) wireQuiz(m);
+
+    $$("#view-module video").forEach(function (v) {
+      var failed = false;
+      var srcEl = v.querySelector("source");
+      var file = srcEl ? srcEl.getAttribute("src") : "";
+      var onFail = function () {
+        if (failed) return;
+        failed = true;
+        var wrap = v.parentNode;
+        wrap.innerHTML = '<div class="video-empty"><div class="badge">' + IC.play +
+          "</div><p><b>ملف الفيديو مش موجود جانب الصفحة.</b><br>حط الملف <code>" + esc(file) +
+          "</code> في مجلد videos بنفس مكان index.html، وهيشتغل على طول.</p></div>";
+      };
+      v.addEventListener("error", onFail);
+      if (srcEl) srcEl.addEventListener("error", onFail);
+    });
+
+    if (focusQ) {
+      var el = document.getElementById("qa-" + focusQ);
+      if (el) {
+        el.classList.add("open");
+        scrollToEl(el, 90);
+      }
+    }
+  }
+
+  /* ---------------- render: search ---------------- */
+  var searchFilter = "all";
+  function renderSearch(q) {
+    var box = $("#searchResults"), cnt = $("#searchCount");
+    var toks = tokens(q || "");
+    if (!toks.length) {
+      cnt.textContent = "";
+      box.innerHTML = '<div class="empty"><div class="big">⌕</div>اكتب كلمة أو سؤال، وهنوديك على البند اللي بيدور عليه.<br><span style="font-size:12px">مثال: استرجاع، IOF، جرد، يونيفورم، QBOON، كاميرات</span></div>';
+      return;
+    }
+    var res = search(q, searchFilter);
+    cnt.textContent = res.length ? res.length + " نتيجة عن «" + q + "»" : "";
+    if (!res.length) {
+      box.innerHTML = '<div class="empty"><div class="big">؟</div>مفيش نتيجة عن «' + esc(q) + '».<br>جرّب كلمة أقصر أو من بنود الدليل (مثال: خزنة، حجز، خصم).</div>';
+      return;
+    }
+    box.innerHTML = res.map(function (r) {
+      var d = r.d;
+      if (d.kind === "module") {
+        return '<a class="result" href="' + d.url + '"><div class="rt"><span class="kind mod">وحدة ' + d.mod.no + '</span>' +
+          '<span style="font-size:11px;color:var(--muted)">' + esc(d.mod.en) + "</span></div>" +
+          '<div class="title">' + highlight(d.mod.ar, toks) + "</div>" +
+          (function () {
+            var f = bestField(d.fields, toks);
+            return '<div class="snip"><b style="color:var(--ink-2);font-weight:700">' + esc(f.label) + ":</b> " + snippet(f.text, toks) + "</div>";
+          })() + "</a>";
+      }
+      return '<a class="result" href="' + d.url + '"><div class="rt"><span class="kind">سؤال</span>' +
+        '<span style="font-size:11px;color:var(--muted)">' + esc(d.mod.ar || "") + "</span></div>" +
+        '<div class="title">' + highlight(clean(d.q.q), toks) + "</div>" +
+        '<div class="snip">' + snippet(clean(d.q.a), toks) + "</div></a>";
+    }).join("");
+  }
+
+  /* ---------------- render: questions ---------------- */
+  var qFilter = "all";
+  function renderQFilters() {
+    var html = '<button data-qf="all"' + (qFilter === "all" ? ' class="on"' : "") + ">كل الأسئلة (" + QS.length + ")</button>";
+    SECS.forEach(function (s) {
+      var n = QS.filter(function (q) { var m = byId[q.m]; return m && m.sec === s.id; }).length;
+      if (!n) return;
+      html += '<button data-qf="' + s.id + '"' + (qFilter === s.id ? ' class="on"' : "") + ">" + esc(s.ar) + " (" + n + ")</button>";
+    });
+    $("#qFilters").innerHTML = html;
+  }
+  function renderQuestions(q) {
+    var toks = tokens(q || "");
+    var list = QS.filter(function (x) {
+      var m = byId[x.m] || {};
+      if (qFilter !== "all" && m.sec !== qFilter) return false;
+      if (!toks.length) return true;
+      var hay = norm(clean(x.q + " " + x.a) + " " + norm(m.ar || ""));
+      return toks.every(function (t) { return hay.indexOf(t) > -1; });
+    });
+    $("#qCount").textContent = list.length + " سؤال";
+    if (!list.length) {
+      $("#qList").innerHTML = '<div class="empty"><div class="big">؟</div>مفيش سؤال مطابق. جرّب كلمة تانية أو اختار قسم مختلف.</div>';
+      return;
+    }
+    $("#qList").innerHTML = list.map(function (x) {
+      var m = byId[x.m] || {};
+      return '<div class="acc" id="qab-' + x.id + '">' +
+        '<button type="button"><span class="q-ic">؟</span><span>' + highlight(clean(x.q), toks) + "</span>" +
+        '<span class="caret"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></span></button>' +
+        '<div class="a"><span class="a-lbl">الإجابة</span>' + clean(x.a) +
+        '<a class="mod-link" href="#/module/' + x.m + '?q=' + x.id + '">وحدة ' + (m.no || "") + " · " + esc(m.ar || "") + "</a></div></div>";
+    }).join("");
+    $$("#qList .acc > button").forEach(function (b) {
+      b.addEventListener("click", function () { b.parentNode.classList.toggle("open"); });
+    });
+  }
+
+  /* ---------------- router ---------------- */
+  function show(view) {
+    $$(".view").forEach(function (v) { v.classList.remove("active"); });
+    $("#view-" + view).classList.add("active");
+  }
+  function setTab(tab) {
+    $$("nav.tabs a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-tab") === tab); });
+  }
+  function route() {
+    var h = location.hash.replace(/^#/, "");
+    if (!h || h === "/") h = "/";
+    var qi = h.indexOf("?");
+    var path = qi > -1 ? h.slice(0, qi) : h;
+    var params = {};
+    if (qi > -1) h.slice(qi + 1).split("&").forEach(function (kv) {
+      var p = kv.split("="); params[decodeURIComponent(p[0])] = decodeURIComponent((p[1] || "").replace(/\+/g, " "));
+    });
+    var seg = path.split("/").filter(Boolean);
+
+    if (seg[0] === "module" && seg[1]) {
+      show("module"); setTab("");
+      renderModule(seg[1], params.q);
+      window.scrollTo(0, 0);
+      return;
+    }
+    if (seg[0] === "search") {
+      show("search"); setTab("search");
+      if (params.q) { $("#searchInput").value = params.q; }
+      renderSearch($("#searchInput").value);
+      return;
+    }
+    if (seg[0] === "questions") {
+      show("questions"); setTab("questions");
+      if (params.s) { $("#qInput").value = params.s; }
+      renderQFilters(); renderQuestions($("#qInput").value);
+      if (params.open) {
+        var acc = document.getElementById("qab-" + params.open);
+        if (acc) {
+          acc.classList.add("open");
+          scrollToEl(acc, 90);
+        }
+      }
+      return;
+    }
+    show("home"); setTab("home");
+    renderHome();
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------------- events ---------------- */
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest ? e.target.closest("[data-toggle]") : null;
+    if (t) { e.preventDefault(); toggleDone(t.getAttribute("data-toggle")); return; }
+    var f = e.target.closest ? e.target.closest("#searchFilters button") : null;
+    if (f) {
+      searchFilter = f.getAttribute("data-f");
+      $$("#searchFilters button").forEach(function (b) { b.classList.toggle("on", b === f); });
+      renderSearch($("#searchInput").value);
+      return;
+    }
+    var qf = e.target.closest ? e.target.closest("#qFilters button") : null;
+    if (qf) {
+      qFilter = qf.getAttribute("data-qf");
+      renderQFilters(); renderQuestions($("#qInput").value);
+      return;
+    }
+  });
+
+  var ICON_MOON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>';
+  var ICON_SUN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>';
+  function syncThemeIcon() {
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    $("#themeBtn").innerHTML = dark ? ICON_SUN : ICON_MOON;
+    $("#themeBtn").setAttribute("aria-label", dark ? "الوضع النهاري" : "الوضع الليلي");
+    $("#themeBtn").setAttribute("title", dark ? "الوضع النهاري" : "الوضع الليلي");
+  }
+  $("#themeBtn").addEventListener("click", function () {
+    var cur = document.documentElement.getAttribute("data-theme");
+    applyTheme(cur === "dark" ? "light" : "dark");
+    syncThemeIcon();
+  });
+
+  $("#whoBtn").addEventListener("click", function () { openSheet("who"); });
+  $("#progSwitch").addEventListener("click", function () { openSheet("who"); });
+  $("#sheetBg").addEventListener("click", function (e) { if (e.target === $("#sheetBg")) closeSheet(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && $("#sheetBg").classList.contains("open")) closeSheet();
+  });
+
+  var homeForm = $("#homeSearchForm");
+  homeForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = $("#homeSearch").value.trim();
+    location.hash = "#/search" + (v ? "?q=" + encodeURIComponent(v) : "");
+  });
+
+  var sIn = $("#searchInput"), sTimer = null;
+  sIn.addEventListener("input", function () {
+    var box = sIn.closest(".searchbox");
+    box.classList.toggle("has-value", !!sIn.value);
+    clearTimeout(sTimer);
+    sTimer = setTimeout(function () { renderSearch(sIn.value); }, 120);
+  });
+  $("#searchForm").addEventListener("submit", function (e) { e.preventDefault(); sIn.blur(); });
+  $("#searchClear").addEventListener("click", function () { sIn.value = ""; sIn.closest(".searchbox").classList.add("has-value"); renderSearch(""); sIn.focus(); });
+
+  var qIn = $("#qInput"), qTimer = null;
+  qIn.addEventListener("input", function () {
+    clearTimeout(qTimer);
+    qTimer = setTimeout(function () { renderQuestions(qIn.value); }, 120);
+  });
+  $("#qForm").addEventListener("submit", function (e) { e.preventDefault(); qIn.blur(); });
+  $("#qClear").addEventListener("click", function () { qIn.value = ""; renderQuestions(""); qIn.focus(); });
+
+  window.addEventListener("hashchange", route);
+
+  /* ---------------- boot ---------------- */
+  syncThemeIcon();
+  store = loadStore();
+  saveStore();
+  renderHome();
+  route();
+  if (!store.seen) openSheet("name");
+})();
+</script>
+</body>
+</html>
