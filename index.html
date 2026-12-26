@@ -315,6 +315,12 @@ html.gate-open{overflow:hidden}
 .mailbox .mb-label{font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--muted,#5a6b7d);text-transform:uppercase;margin-bottom:8px}
 .mailbox .mb-subj{font-size:14.5px;margin-bottom:10px}
 .mailbox .mb-body{white-space:pre-wrap;font-size:14px;line-height:1.85;overflow-wrap:anywhere}
+.vframe{position:relative;overflow:hidden;border-radius:16px;background:#0b1220}
+.vframe video{display:block;width:100%;border-radius:16px}
+.vmark{position:absolute;left:10%;top:12%;font:700 13px/1.4 system-ui,"Cairo",sans-serif;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65);pointer-events:none;user-select:none;transition:left .8s ease,top .8s ease,opacity .8s ease;z-index:3;white-space:nowrap;letter-spacing:.02em}
+.vframe video::-webkit-media-controls-enclosure{overflow:hidden}
+video,img{-webkit-user-drag:none;user-select:none}
+html.away body{filter:blur(7px) brightness(.72);transition:filter .25s ease}
 .admtbl{overflow-x:auto;margin-top:10px}
 .admtbl table{width:100%;border-collapse:collapse;font-size:12.5px}
 .admtbl th,.admtbl td{border-bottom:1px solid var(--line,#e3e8ee);padding:7px 6px;text-align:right;white-space:nowrap}
@@ -4893,10 +4899,11 @@ const COURSE = {
         h += '<div class="video-label"><span class="vnum">' + (i + 1) + "</span><span>" +
           esc((v.unit ? ("الوحدة " + v.unit + " · ") : "") + (v.title || ("الفيديو " + (i + 1)))) + "</span></div>";
       }
-      h += '<video id="' + vid + '" controls playsinline preload="metadata" poster="' + esc(v.poster || "") + '">' +
+      h += '<div class="vframe"><video id="' + vid + '" controls playsinline preload="metadata" controlsList="nodownload noplaybackrate noremoteplayback" disablePictureInPicture disableRemotePlayback draggable="false" oncontextmenu="return false;" poster="' + esc(v.poster || "") + '">' +
         '<source src="' + esc(v.video) + '" type="video/mp4">' +
         "المتصفح مش قادر يشغل الفيديو. الملف موجود في مجلد videos داخل نفس المشروع." +
         "</video>" +
+        '<div class="vmark" aria-hidden="true"></div></div>' +
         '<div class="video-meta"><span>فيديو الوحدة' + (v.unit ? " · <b>وحدة " + esc(String(v.unit)) + "</b>" : "") + ' · <b>' + esc(v.len || m.len || "") + "</b></span>" +
         "<span>مبني على دليل الفرع الرسمي</span></div>";
       if (v.summary) h += '<div class="video-note"><p>' + v.summary + "</p></div>";
@@ -5308,6 +5315,7 @@ const COURSE = {
     });
 
     if (m.quiz && m.quiz.length) wireQuiz(m);
+    startMarks();
 
     $$("#view-module video").forEach(function (v) {
       var failed = false;
@@ -5567,6 +5575,67 @@ const COURSE = {
     } catch (e) {}
   }
 
+  /* ---------------- حماية المحتوى ---------------- */
+  function markText() {
+    var nm = myName() || "2S";
+    var id = currentUser();
+    return id ? (nm + " · " + id) : nm;
+  }
+
+  function startMarks() {
+    var marks = $$(".vmark");
+    if (!marks.length) return;
+    var txt = markText();
+    marks.forEach(function (el) {
+      if (el.getAttribute("data-on") === "1") { el.textContent = txt; return; }
+      el.setAttribute("data-on", "1");
+      el.textContent = txt;
+    });
+    function place(el) {
+      var x = 8 + Math.random() * 62;
+      var y = 8 + Math.random() * 72;
+      el.style.left = x + "%";
+      el.style.top = y + "%";
+      el.style.opacity = (0.18 + Math.random() * 0.12).toFixed(2);
+    }
+    marks.forEach(place);
+    if (window.__markTimer) clearInterval(window.__markTimer);
+    window.__markTimer = setInterval(function () {
+      $$(".vmark").forEach(function (el) { el.textContent = markText(); place(el); });
+    }, 4000);
+  }
+
+  function guardPage() {
+    document.addEventListener("contextmenu", function (e) {
+      var t = e.target;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
+      e.preventDefault();
+    });
+    document.addEventListener("dragstart", function (e) {
+      var t = e.target;
+      if (t && (t.tagName === "VIDEO" || t.tagName === "IMG")) e.preventDefault();
+    });
+    document.addEventListener("copy", function (e) {
+      var t = e.target;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
+      e.preventDefault();
+    });
+    document.addEventListener("cut", function (e) {
+      var t = e.target;
+      if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA")) return;
+      e.preventDefault();
+    });
+    document.addEventListener("keydown", function (e) {
+      var k = (e.key || "").toLowerCase();
+      if ((e.ctrlKey || e.metaKey) && (k === "p" || k === "s")) { e.preventDefault(); return false; }
+    });
+    document.addEventListener("visibilitychange", function () {
+      document.documentElement.classList.toggle("away", document.hidden);
+    });
+    window.addEventListener("blur", function () { document.documentElement.classList.add("away"); });
+    window.addEventListener("focus", function () { document.documentElement.classList.remove("away"); });
+  }
+
   /* ---------------- gate ---------------- */
   /* الدخول بكود المتدرب والباسورد، والتحقق من شيت الأسماء على السيرفر. */
   var LS_AUTH = "sop2s.auth.v1";
@@ -5654,6 +5723,7 @@ const COURSE = {
   }
 
   function boot() {
+    guardPage();
     syncThemeIcon();
     store = loadStore();
     saveStore();
