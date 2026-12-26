@@ -321,6 +321,10 @@ html.gate-open{overflow:hidden}
 .vframe video::-webkit-media-controls-enclosure{overflow:hidden}
 video,img{-webkit-user-drag:none;user-select:none}
 html.away body{filter:blur(7px) brightness(.72);transition:filter .25s ease}
+.cards-strip{display:flex;gap:10px;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x mandatory}
+.cardthumb{position:relative;flex:0 0 auto;scroll-snap-align:start;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line,#e3e8ee);background:#fff}
+.cardthumb img{display:block;width:150px;height:267px;object-fit:cover}
+.cardthumb .ctnum{position:absolute;top:6px;right:6px;background:rgba(9,18,32,.72);color:#fff;font:800 11px/1 system-ui,sans-serif;padding:4px 7px;border-radius:999px}
 .admtbl{overflow-x:auto;margin-top:10px}
 .admtbl table{width:100%;border-collapse:collapse;font-size:12.5px}
 .admtbl th,.admtbl td{border-bottom:1px solid var(--line,#e3e8ee);padding:7px 6px;text-align:right;white-space:nowrap}
@@ -4261,6 +4265,464 @@ const COURSE = {
     ]
     }
 ],
+  /* ================= قسم منتجات داخلي حريمي (PK) ================= */
+  pk: [
+    {
+        "id": "pk01",
+        "no": 1,
+        "sec": "pk",
+        "ar": "مقدمة وأهداف السلسلة",
+        "en": "Introduction & Objectives",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "مقدمة وأهداف السلسلة", "video": "videos/pk01.mp4", "poster": "videos/pk01.jpg", "len": "51 ثانية",
+              "summary": "ليه معرفة المنتج أساس البيع الناجح، والأهداف الستة للسلسلة، والهدف النهائي: العميلة تلاقي المنتج الصح لاحتياجها." }
+        ],
+        "summary": "ليه معرفة المنتج أساس البيع الناجح، والأهداف الستة للسلسلة، والهدف النهائي: العميلة تلاقي المنتج الصح لاحتياجها.",
+        "plain": [
+            "السلسلة بتشرح المنتج الداخلي الحريمي: خامته، ومقاسه، واستخدامه.",
+            "لما تعرف التلاتة دول بتتكلم بثقة، والعميلة بتحس إنك فاهم اللي بتقدمه."
+        ],
+        "steps": [
+            "اعرف الخامة والمقاس والاستخدام قبل ما تقترح.",
+            "خلي هدفك إن العميلة تخرج راضية مش بس تبيع."
+        ],
+        "rules": [
+            "معرفة المنتج أساس البيع الناجح.",
+            "الهدف النهائي رضا العميلة."
+        ]
+    },
+    {
+        "id": "pk02",
+        "no": 2,
+        "sec": "pk",
+        "ar": "القطن المضلع",
+        "en": "Cotton Rib",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "القطن المضلع", "video": "videos/pk02.mp4", "poster": "videos/pk02.jpg", "len": "42 ثانية",
+              "summary": "القطن المضلع: خامة قطنية بتضلع، مريحة وبتتنفس، ومناسبة للاستخدام اليومي." }
+        ],
+        "summary": "القطن المضلع: خامة قطنية بتضلع، مريحة وبتتنفس، ومناسبة للاستخدام اليومي.",
+        "plain": [
+            "القطن المضلع من أشهر خامات الداخلي: قطني، بيشد ويرجع لشكله، وبيتنفس.",
+            "استخدمه مع العميلة اللي بتدور على راحة يومية."
+        ],
+        "steps": [
+            "وضح للعميلة إنه قطني وبيتنفس.",
+            "اذكر إنه بيشد مع الجسم ويرجع لشكله."
+        ],
+        "rules": [
+            "قطني وبيتنفس.",
+            "مناسب للاستخدام اليومي."
+        ]
+    },
+    {
+        "id": "pk03",
+        "no": 3,
+        "sec": "pk",
+        "ar": "الفيسكوز",
+        "en": "Viscose",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "الفيسكوز", "video": "videos/pk03.mp4", "poster": "videos/pk03.jpg", "len": "28 ثانية",
+              "summary": "الفيسكوز: خامة ناعمة وخفيفة، ملمسها حريري وبتدي إحساس بالانسيابية." }
+        ],
+        "summary": "الفيسكوز: خامة ناعمة وخفيفة، ملمسها حريري وبتدي إحساس بالانسيابية.",
+        "plain": [
+            "الفيسكوز ناعم وخفيف وبيتدلق على الجسم.",
+            "مناسب للعميلة اللي بتحب ملمس ناعم وخفيف."
+        ],
+        "steps": [
+            "وضح إنه ناعم وخفيف.",
+            "اذكر إنه محتاج عناية في الغسيل."
+        ],
+        "rules": [
+            "ناعم وخفيف.",
+            "ملمس حريري."
+        ]
+    },
+    {
+        "id": "pk04",
+        "no": 4,
+        "sec": "pk",
+        "ar": "القطن ليكرا",
+        "en": "Cotton Lycra",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "القطن ليكرا", "video": "videos/pk04.mp4", "poster": "videos/pk04.jpg", "len": "57 ثانية",
+              "summary": "القطن ليكرا: قطن مع نسبة ليكرا بتدي مرونة وثبات في المقاس." }
+        ],
+        "summary": "القطن ليكرا: قطن مع نسبة ليكرا بتدي مرونة وثبات في المقاس.",
+        "plain": [
+            "الليكرا بتدي الخامة مرونة، فبتشد مع الجسم وترجع.",
+            "مناسب للعميلة اللي بتدور على ثبات المقاس والراحة."
+        ],
+        "steps": [
+            "وضح الفرق بينه وبين القطن العادي: مرونة أكتر.",
+            "اذكر إنه بيحافظ على شكله بعد الغسيل."
+        ],
+        "rules": [
+            "مرونة وثبات مقاس.",
+            "راحة في الحركة."
+        ]
+    },
+    {
+        "id": "pk05",
+        "no": 5,
+        "sec": "pk",
+        "ar": "الخامة التانية",
+        "en": "Second Fabric",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "الخامة التانية", "video": "videos/pk05.mp4", "poster": "videos/pk05.jpg", "len": "42 ثانية",
+              "summary": "الخامة التانية في السلسلة: خصائصها واستخدامها ومقارنتها بالخامات اللي قبلها." }
+        ],
+        "summary": "الخامة التانية في السلسلة: خصائصها واستخدامها ومقارنتها بالخامات اللي قبلها.",
+        "plain": [
+            "الوحدة دي بتكمل خريطة الخامات: الخامة التانية وخصائصها.",
+            "قارنها مع العميلة بالخامات اللي شرحناها قبلها عشان تختار الصح."
+        ],
+        "steps": [
+            "اسأل العميلة إيه اللي يهمها: راحة، ملمس، ولا ثبات مقاس.",
+            "اربط الخامة بالاستخدام اللي هي عايزاه."
+        ],
+        "rules": [
+            "كل خامة ليها استخدام أنسب.",
+            "المقارنة بتسهّل القرار."
+        ]
+    },
+    {
+        "id": "pk06",
+        "no": 6,
+        "sec": "pk",
+        "ar": "البولي أميد",
+        "en": "Polyamide",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "البولي أميد", "video": "videos/pk06.mp4", "poster": "videos/pk06.jpg", "len": "1:14",
+              "summary": "البولي أميد: خامة فيها مرونة عالية وثبات، وملمس ناعم." }
+        ],
+        "summary": "البولي أميد: خامة فيها مرونة عالية وثبات، وملمس ناعم.",
+        "plain": [
+            "البولي أميد من الخامات اللي بتدي مرونة وثبات في الشكل.",
+            "بيستخدم في موديلات محتاجة شد وثبات."
+        ],
+        "steps": [
+            "وضح إنه مرن وثابت.",
+            "اذكر إنه بيناسب الموديلات اللي محتاجة شد."
+        ],
+        "rules": [
+            "مرونة وثبات عاليين.",
+            "ملمس ناعم."
+        ]
+    },
+    {
+        "id": "pk07",
+        "no": 7,
+        "sec": "pk",
+        "ar": "السوفت برا",
+        "en": "Soft Bra",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "السوفت برا", "video": "videos/pk07.mp4", "poster": "videos/pk07.jpg", "len": "1:16",
+              "summary": "السوفت برا: برا من غير حديد، مريحة للاستخدام اليومي." }
+        ],
+        "summary": "السوفت برا: برا من غير حديد، مريحة للاستخدام اليومي.",
+        "plain": [
+            "السوفت برا من غير حديد، فبيدّي راحة أكتر في اللبس اليومي.",
+            "مناسب للعميلة اللي بتشتكي من ضغط الحديد."
+        ],
+        "steps": [
+            "اسأل العميلة إذا كانت بتفضّل حديد ولا لأ.",
+            "وضح إن السوفت برا راحة على حساب الفورمة."
+        ],
+        "rules": [
+            "من غير حديد.",
+            "راحة للاستخدام اليومي."
+        ]
+    },
+    {
+        "id": "pk08",
+        "no": 8,
+        "sec": "pk",
+        "ar": "دليل مقاسات البرا",
+        "en": "Bra Size Guide",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "دليل مقاسات البرا", "video": "videos/pk08.mp4", "poster": "videos/pk08.jpg", "len": "1:24",
+              "summary": "إزاي نحدد مقاس البرا الصح: القياس تحت الصدر وحول الصدر، والفرق بينهم." }
+        ],
+        "summary": "إزاي نحدد مقاس البرا الصح: القياس تحت الصدر وحول الصدر، والفرق بينهم.",
+        "plain": [
+            "المقاس بيتحدد من رقمين: القياس تحت الصدر، والقياس حول الصدر.",
+            "الفرق بين الرقمين هو اللي بيحدد كاب المقاس."
+        ],
+        "steps": [
+            "قيس تحت الصدر الأول.",
+            "بعدها قيس حول الصدر.",
+            "اطرح الفرق وحدد الكاب."
+        ],
+        "rules": [
+            "المقاس من رقمين مش رقم واحد.",
+            "القياس بيتم على الجسم مباشرة."
+        ]
+    },
+    {
+        "id": "pk09",
+        "no": 9,
+        "sec": "pk",
+        "ar": "مجموعات البرا",
+        "en": "Bra Groups",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "مجموعات البرا", "video": "videos/pk09.mp4", "poster": "videos/pk09.jpg", "len": "1:19",
+              "summary": "مجموعات البرا المختلفة: كل مجموعة واستخدامها، وإزاي تختار المناسب." }
+        ],
+        "summary": "مجموعات البرا المختلفة: كل مجموعة واستخدامها، وإزاي تختار المناسب.",
+        "plain": [
+            "البرا مش نوع واحد: فيه مجموعات لكل استخدام.",
+            "اعرف المجموعة الأول، وبعدها ظبط المقاس."
+        ],
+        "steps": [
+            "اعرف الاستخدام المطلوب أول.",
+            "بعدها اختار المجموعة.",
+            "وأخيرًا المقاس."
+        ],
+        "rules": [
+            "المجموعة على حسب الاستخدام.",
+            "المقاس بعد اختيار المجموعة."
+        ]
+    },
+    {
+        "id": "pk10",
+        "no": 10,
+        "sec": "pk",
+        "ar": "حمالات الرضاعة واللاصق",
+        "en": "Nursing & Adhesive",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "حمالات الرضاعة واللاصق", "video": "videos/pk10.mp4", "poster": "videos/pk10.jpg", "len": "1:27",
+              "summary": "برا الرضاعة والبرا اللاصق: الاستخدام والفرق بينهم." }
+        ],
+        "summary": "برا الرضاعة والبرا اللاصق: الاستخدام والفرق بينهم.",
+        "plain": [
+            "برا الرضاعة معمولة لسهولة الفتح والإغلاق وقت الرضاعة.",
+            "البرا اللاصق بديل من غير حمالات، للاستخدامات اللي محتاجة شكل معين."
+        ],
+        "steps": [
+            "اسأل عن الاستخدام قبل الترشيح.",
+            "وضح مزايا وحدود كل نوع."
+        ],
+        "rules": [
+            "الاستخدام بيحدد النوع.",
+            "لكل نوع مزاياه."
+        ]
+    },
+    {
+        "id": "pk11",
+        "no": 11,
+        "sec": "pk",
+        "ar": "المينيميزر",
+        "en": "Minimizer",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "المينيميزر", "video": "videos/pk11.mp4", "poster": "videos/pk11.jpg", "len": "1:50",
+              "summary": "المينيميزر: وظيفته وطريقة اختياره للمقاسات الكبيرة." }
+        ],
+        "summary": "المينيميزر: وظيفته وطريقة اختياره للمقاسات الكبيرة.",
+        "plain": [
+            "المينيميزر بيقلل ظهور الحجم وبيوزع الشكل.",
+            "مناسب للعميلة اللي بتدور على مظهر أنعم تحت الهدوم."
+        ],
+        "steps": [
+            "وضح إنه بيوزع مش بيضغط.",
+            "ظبط المقاس بدقة عشان الراحة."
+        ],
+        "rules": [
+            "وظيفته توزيع الحجم.",
+            "المقاس الصح أهم من الشكل."
+        ]
+    },
+    {
+        "id": "pk12",
+        "no": 12,
+        "sec": "pk",
+        "ar": "الحرارى",
+        "en": "Thermal",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "الحرارى", "video": "videos/pk12.mp4", "poster": "videos/pk12.jpg", "len": "2:07",
+              "summary": "الملابس الحرارية: الخامة والاستخدام وطبقات اللبس في الشتا." }
+        ],
+        "summary": "الملابس الحرارية: الخامة والاستخدام وطبقات اللبس في الشتا.",
+        "plain": [
+            "الحرارى بيحفظ حرارة الجسم وبيستخدم كطبقة تحت الهدوم في الشتا.",
+            "الخامة والسمك بيفرقوا على حسب الاستخدام."
+        ],
+        "steps": [
+            "اسأل عن الاستخدام: يومي ولا سفر ولا جو بارد جدًا.",
+            "وضح إنه طبقة تحت مش بديل عن الهدوم."
+        ],
+        "rules": [
+            "الحرارى طبقة أساس.",
+            "الخامة بتفرق على حسب البرودة."
+        ]
+    },
+    {
+        "id": "pk13",
+        "no": 13,
+        "sec": "pk",
+        "ar": "الداخلي",
+        "en": "Underwear",
+        "path": ["women", "inner"],
+        "videos": [
+            { "title": "الداخلي", "video": "videos/pk13.mp4", "poster": "videos/pk13.jpg", "len": "2:00",
+              "summary": "الداخلي الحريمي: الأنواع والمقاسات والخامات وإزاي تختار الصح." }
+        ],
+        "summary": "الداخلي الحريمي: الأنواع والمقاسات والخامات وإزاي تختار الصح.",
+        "plain": [
+            "الداخلي ليه أنواع ومقاسات مختلفة، وكل نوع ليه استخدام.",
+            "الخامة بتفرق في الراحة والثبات."
+        ],
+        "steps": [
+            "اعرف النوع المطلوب.",
+            "بعدها الخامة.",
+            "وأخيرًا المقاس."
+        ],
+        "rules": [
+            "النوع ثم الخامة ثم المقاس.",
+            "الراحة أولوية."
+        ]
+    },
+    {
+        "id": "acc01",
+        "no": 14,
+        "sec": "pk",
+        "ar": "البطانية",
+        "en": "Blanket",
+        "path": ["acc"],
+        "videos": [
+            { "title": "البطانية", "video": "videos/acc01.mp4", "poster": "videos/acc01.jpg", "len": "47 ثانية",
+              "summary": "البطانية: المقاسات والخامات والاستخدام، وإزاي تقدمها للعميلة." }
+        ],
+        "summary": "البطانية: المقاسات والخامات والاستخدام، وإزاي تقدمها للعميلة.",
+        "plain": [
+            "البطانية من الإكسيسوارات اللي بتتباع مع الداخلي والبيت.",
+            "اعرف المقاس والخامة قبل ما تقترح."
+        ],
+        "steps": [
+            "اسأل عن الاستخدام: سرير ولا كنب ولا هدية.",
+            "اذكر المقاس والخامة."
+        ],
+        "rules": [
+            "الاستخدام بيحدد المقاس.",
+            "الخامة بتفرق في الدفء."
+        ]
+    },
+    {
+        "id": "acc02",
+        "no": 15,
+        "sec": "pk",
+        "ar": "الفوط",
+        "en": "Towels",
+        "path": ["acc"],
+        "videos": [
+            { "title": "الفوط", "video": "videos/acc02.mp4", "poster": "videos/acc02.jpg", "len": "1:42",
+              "summary": "الفوط: المقاسات والخامات (قطن، مايكروفايبر) وطريقة العناية." }
+        ],
+        "summary": "الفوط: المقاسات والخامات (قطن، مايكروفايبر) وطريقة العناية.",
+        "plain": [
+            "الفوط ليها مقاسات وخامات مختلفة، وكل واحدة ليها استخدام.",
+            "القطن بيمتص أحسن، والمايكروفايبر بينشف أسرع."
+        ],
+        "steps": [
+            "اسأل عن الاستخدام.",
+            "وضح الخامة ومميزاتها.",
+            "اذكر العناية بالغسيل."
+        ],
+        "rules": [
+            "الخامة على حسب الاستخدام.",
+            "العناية بتطول عمر المنتج."
+        ]
+    },
+    {
+        "id": "acc03",
+        "no": 16,
+        "sec": "pk",
+        "ar": "البشاكير",
+        "en": "Bathrobes",
+        "path": ["acc"],
+        "videos": [
+            { "title": "البشاكير", "video": "videos/acc03.mp4", "poster": "videos/acc03.jpg", "len": "1:13",
+              "summary": "البشاكير: المقاسات والخامات وطريقة الاختيار." }
+        ],
+        "summary": "البشاكير: المقاسات والخامات وطريقة الاختيار.",
+        "plain": [
+            "البشاكير بتتباع بالمقاس، والخامة بتفرق في الوزن والامتصاص.",
+            "اعرف مقاس العميلة والاستخدام (بيت/سفر)."
+        ],
+        "steps": [
+            "اسأل عن المقاس.",
+            "وضح الخامة والوزن."
+        ],
+        "rules": [
+            "المقاس مهم.",
+            "الخامة بتحدد الوزن والامتصاص."
+        ]
+    },
+    {
+        "id": "acc04",
+        "no": 17,
+        "sec": "pk",
+        "ar": "الشبشب",
+        "en": "Slippers",
+        "path": ["acc"],
+        "videos": [
+            { "title": "الشبشب", "video": "videos/acc04.mp4", "poster": "videos/acc04.jpg", "len": "48 ثانية",
+              "summary": "الشبشب: المقاسات والخامات والاستخدام، وإزاي يتقدم مع البيجامة." }
+        ],
+        "summary": "الشبشب: المقاسات والخامات والاستخدام، وإزاي يتقدم مع البيجامة.",
+        "plain": [
+            "الشبشب بيكمل البيجامة والاستخدام اليومي في البيت.",
+            "المقاس والخامة بيفرقوا في الراحة."
+        ],
+        "steps": [
+            "اعرضه مع البيجامة كإطلالة كاملة.",
+            "اسأل عن المقاس."
+        ],
+        "rules": [
+            "الشبشب بيكمل البيجامة.",
+            "المقاس الصح = راحة."
+        ]
+    },
+    {
+        "id": "acc05",
+        "no": 18,
+        "sec": "pk",
+        "ar": "البودي ميست",
+        "en": "Body Mist",
+        "path": ["acc"],
+        "videos": [
+            { "title": "البودي ميست", "video": "videos/acc05.mp4", "poster": "videos/acc05.jpg", "len": "2:09",
+              "summary": "البودي ميست: أنواعه وطريقة استخدامه وإزاي تعرضه على العميلة." }
+        ],
+        "summary": "البودي ميست: أنواعه وطريقة استخدامه وإزاي تعرضه على العميلة.",
+        "plain": [
+            "البودي ميست خفيف عن البرفان وبيستخدم على الجسم.",
+            "اعرضه مع المنتجات اللي بتناسب رائحته."
+        ],
+        "steps": [
+            "اعرضه كإضافة خفيفة للسلة.",
+            "وضح الفرق بينه وبين البرفان."
+        ],
+        "rules": [
+            "البودي ميست أخف من البرفان.",
+            "الاستخدام على الجسم مباشرة."
+        ]
+    }
+],
+
 
   /* ================= بنك الأسئلة ================= */
   questions: [
@@ -4377,16 +4839,17 @@ const COURSE = {
   var CMODS = COURSE.cashier || [];
   var JMODS = COURSE.journey || [];
   var EMODS = COURSE.email || [];
+  var PKMODS = COURSE.pk || [];
   var DMODS = COURSE.jd || [];
   var KMODS = COURSE.kpis || [];
-  var ALL_MODS = MODS.concat(CMODS).concat(JMODS).concat(EMODS).concat(DMODS).concat(KMODS);
+  var ALL_MODS = MODS.concat(CMODS).concat(JMODS).concat(EMODS).concat(DMODS).concat(KMODS).concat(PKMODS);
   var QS = COURSE.questions;
   var SECS = COURSE.sections;
   var byId = {}, secById = {}, qById = {};
   ALL_MODS.forEach(function (m) { byId[m.id] = m; });
   SECS.forEach(function (s) { secById[s.id] = s; });
   QS.forEach(function (q) { qById[q.id] = q; });
-  var SEC_MODS = { ops: MODS, cashier: CMODS, journey: JMODS, email: EMODS, jd: DMODS, kpis: KMODS };
+  var SEC_MODS = { ops: MODS, cashier: CMODS, journey: JMODS, email: EMODS, jd: DMODS, kpis: KMODS, pk: PKMODS };
   var MOD_INDEX = {};
   ALL_MODS.forEach(function (m, i) { MOD_INDEX[m.id] = i; });
   var SEC_INDEX = {};
@@ -4709,7 +5172,7 @@ const COURSE = {
   /* ---------------- sections ---------------- */
   var TOP_SECTIONS = [
     { id: "ops", ar: "SOP Audit", en: "الأوديت والتشغيل", ready: true },
-    { id: "pk", ar: "PK", en: "", ready: false },
+    { id: "pk", ar: "PK", en: "Product Knowledge", desc: "معرفة المنتج: حريمي، رجالي، أطفالى، وإكسيسوارات — وداخل كل قسم داخلي وخارجي — ومعاهم فولدر الخامات.", ready: true },
     { id: "odoo", ar: "Odoo", en: "", ready: false },
     { id: "vm", ar: "VM", en: "", ready: false },
     { id: "sahla", ar: "Sahla", en: "", ready: false },
@@ -4724,6 +5187,90 @@ const COURSE = {
   function topSecById(id) { for (var i = 0; i < TOP_SECTIONS.length; i++) if (TOP_SECTIONS[i].id === id) return TOP_SECTIONS[i]; return null; }
   function secPct(id) { return modListFor(id).length ? pctFor(id) : 0; }
   function secMods(id) { return modListFor(id).length; }
+
+  /* شجرة قسم PK: أربعة أقسام، وداخل كل قسم داخلي/خارجي */
+  var PK_TREE = [
+    { id: "women", ar: "حريمي", en: "Women", subs: [{ id: "inner", ar: "داخلي", en: "Inner" }, { id: "outer", ar: "خارجي", en: "Outer" }] },
+    { id: "men", ar: "رجالي", en: "Men", subs: [{ id: "inner", ar: "داخلي", en: "Inner" }, { id: "outer", ar: "خارجي", en: "Outer" }] },
+    { id: "kids", ar: "أطفالى", en: "Kids", subs: [{ id: "inner", ar: "داخلي", en: "Inner" }, { id: "outer", ar: "خارجي", en: "Outer" }] },
+    { id: "acc", ar: "إكسيسوارات", en: "Accessories", subs: [] },
+    { id: "materials", ar: "الخامات", en: "Fabrics", subs: [{ id: "summer", ar: "خامات صيفي", en: "Summer fabrics" }, { id: "winter", ar: "خامات شتوي", en: "Winter fabrics" }] }
+  ];
+  function pkNode(id) {
+    for (var i = 0; i < PK_TREE.length; i++) if (PK_TREE[i].id === id) return PK_TREE[i];
+    return null;
+  }
+  function pkMods(sub, leaf) {
+    return PKMODS.filter(function (m) {
+      var p = m.path || [];
+      if (p[0] !== sub) return false;
+      if (!leaf) return true;
+      return (p[1] || "") === leaf;
+    });
+  }
+  function emptyCard(txt) {
+    return '<div class="card"><h3><span class="ic">' + IC.info + "</span>القسم ده فاضي دلوقتي</h3>" +
+      "<p>" + (txt || "المحتوى هيضاف هنا أول ما يوصل من إدارة الفرع.") + "</p></div>";
+  }
+  function pkCard(href, ar, en, n) {
+    return '<a class="seccard' + (n ? "" : " soon") + '" href="' + href + '">' +
+      '<div class="sec-main"><div class="sec-t">' + esc(ar) + "</div>" +
+      (en ? '<div class="sec-e">' + esc(en) + "</div>" : "") +
+      '<div class="sec-meta">' + (n ? (n + " وحدة") : "فاضي") + "</div></div>" +
+      '<div class="sec-pct">' + (n ? n : "—") + "</div></a>";
+  }
+
+  function renderPkHome() {
+    var html = '<div class="backrow"><a href="#/">كل الأقسام</a></div>' +
+      '<div class="hero hero-sec"><div class="eyebrow">2S HOME WEAR · PK</div>' +
+      "<h1>معرفة المنتج</h1><p>أربعة أقسام، وداخل كل قسم داخلي وخارجي. المحتوى بيتضاف أول ما يوصل من إدارة الفرع.</p></div>" +
+      '<div class="mod-list">' + PK_TREE.map(function (x) {
+        return pkCard("#/pk/" + x.id, x.ar, x.en, pkMods(x.id).length);
+      }).join("") + "</div>";
+    $("#homeList").innerHTML = html;
+    var sm = $("#statMods"); if (sm) sm.textContent = PKMODS.length;
+    var sv = $("#statVids"); if (sv) sv.textContent = "0";
+    var sq = $("#statQs"); if (sq) sq.textContent = "0";
+    renderProgress();
+    syncDoneUI();
+  }
+
+  function renderPkSub(subId) {
+    var x = pkNode(subId);
+    if (!x) { location.hash = "#/pk"; return; }
+    var head = '<div class="backrow"><a href="#/pk">قسم PK</a></div>' +
+      '<div class="hero hero-sec"><div class="eyebrow">PK · ' + esc(x.en) + "</div><h1>" + esc(x.ar) + "</h1></div>";
+    if (!x.subs.length) { renderPkList(subId, "", head); return; }
+    var html = head + '<div class="mod-list">' + x.subs.map(function (l) {
+      return pkCard("#/pk/" + subId + "/" + l.id, l.ar, l.en, pkMods(subId, l.id).length);
+    }).join("") + "</div>";
+    $("#homeList").innerHTML = html;
+    var sm = $("#statMods"); if (sm) sm.textContent = pkMods(subId).length;
+    var sv = $("#statVids"); if (sv) sv.textContent = "0";
+    var sq = $("#statQs"); if (sq) sq.textContent = "0";
+    renderProgress();
+    syncDoneUI();
+  }
+
+  function renderPkList(subId, leafId, head) {
+    var x = pkNode(subId);
+    var list = pkMods(subId, leafId);
+    var leaf = null;
+    if (x && leafId) for (var i = 0; i < x.subs.length; i++) if (x.subs[i].id === leafId) leaf = x.subs[i];
+    if (!head) {
+      head = '<div class="backrow"><a href="#/pk/' + subId + '">' + esc(x ? x.ar : "PK") + "</a></div>" +
+        '<div class="hero hero-sec"><div class="eyebrow">PK · ' + esc(x ? x.en : "") + "</div>" +
+        "<h1>" + esc(x ? x.ar : "") + (leaf ? " — " + esc(leaf.ar) : "") + "</h1></div>";
+    }
+    $("#homeList").innerHTML = head + (list.length
+      ? '<div class="mod-list">' + list.map(modCard).join("") + "</div>"
+      : emptyCard());
+    var sm = $("#statMods"); if (sm) sm.textContent = list.length;
+    var sv = $("#statVids"); if (sv) sv.textContent = "0";
+    var sq = $("#statQs"); if (sq) sq.textContent = "0";
+    renderProgress();
+    syncDoneUI();
+  }
 
   function renderSections() {
     var html = TOP_SECTIONS.map(function (sc) {
@@ -5472,8 +6019,17 @@ const COURSE = {
     if (seg[0] === "admin") { show("admin"); setTab(""); renderAdmin(); window.scrollTo(0, 0); return; }
     if (seg[0] === "sec" && seg[1]) {
       if (seg[1] === "ops") { show("home"); setTab("home"); renderHome(); window.scrollTo(0, 0); return; }
+      if (seg[1] === "pk") { location.hash = "#/pk"; return; }
       if (modListFor(seg[1]).length) { show("home"); setTab("home"); renderSecHome(seg[1]); window.scrollTo(0, 0); return; }
       show("soon"); setTab(""); renderSoon(seg[1]); window.scrollTo(0, 0);
+      return;
+    }
+    if (seg[0] === "pk") {
+      show("home"); setTab("home");
+      if (!seg[1]) renderPkHome();
+      else if (!seg[2]) renderPkSub(seg[1]);
+      else renderPkList(seg[1], seg[2]);
+      window.scrollTo(0, 0);
       return;
     }
     if (seg[0] === "module" && seg[1]) {
@@ -5628,7 +6184,7 @@ const COURSE = {
       el.textContent = txt;
     });
     function place(el) {
-      var x = 8 + Math.random() * 62;
+      var x = 6 + Math.random() * 46;
       var y = 8 + Math.random() * 72;
       el.style.left = x + "%";
       el.style.top = y + "%";
