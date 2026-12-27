@@ -7313,7 +7313,16 @@ const COURSE = {
   }
 
   /* ---------------- router ---------------- */
+  /* أي تنقّل بين الصفحات أو الوحدات بيوقف أي فيديو شغال ويرجّعه لأوله */
+  function stopVideos() {
+    $$("video").forEach(function (v) {
+      try { v.pause(); } catch (e) {}
+      try { v.currentTime = 0; } catch (e) {}
+    });
+  }
+
   function show(view) {
+    stopVideos();
     $$(".view").forEach(function (v) { v.classList.remove("active"); });
     $("#view-" + view).classList.add("active");
   }
@@ -7321,6 +7330,7 @@ const COURSE = {
     $$("nav.tabs a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-tab") === tab); });
   }
   function route() {
+    stopVideos();
     var h = location.hash.replace(/^#/, "");
     if (!h || h === "/") h = "/";
     var qi = h.indexOf("?");
