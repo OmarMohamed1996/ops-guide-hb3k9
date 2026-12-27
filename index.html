@@ -47,7 +47,9 @@ header.top{
   display:flex;align-items:center;gap:10px;padding:0 14px;
   background:color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  overflow:hidden;
 }
+html{scroll-padding-top:calc(var(--head-h) + 12px)}
 .brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
 .brand .mark{
   width:38px;height:38px;border-radius:10px;background:var(--navy);
@@ -58,7 +60,7 @@ html[data-theme="dark"] .brand .mark{background:#f4f4f5}
 html[data-theme="dark"] .brand .mark span{color:#0D233A}
 .brand .txt{min-width:0}
 .brand .t1{font-weight:800;font-size:15px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand .t2{font-size:11px;color:var(--muted);line-height:1.3;letter-spacing:.4px}
+.brand .t2{font-size:11px;color:var(--muted);line-height:1.3;letter-spacing:.4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .icon-btn{
   width:44px;height:44px;flex:0 0 auto;display:grid;place-items:center;
   background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink)
@@ -289,7 +291,7 @@ nav.tabs a.on::before{content:"";position:absolute;top:0;width:28px;height:3px;b
 .mod .done-btn{position:relative;z-index:2}
 .mod:has(> .mod-link:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
 #modDoneBtn.is-on{background:var(--ok)!important;border-color:var(--ok)!important;color:#fff!important}
-.acc{scroll-margin-top:76px}
+.acc{scroll-margin-top:calc(var(--head-h) + 14px)}
 code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;background:var(--surface-2);padding:1px 5px;border-radius:5px;direction:ltr;display:inline-block}
 
 
@@ -7082,9 +7084,12 @@ const COURSE = {
     var m = byId[id];
     if (!m) { location.hash = "#/"; return; }
     var s = secById[m.sec] || (function () { var t = topSecById(m.sec); return t ? { no: "", ar: t.ar, en: t.en } : { no: "", ar: "", en: "" }; })();
-    var list = modListFor(m.sec), index = (SEC_INDEX[m.sec] || {});
-    var idx = index[id];
-    var prev = list[idx - 1], next = list[idx + 1];
+    var list = modListFor(m.sec);
+    if (!list.length) list = MODS.indexOf(m) > -1 ? MODS : ALL_MODS.filter(function (x) { return x.sec === m.sec; });
+    var idx = -1;
+    for (var li = 0; li < list.length; li++) { if (list[li].id === m.id) { idx = li; break; } }
+    var prev = idx > 0 ? list[idx - 1] : null;
+    var next = (idx > -1 && idx < list.length - 1) ? list[idx + 1] : null;
     var modQs = QS.filter(function (q) { return q.m === id; });
 
     var html = "";
