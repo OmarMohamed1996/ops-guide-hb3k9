@@ -7191,10 +7191,12 @@ const COURSE = {
         '<p class="src">' + esc(m.srcNote || "محتوى من إدارة الفرع، مش من الدليل المطبوع.") + "</p></div>";
     }
 
-    html += '<div class="pager">';
-    html += prev ? '<a href="#/module/' + prev.id + '"><span class="lbl">الوحدة السابقة</span><span class="t">' + esc(prev.ar) + "</span></a>" : '<a class="disabled"><span class="lbl">الوحدة السابقة</span><span class="t">—</span></a>';
-    html += next ? '<a class="next" href="#/module/' + next.id + '"><span class="lbl">الوحدة التالية</span><span class="t">' + esc(next.ar) + "</span></a>" : '<a class="next disabled"><span class="lbl">الوحدة التالية</span><span class="t">—</span></a>';
-    html += "</div>";
+    if (prev || next) {
+      html += '<div class="pager">';
+      if (prev) html += '<a href="#/module/' + prev.id + '"><span class="lbl">الوحدة السابقة</span><span class="t">' + esc(prev.ar) + "</span></a>";
+      if (next) html += '<a class="next" href="#/module/' + next.id + '"><span class="lbl">الوحدة التالية</span><span class="t">' + esc(next.ar) + "</span></a>";
+      html += "</div>";
+    }
 
     var view = $("#view-module");
     view.innerHTML = html;
