@@ -5808,8 +5808,8 @@ const COURSE = {
   function renderProgress() {
     var v = videoMods(), n = doneCount(), pct = progressPct();
     var pt = $("#progPct"), pb = $("#progBar"), tx = $("#progTxt"), nm = $("#progName"), mp = $("#modPct");
-    if (mp) mp.textContent = pct + "%";
-    if (pt) pt.textContent = pct + "%";
+    if (mp) mp.innerHTML = "<bdi>" + pct + "%</bdi>";
+    if (pt) pt.innerHTML = "<bdi>" + pct + "%</bdi>";
     if (pb) pb.style.width = pct + "%";
     if (tx) tx.textContent = n + " من " + v.length + " وحدة مكتملة";
     if (nm) nm.textContent = displayName();
@@ -6560,7 +6560,7 @@ const COURSE = {
     }
     html += "</div></div>";
 
-    html += '<div class="my-strip"><span>تقدمك في الدليل: <b id="modPct">' + progressPct() + '%</b></span><span class="dotsep"></span>' +
+    html += '<div class="my-strip"><span>تقدمك في الدليل: <b id="modPct"><bdi>' + progressPct() + '%</bdi></b></span><span class="dotsep"></span>' +
       '<span id="stripState">' + (isDone(m.id)
         ? '<span class="ok">الوحدة دي مكتملة ✓</span>'
         : (m.quiz && m.quiz.length ? "الوحدة دي لسه — كمّل الاختبار تحت" : "الوحدة دي لسه — علّمها كمقروء لما تخلص")) + "</span></div>";
