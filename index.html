@@ -5915,10 +5915,31 @@ const COURSE = {
     { id: "acc", ar: "إكسيسوارات", en: "Accessories", subs: [] },
     { id: "materials", ar: "الخامات", en: "Fabrics", subs: [{ id: "summer", ar: "خامات صيفي", en: "Summer fabrics" }, { id: "winter", ar: "خامات شتوي", en: "Winter fabrics" }] }
   ];
+  /* عزل الأرقام والرموز اللاتينية جوه النص العربي عشان الـbidi ما يقلبهاش */
+  var NUM_RE = /[A-Za-z0-9\u0660-\u0669]+(?:[\u2013\u2014\/-][A-Za-z0-9\u0660-\u0669]+)*[%\u066a]?/g;
+  var DIG_RE = /[0-9\u0660-\u0669]/;
+  function numIso(str) {
+    if (str == null) return str;
+    return String(str).replace(NUM_RE, function (tok) {
+      return DIG_RE.test(tok) ? "<bdi>" + tok + "</bdi>" : tok;
+    });
+  }
+  function isoMod(m) {
+    ["summary", "why"].forEach(function (k) { if (typeof m[k] === "string") m[k] = numIso(m[k]); });
+    ["plain", "steps", "rules", "cases", "mistakes"].forEach(function (k) {
+      if (m[k] && m[k].length) m[k] = m[k].map(numIso);
+    });
+    (m.videos || []).forEach(function (v) {
+      if (v.summary) v.summary = numIso(v.summary);
+      if (v.steps && v.steps.length) v.steps = v.steps.map(numIso);
+    });
+  }
   function pkNode(id) {
     for (var i = 0; i < PK_TREE.length; i++) if (PK_TREE[i].id === id) return PK_TREE[i];
     return null;
   }
+  PKMODS.forEach(isoMod);
+
   function pkMods(sub, leaf) {
     return PKMODS.filter(function (m) {
       var p = m.path || [];
