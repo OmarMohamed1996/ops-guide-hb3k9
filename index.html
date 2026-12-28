@@ -5994,6 +5994,444 @@ const COURSE = {
 
 
   /* ================= بنك الأسئلة ================= */
+  sahla: [
+    {
+      id: "sl01", no: 1, sec: "sahla",
+      ar: "وحدة العمليات (Operations): إيه اللي فيها", en: "Operations Module — Overview",
+      summary: "العمليات هي اللي بتدير حركة المنتجات جوه الفرع: تحويلات، استلام، باركود، تجهيز طلبات، طباعة باركود، وطرود.",
+      srcs: [ { p: 2, img: "pages/sahla/s02.jpg", tag: "وحدة العمليات والقائمة" } ],
+      plain: [
+        "من الشاشة الرئيسية في تطبيق سهلة بتدوس على Operations، فتلاقي مجموعة المهام اللي بتدير حركة المنتجات جوه الفرع. كل مهمة من المهام دي ليها شريحة لوحدها في القسم ده.",
+        "المهام اللي في القائمة: التحويلات المجمعة (Batch Transfers)، التحويلات الفردية (Transfers)، الاستلام (Receive)، الباركود (Barcode)، تجهيز طلبات الفرع (Store Picking)، تجهيز إعادة التغذية (Replenish Prep)، طباعة الباركود (Print Barcode)، والطرود (Packages).",
+        "وفي القائمة كمان Car Sheet لمتابعة التسليم مع التحويلات والطرود، ومفيش له شريحة شرح في العرض. وأداة RFID موجودة على نفس الشاشة تحت MORE TOOLS، وليها قسم لوحده في المنصة."
+      ],
+      steps: [
+        "افتح تطبيق سهلة من الشاشة الرئيسية.",
+        "دوس Operations.",
+        "اختار المهمة اللي محتاجها من القائمة."
+      ],
+      rules: [
+        "كل مهام العمليات بتتفتح من نفس القائمة، والرجوع لأي شاشة من سهم الرجوع.",
+        "Car Sheet مذكور في القائمة بس مش مشروح في العرض، فلو محتاجه اسأل إدارة الفرع."
+      ]
+    },
+    {
+      id: "sl02", no: 2, sec: "sahla",
+      ar: "التحويلات المجمعة (Batch Transfers)", en: "Batch Transfers",
+      summary: "لنقل كميات كبيرة من المنتجات بين المواقع، زي من المخزن للفرع، على دفعات (Batches).",
+      srcs: [ { p: 3, img: "pages/sahla/s03.jpg", tag: "شاشة Batch Transfers" } ],
+      plain: [
+        "التحويلات المجمعة بتستخدم لإدارة وتنفيذ نقل كميات كبيرة من المنتجات بين المواقع، زي من المخزن إلى الفرع، على شكل دفعات.",
+        "الشاشة بتفتح على قائمة الدفعات، وفوق فيها بحث بالاسم، وعلى اليمين زرار التلات نقط بيفتح أنواع الدفعات: Online Order، أو Unposted Batches، أو Posted Batches."
+      ],
+      steps: [
+        "افتح Batch Transfers من قائمة العمليات.",
+        "دوس التلات نقط اللي فوق على اليمين.",
+        "اختار نوع الدفعة: Online Order أو Unposted Batches أو Posted Batches.",
+        "ابحث باسم الدفعة لو عايز توصل لواحدة معينة."
+      ],
+      rules: [
+        "لو الشاشة قالت No batches match your filters، غيّر الفلتر أو كلمة البحث قبل ما تحاول تاني."
+      ]
+    },
+    {
+      id: "sl03", no: 3, sec: "sahla",
+      ar: "التحويلات الفردية (Transfers)", en: "Transfers",
+      summary: "متابعة وإدارة التحويلات الفردية: البحث عن تحويل، إنشاء تحويل جديد، ومراجعة القوائم المتاحة.",
+      srcs: [ { p: 4, img: "pages/sahla/s04.jpg", tag: "شاشة Transfers" } ],
+      plain: [
+        "التحويلات الفردية للتحويلات اللي بتتعمل واحدة واحدة، مش على دفعات: تقدر تبحث عن تحويل باسمه، أو تنشئ تحويل جديد، وتراجع القوائم المتاحة.",
+        "الشاشة فيها بحث Search transfer by name، وزرار + لإضافة تحويل جديد، وأيقونة الفلاتر على اليمين.",
+        "ملاحظة على الصورة: لقطة الشاشة اللي في العرض ظهرت فيها رسالة Session expired، لأن الجلسة كانت منتهية وقت التصوير. الخطوات اللي فوق هي الصح، ولو الرسالة دي ظهرت لك في الفرع اخرج وادخل تاني وجرب."
+      ],
+      steps: [
+        "افتح العمليات (Operations).",
+        "اختار Transfers.",
+        "ابحث عن التحويل باسمه من Search transfer by name.",
+        "دوس + لإضافة تحويل جديد، أو استخدم الفلاتر من الأيقونة اللي فوق على اليمين."
+      ],
+      rules: [
+        "التحويلات الفردية للتحويل الواحد، والكميات الكبيرة بتتعمل من Batch Transfers."
+      ]
+    },
+    {
+      id: "sl04", no: 4, sec: "sahla",
+      ar: "الاستلام (Receive)", en: "Receive",
+      summary: "استلام الكميات الداخلة للفرع من المخزن أو من فرع تاني، وتسجيلها في مواقع التخزين (Bins).",
+      srcs: [ { p: 5, img: "pages/sahla/s05.jpg", tag: "شاشة Receive" } ],
+      plain: [
+        "الاستلام بيستخدم لاستلام الكميات اللي جاية للفرع من المخزن أو من فرع تاني، وإدخالها على النظام وتسجيلها في مواقع التخزين (Bins).",
+        "من داخل الشاشة بتدور على رقم أو اسم الاستلام (Receipt)، تختاره، وبعدها تبدأ تسجيل الكميات وتوزيعها على مواقع التخزين.",
+        "ملاحظة على الصورة: لقطة الشاشة اللي في العرض طلع فيها خطأ تقني (Session expired) وقت التصوير، وده مش جزء من الخطوات."
+      ],
+      steps: [
+        "افتح Receive من قائمة العمليات.",
+        "ابحث عن رقم أو اسم الاستلام المطلوب (Receipt).",
+        "اختار الاستلام عشان تبدأ التسجيل.",
+        "سجّل الكميات ووزّعها على مواقع التخزين (Bins)."
+      ],
+      rules: [
+        "الاستلام بيتسجل على مواقع التخزين، مش على الفرع بشكل عام."
+      ]
+    },
+    {
+      id: "sl05", no: 5, sec: "sahla",
+      ar: "الباركود (Barcode)", en: "Barcode",
+      summary: "مسح باركود المنتج لمعرفة مكانه في الفرع، أو مسح باركود الموقع لمعرفة المنتجات اللي فيه.",
+      srcs: [ { p: 6, img: "pages/sahla/s06.jpg", tag: "شاشة Barcode" } ],
+      plain: [
+        "الباركود بيشتغل في الاتجاهين: تمسح باركود المنتج فتعرف مكانه في الفرع، أو تمسح باركود الموقع فتعرف المنتجات الموجودة فيه.",
+        "الشاشة بتفتح جاهزة للمسح (Ready to scan) من غير أي إعدادات."
+      ],
+      steps: [
+        "افتح Barcode من قائمة العمليات.",
+        "امسح باركود المنتج لمعرفة موقعه.",
+        "أو امسح باركود الموقع لعرض المنتجات اللي فيه."
+      ]
+    },
+    {
+      id: "sl06", no: 6, sec: "sahla",
+      ar: "تجهيز طلبات الفرع (Store Picking)", en: "Store Picking",
+      summary: "تجميع وتجهيز المنتجات المطلوبة من مخزون الفرع لتنفيذ طلبات الفرع (Store Orders).",
+      srcs: [ { p: 7, img: "pages/sahla/s07.jpg", tag: "شاشة Store Picking" } ],
+      plain: [
+        "تجهيز الطلبات بيستخدم لتجميع المنتجات المطلوبة من مخزون الفرع عشان تنفيذ طلبات الفرع (Store Orders).",
+        "الشاشة بتوريك عدد الطلبات المعلقة (Pending) والمكتملة (Done) والإجمالي، وبعدها تبدأ تجهيز الطلب بمسح باركود المنتجات المطلوبة حسب قائمة الطلب.",
+        "ملاحظة على الصورة: لقطة الشاشة اللي في العرض ظهرت فيها رسالة Error loading items (Session expired) وقت التصوير."
+      ],
+      steps: [
+        "افتح Store Picking من قائمة العمليات.",
+        "شوف حالة الطلبات: Pending و Done والإجمالي.",
+        "ابدأ تجهيز الطلب بمسح باركود المنتجات المطلوبة حسب قائمة الطلب."
+      ],
+      rules: [
+        "الطلب ما يتقفلش غير لما كل الأصناف المطلوبة تتجمع."
+      ]
+    },
+    {
+      id: "sl07", no: 7, sec: "sahla",
+      ar: "تجهيز إعادة التغذية (Replenish Prep)", en: "Replenish Prep",
+      summary: "تجهيز قوائم إعادة التغذية اليومية والمنتجات الجديدة والقوائم المؤجلة، صنف صنف.",
+      srcs: [ { p: 8, img: "pages/sahla/s08.jpg", tag: "شاشة Replenish Prep" } ],
+      plain: [
+        "تجهيز إعادة التغذية بيجهّز قوائم تغذية الفرع: القائمة اليومية (Daily)، والمنتجات الجديدة (New arrivals)، والقوائم المؤجلة (Snoozed).",
+        "أول ما تفتح الشاشة بتأكد الفرع المطلوب، وبعدها تختار نوع القائمة، وتقدر تبحث باسم المنتج أو الموديل أو الباركود.",
+        "أول تحميل للفرع ممكن ياخد حوالي دقيقة، وده طبيعي."
+      ],
+      steps: [
+        "افتح Replenish Prep من قائمة العمليات.",
+        "اتأكد من الفرع المطلوب (مثال: Cairo Festival).",
+        "اختار نوع القائمة: Daily أو New arrivals أو Snoozed.",
+        "ابحث باسم المنتج أو الموديل أو الباركود لبدء التجهيز."
+      ]
+    },
+    {
+      id: "sl08", no: 8, sec: "sahla",
+      ar: "طباعة الباركود (Print Barcode)", en: "Print Barcode",
+      summary: "طباعة باركود الأصناف باختيار قائمة الأسعار ونوع الطباعة: سعر بعد الخصم أو سعر محدَّث.",
+      srcs: [ { p: 9, img: "pages/sahla/s09.jpg", tag: "شاشة Print Barcode" } ],
+      plain: [
+        "طباعة الباركود بتطبع لاصق الباركود للأصناف، وبتختار قائمة الأسعار المناسبة ونوع الطباعة.",
+        "بعد ما تختار قائمة الأسعار (Pricing List) بتحدد النوع: Discount Price لطباعة باركود بالسعر بعد الخصم، أو Change Price لطباعة باركود بالسعر المحدَّث."
+      ],
+      steps: [
+        "افتح Print Barcode من قائمة العمليات.",
+        "اختار قائمة الأسعار (Pricing List) المطلوبة.",
+        "حدد نوع الطباعة: Discount Price أو Change Price."
+      ],
+      rules: [
+        "اختار قائمة الأسعار الصح قبل الطباعة، لأن السعر اللي على اللاصق هو اللي هيتقرأ على الكاشير."
+      ]
+    },
+    {
+      id: "sl09", no: 9, sec: "sahla",
+      ar: "الطرود (Packages)", en: "Packages",
+      summary: "فتح الطرود ومسح باركودها لتسجيل محتوياتها على النظام.",
+      srcs: [ { p: 10, img: "pages/sahla/s10.jpg", tag: "شاشة Packages" } ],
+      plain: [
+        "الطرود بتستخدم لفتح الجزمة (Package) ومسح باركودها عشان تتسجل محتوياتها على النظام.",
+        "الشاشة جاهزة لمسح باركود الطرد اللي بيبدأ بـ PACK/."
+      ],
+      steps: [
+        "افتح Packages من قائمة العمليات.",
+        "امسح باركود الطرد (PACK/...) لفتحه وتسجيل محتوياته."
+      ]
+    },
+    {
+      id: "sl10", no: 10, sec: "sahla",
+      ar: "وحدة RFID: إزاي تفتح الأدوات وإيه اللي فيها", en: "RFID Module — Overview",
+      summary: "أدوات RFID بتتفتح من الشاشة الرئيسية تحت MORE TOOLS، وفيها أدوات الربط والبحث والعد والتحويل والجرد.",
+      srcs: [ { p: 11, img: "pages/sahla/s11.jpg", tag: "أدوات RFID" } ],
+      plain: [
+        "من الشاشة الرئيسية بتدوس RFID تحت MORE TOOLS، فتفتح أدوات RFID. الشاشة بتوريك حالة القارئ (RFID Ready) وحرارة الجهاز (مثال 22 °C).",
+        "الأدوات اللي في القائمة: Link، Assign Multi Tags، Unlink، Show Item، Find Me، RFID Transfer، Batch RFID، Count Model Num، Rack Adjustment، RFID Check، Check Sale، Branch Replenish، Customer Returns، Cycle Count.",
+        "كل أداة ليها شريحة لوحدها في القسم ده، ما عدا Rack Adjustment: العرض بيشرح جرد الرف (Rack Count) واللقطات بتوريه باسم Rack Count. لو الأداة اللي في الفرع اسمها Rack Adjustment، اسأل إدارة الفرع توضح الفرق قبل ما تستخدمها."
+      ],
+      steps: [
+        "من الشاشة الرئيسية دوس RFID تحت MORE TOOLS.",
+        "اتأكد إن القارئ جاهز (RFID Ready).",
+        "اختار الأداة اللي محتاجها."
+      ],
+      rules: [
+        "لو القارئ مش جاهز أو حرارة الجهاز عالية، القراءة مش هتكون صح. اتأكد من الحالة قبل ما تبدأ."
+      ]
+    },
+    {
+      id: "sl11", no: 11, sec: "sahla",
+      ar: "ربط تاج RFID بالمنتج (Link)", en: "Link",
+      summary: "ربط تاج RFID بمنتج معيّن بعد مسح باركود المنتج، عشان يتسجل ويتتبع جوه الفرع.",
+      srcs: [ { p: 12, img: "pages/sahla/s12.jpg", tag: "شاشة Link" } ],
+      plain: [
+        "الربط هو عملية ربط تاج RFID (التاج الإلكتروني) بمنتج معيّن. بعد مسح باركود المنتج، تمسح تاج أو أكتر وتضغط Link، فالمنتج يتسجل على النظام ويتتبع جوه الفرع.",
+        "الفايدة: تسجيل دقيق للمنتجات، تتبع المخزون داخل الفرع، ودقة أعلى في الجرد وأخطاء أقل."
+      ],
+      steps: [
+        "اختار Link من أدوات RFID.",
+        "امسح باركود المنتج.",
+        "امسح تاج RFID (أو أكتر)، وبعدها اضغط Link لإتمام الربط."
+      ],
+      rules: [
+        "لو ربطت التاج بمنتج غلط، استخدم Unlink وشيل الربط قبل ما تربط من جديد."
+      ]
+    },
+    {
+      id: "sl12", no: 12, sec: "sahla",
+      ar: "الربط الجماعي للقطع (Assign Multi Tags)", en: "Assign Multi Tags",
+      summary: "ربط عدة تاجات إلكترونية بمجموعة قطع متطابقة في الموديل واللون والمقاس، في عملية واحدة.",
+      srcs: [ { p: 13, img: "pages/sahla/s13.jpg", tag: "شاشة Assign Multi Tags" } ],
+      plain: [
+        "الربط الجماعي بيربط كذا تاج RFID بمجموعة قطع متطابقة في الموديل واللون والمقاس، في عملية واحدة بدل ما تربط كل قطعة لوحدها.",
+        "بعد ما تختار الأداة بيسألك: تستخدم جلسة RFID (RFID session)؟ اختار Yes لو عايز التاجات تتسجل كمان في مسودة Full Cycle RFID، أو No للربط العادي.",
+        "مثال من العرض: الموديل 527529XL147، لون أحمر، مقاس XL، وتلات قطع بنفس المواصفات بتتربط مرة واحدة."
+      ],
+      steps: [
+        "اختار Assign Multi Tags من أدوات RFID.",
+        "اختار Yes, use an RFID session أو No, normal assign.",
+        "امسح تاجات القطع اللي بنفس الموديل واللون والمقاس، وأتمم الربط."
+      ],
+      rules: [
+        "اتأكد إن كل القطع بنفس الموديل واللون والمقاس قبل الربط الجماعي.",
+        "الربط الجماعي بيوفر وقت، بس الربط الفردي أدق لو مش متأكد إن القطع متطابقة."
+      ]
+    },
+    {
+      id: "sl13", no: 13, sec: "sahla",
+      ar: "إلغاء الربط (Unlink)", en: "Unlink",
+      summary: "إزالة ارتباط تاج RFID بمنتج، عشان يتصلح خطأ أو يتعاد استخدام التاج على منتج تاني.",
+      srcs: [ { p: 14, img: "pages/sahla/s14.jpg", tag: "شاشة Unlink" } ],
+      plain: [
+        "إلغاء الربط بيرفع ارتباط تاج RFID من المنتج المسجل عليه، فالمنتج يتفصل عن التاج والتاج يقدر يتستخدم تاني.",
+        "بتدخل الأداة وتمسح التاجات اللي عايز تلغي ربطها واحدة واحدة؛ التاجات بتفضل في القائمة لحد ما تلغي ربطها كلها، وفي زرار Reset و Clear List."
+      ],
+      steps: [
+        "اختار Unlink من أدوات RFID.",
+        "امسح تاج RFID المطلوب (واحد في المرة).",
+        "اضغط Unlink لإتمام العملية."
+      ],
+      rules: [
+        "استخدم Unlink لتصحيح خطأ ربط أو لإعادة استخدام تاج، مش لشيل منتج من المخزون."
+      ]
+    },
+    {
+      id: "sl14", no: 14, sec: "sahla",
+      ar: "عرض الصنف (Show Item)", en: "Show Item",
+      summary: "قراءة تاج RFID وعرض بيانات المنتج المرتبط بيه من النظام.",
+      srcs: [ { p: 15, img: "pages/sahla/s15.jpg", tag: "شاشة Show Item" } ],
+      plain: [
+        "عرض الصنف بيقرأ تاج RFID ويعرض بيانات المنتج المرتبط بالتاج جوه النظام.",
+        "بتضغط على زرار التريجر باستمرار لقراءة التاج، وبعدها بيانات الصنف المرتبطة بيه بتظهر على الشاشة."
+      ],
+      steps: [
+        "اختار Show Item من أدوات RFID.",
+        "اضغط باستمرار على زرار التريجر لقراءة تاج RFID.",
+        "شوف بيانات الصنف المرتبطة بالتاج."
+      ],
+      rules: [
+        "لو التاج مش مربوط بأي منتج، مش هتلاقي بيانات. اربطه الأول من Link."
+      ]
+    },
+    {
+      id: "sl15", no: 15, sec: "sahla",
+      ar: "البحث عن قطعة قريبة (Find Me)", en: "Find Me",
+      summary: "تحديد مكان قطعة مربوطة بتاج RFID قريبة منك، عن طريق باركود المنتج أو الـSKU وقوة إشارة التاج.",
+      srcs: [ { p: 16, img: "pages/sahla/s16.jpg", tag: "شاشة Find Me" } ],
+      plain: [
+        "Find Me بتستخدم للعثور على قطعة أو مخزون مربوط بتاج RFID قريب منك: بتدخل باركود المنتج أو رقم الـSKU، وبعدها الأداة بتقرأ التاجات القريبة وتحدد القطعة المطلوبة.",
+        "الفايدة: توصل للقطعة بسرعة جوه الفرع وتتأكد إن المخزون المربوط بالتاج موجود قريب منك."
+      ],
+      steps: [
+        "افتح RFID واختار Find Me.",
+        "أدخل باركود المنتج أو رقم الـSKU.",
+        "اضغط Load tags للبحث وتحديد القطعة القريبة المرتبطة بالتاج."
+      ]
+    },
+    {
+      id: "sl16", no: 16, sec: "sahla",
+      ar: "نقل التاجات بين المواقع (RFID Transfer)", en: "RFID Transfer",
+      summary: "نقل القطع المربوطة بتاج RFID من موقع لموقع تاني بمسح باركود التحويل أو رقمه المرجعي.",
+      srcs: [ { p: 17, img: "pages/sahla/s17.jpg", tag: "شاشة RFID Transfer" } ],
+      plain: [
+        "RFID Transfer بتستخدم لنقل القطع المربوطة بتاج RFID من موقع (Location) لموقع تاني.",
+        "بتفتح الأداة، وتمسح باركود التحويل (Transfer Barcode) أو رقمه المرجعي، فيتفتح سطور النقل (Move Lines) وتتحدث القطع على المواقع تلقائي."
+      ],
+      steps: [
+        "افتح RFID Transfer.",
+        "امسح باركود التحويل (Transfer Barcode) أو رقمه المرجعي.",
+        "اتأكد إن سطور النقل (Move Lines) اتفتحت واتحدثت على المواقع."
+      ]
+    },
+    {
+      id: "sl17", no: 17, sec: "sahla",
+      ar: "قراءة دفعة (Batch RFID)", en: "Batch RFID",
+      summary: "قراءة دفعة كاملة من القطع والتحقق منها بمسح باركود الدفعة بالقارئ.",
+      srcs: [ { p: 18, img: "pages/sahla/s18.jpg", tag: "شاشة Batch RFID" } ],
+      plain: [
+        "Batch RFID بتستخدم لقراءة والتحقق من كل قطع دفعة (Batch) معينة، بمسح باركود الدفعة بالقارئ."
+      ],
+      steps: [
+        "افتح Batch RFID.",
+        "امسح باركود الدفعة (Batch Barcode) باستخدام الماسح."
+      ]
+    },
+    {
+      id: "sl18", no: 18, sec: "sahla",
+      ar: "عد القطع بالموديل (Count Model Num)", en: "Count Model Num",
+      summary: "عد القطع حسب رقم الموديل، لكل الموديلات أو موديل واحد، وفي كل المواقع أو موقع محدد.",
+      srcs: [ { p: 19, img: "pages/sahla/s19.jpg", tag: "شاشة Count Model Num" } ],
+      plain: [
+        "عد القطع بالموديل بيستخدم لعد قطع المنتج حسب رقم الموديل (Model Number)، وتعرف إجمالي عدد القطع لنفس الموديل، سواء لكل الموديلات أو لموديل محدد زي لون أو مقاس معين.",
+        "بتختار نوع العد: Template لعد كل الموديلات، أو Variant لعد موديل محدد. وتقدر تحدد العد في كل المواقع (All locations)."
+      ],
+      steps: [
+        "افتح Count Model Num.",
+        "اختار نوع العد: Template أو Variant.",
+        "حدد كل المواقع (All locations) لو عايز تعد في كل مكان.",
+        "امسح الباركود لبدء عملية العد."
+      ],
+      rules: [
+        "اختار Template أو Variant الأول، لأن الأداة بترفض مسح الباركود قبل ما النوع يتحدد."
+      ]
+    },
+    {
+      id: "sl19", no: 19, sec: "sahla",
+      ar: "جرد الرف (Rack Count)", en: "Rack Count",
+      summary: "جرد محتويات الرفوف بمسح باركود الرف ثم مسح الكميات الموجودة داخله.",
+      srcs: [ { p: 20, img: "pages/sahla/s20.jpg", tag: "شاشة Rack Count" } ],
+      plain: [
+        "جرد الرف بيستخدم لجرد محتويات الرفوف: بتمسح باركود الرف (Rack Tag)، وبعدها تمسح الكميات الموجودة داخل الرف.",
+        "القائمة بتوريك الرفوف المتاحة في الفرع باسمها وعدد المنتجات في كل رف (مثال: INV-Mall of mansoura-Floor Rack 0001، MOM/Mall of mansoura، 3 products)."
+      ],
+      steps: [
+        "افتح Rack Count (جرد الرف).",
+        "اختار الرف المطلوب من القائمة (مثال: Sky Plaza – Rack 0002).",
+        "امسح ID الموظف.",
+        "امسح الكميات الموجودة داخل الرف.",
+        "راجع البيانات واحفظ عملية الجرد."
+      ],
+      rules: [
+        "الجرد بيتحفظ بعد المراجعة، فاتأكد من الكميات قبل الحفظ."
+      ]
+    },
+    {
+      id: "sl20", no: 20, sec: "sahla",
+      ar: "التحقق من عملية (RFID Check)", en: "RFID Check",
+      summary: "التحقق من بيانات تحويل أو شحنة بمسح باركودها ومسح محتواها بالقارئ والتأكد من التطابق.",
+      srcs: [ { p: 21, img: "pages/sahla/s21.jpg", tag: "شاشة RFID Check" } ],
+      plain: [
+        "التحقق بيستخدم لمطابقة بيانات التحويل أو الشحنة: بتمسح باركود التحويل، وبعدها تمسح محتوى الشحنة بقارئ RFID، والنظام بيقارن ويتأكد من التطابق.",
+        "بتختار نوع العملية اللي عايز تتحقق منها: Package (شحنة) أو Transfer (تحويل)، وبعدها تختار نوع العملية من القائمة (مثال: Cairo Festival: Internal Transfers).",
+        "الـID بتاع الموظف لازم يتقرأ من الكارنيه بالقارئ، مش يتكتب بالإيد، وبيتطلب كل مرة التطبيق يتفتح."
+      ],
+      steps: [
+        "افتح RFID Check.",
+        "امسح ID الموظف.",
+        "اختار نوع العملية: Package أو Transfer.",
+        "امسح باركود التحويل.",
+        "امسح محتوى الشحنة بجهاز RFID.",
+        "راجع البيانات واتأكد من تطابقها، وبعدها اعتمد العملية."
+      ],
+      rules: [
+        "ID الموظف بيتقرأ بالباركود من الكارنيه، والكتابة بالإيد مش مسموحة."
+      ]
+    },
+    {
+      id: "sl21", no: 21, sec: "sahla",
+      ar: "القطع المخفضة (Check Sale)", en: "Check Sale",
+      summary: "التحقق من حالة التخفيضات: عدد الأصناف اللي عليها خصم والأصناف اللي بدون خصم في قائمة أسعار معينة.",
+      srcs: [ { p: 22, img: "pages/sahla/s22.jpg", tag: "شاشة Check Sale" } ],
+      plain: [
+        "Check Sale بتتحقق من التخفيضات على المنتجات: بتعرف الأصناف اللي عليها خصم والأصناف اللي بدون خصم.",
+        "بتختار قائمة الأسعار (Pricing List) اللي عايز تتحقق منها، والنتيجة بتظهر في عمودين: Sale بعدد الأصناف المخفضة، و No sale بعدد الأصناف بدون تخفيض."
+      ],
+      steps: [
+        "افتح Check Sale.",
+        "اختار قائمة الأسعار (Pricing List) اللي عايز تتحقق منها.",
+        "اقرأ النتيجة في العمودين: Sale و No sale."
+      ],
+      rules: [
+        "اختار قائمة الأسعار الأول، لأن النتيجة بتتحسب على القائمة اللي مختارة."
+      ]
+    },
+    {
+      id: "sl22", no: 22, sec: "sahla",
+      ar: "تزويد الفرع (Branch Replenish)", en: "Branch Replenish",
+      summary: "متابعة إعادة تزويد الفرع بالمنتجات يومي بيوم، ومعالجة المنتجات الجديدة الواردة، بمسح التاجات بالقارئ.",
+      srcs: [ { p: 23, img: "pages/sahla/s23.jpg", tag: "شاشة Branch Replenish" } ],
+      plain: [
+        "تزويد الفرع بيمتابع عملية إعادة تزويد الفرع بالمنتجات بشكل يومي، أو معالجة المنتجات الجديدة الواردة (New arrivals).",
+        "بتختار الفرع (مثال: Cairo Festival)، وبعدها تمسح محتويات المخزن وتمسح محتويات الفلور، وتختار نوع العملية: Daily أو New arrivals أو Snoozed.",
+        "تقدر تبحث أو تصفّي بالقسم (Men، Women، Girls، Boys) أو بالاسم أو الموديل أو الباركود، وبعدها تختار المنتج المطلوب وتمسحه (Scan) لبدء عملية التزويد."
+      ],
+      steps: [
+        "افتح Branch Replenish.",
+        "امسح محتويات المخزن.",
+        "امسح محتويات الفلور.",
+        "اختار نوع العملية: Daily أو New arrivals أو Snoozed.",
+        "ابحث أو صفّي، واختار المنتج المطلوب وامسحه لبدء التزويد."
+      ]
+    },
+    {
+      id: "sl23", no: 23, sec: "sahla",
+      ar: "مرتجعات العملاء (Customer Returns)", en: "Customer Returns",
+      summary: "استلام المنتجات المرتجعة من العملاء وتسجيلها على النظام بمسح تاج RFID، في مهمة جديدة لكل عملية.",
+      srcs: [ { p: 24, img: "pages/sahla/s24.jpg", tag: "شاشة Customer Returns" } ],
+      plain: [
+        "مرتجعات العملاء بتستخدم لاستلام ومعالجة المنتجات المرجعة من العملاء وتسجيلها على النظام باستخدام RFID.",
+        "بتعمل مهمة جديدة (New task)، وبعدها تمسح ID الموظف، وبعدها تمسح علامة RFID المرتجعة. الشاشة بتوريك عدد المرتجع (Returned) والمستلم (Received) والناقص (Missing)."
+      ],
+      steps: [
+        "افتح Customer Returns.",
+        "اضغط New task.",
+        "امسح ID الموظف.",
+        "امسح علامة RFID المرتجعة.",
+        "عند الانتهاء اضغط Finish."
+      ],
+      rules: [
+        "كل عملية استرجاع بتتعمل في مهمة لوحدها (New task)، و Finish بيقفل المهمة."
+      ]
+    },
+    {
+      id: "sl24", no: 24, sec: "sahla",
+      ar: "الجرد الدوري (Cycle Count)", en: "Cycle Count",
+      summary: "جرد المخزون داخل الرفوف بقارئ RFID والباركود، مع تحديد الموديلات أو الفئة أو السوالب قبل بدء الجرد.",
+      srcs: [ { p: 25, img: "pages/sahla/s25.jpg", tag: "شاشة Cycle Count" } ],
+      plain: [
+        "الجرد الدوري بيستخدم لعد المخزون داخل الرفوف بقارئ RFID والباركود، للتأكد إن الكميات الفعلية مطابقة للنظام.",
+        "بتعمل جرد جديد (New Cycle Count)، وتمسح ID الموظف، وبعدها تحدد الموديلات اللي عايز تجردها سواء بالمصنع (Model) أو الموسم (Season) أو الفئة (Category) أو السوالب (Negative stock).",
+        "الفلاتر بتتجمع بـAND، والقيم المختلفة لنفس الفلتر معناها أي واحدة منها. لازم تختار فلتر واحد على الأقل أو All Saleable Products."
+      ],
+      steps: [
+        "افتح Cycle Count.",
+        "اعمل New Cycle Count.",
+        "امسح ID الموظف.",
+        "حدد الموديلات أو الفئة أو الموسم أو السوالب المطلوبة.",
+        "ابدأ الجرد (Start Cycle Count)."
+      ],
+      rules: [
+        "الفلاتر بتتجمع بـAND، فلازم تختار فلتر واحد على الأقل أو All Saleable Products قبل ما تبدأ."
+      ]
+    }
+  ],
   questions: [
     { id: "q1",  m: "m1",  q: "الفرع بيفتح الساعة 10:00 — أول سيشين تتفتح إمتى؟", a: "قاعدة الدليل المطبوعة (صفحة 3، بند 12): فتح أول سيشين بحد أقصى 15 دقيقة قبل مواعيد التداول. وبعدها مثال تشغيلي من الفرع، مش نص الدليل: لو الفرع بيفتح 10:00، تفتح أول سيشين قبل 9:45." },
     { id: "q2",  m: "m1",  q: "كام شخص لازم يفتح الفرع؟", a: "شخصين على الأقل، سواء للفتح أو للقفل." },
@@ -6111,14 +6549,15 @@ const COURSE = {
   var PKMODS = COURSE.pk || [];
   var DMODS = COURSE.jd || [];
   var KMODS = COURSE.kpis || [];
-  var ALL_MODS = MODS.concat(CMODS).concat(JMODS).concat(EMODS).concat(DMODS).concat(KMODS).concat(PKMODS);
+  var SLMODS = COURSE.sahla || [];
+  var ALL_MODS = MODS.concat(CMODS).concat(JMODS).concat(EMODS).concat(DMODS).concat(KMODS).concat(PKMODS).concat(SLMODS);
   var QS = COURSE.questions;
   var SECS = COURSE.sections;
   var byId = {}, secById = {}, qById = {};
   ALL_MODS.forEach(function (m) { byId[m.id] = m; });
   SECS.forEach(function (s) { secById[s.id] = s; });
   QS.forEach(function (q) { qById[q.id] = q; });
-  var SEC_MODS = { ops: MODS, cashier: CMODS, journey: JMODS, email: EMODS, jd: DMODS, kpis: KMODS, pk: PKMODS };
+  var SEC_MODS = { ops: MODS, cashier: CMODS, journey: JMODS, email: EMODS, jd: DMODS, kpis: KMODS, pk: PKMODS, sahla: SLMODS };
   var MOD_INDEX = {};
   ALL_MODS.forEach(function (m, i) { MOD_INDEX[m.id] = i; });
   var SEC_INDEX = {};
@@ -6417,7 +6856,7 @@ const COURSE = {
     var vids = videoList(m);
     if (vids.length > 1) chips += '<span class="chip video">فيديو × ' + vids.length + "</span>";
     else if (vids.length) chips += '<span class="chip video">فيديو ' + esc(m.len || vids[0].len || "") + "</span>";
-    else chips += '<span class="chip">الفيديو قريبًا</span>';
+    else chips += '<span class="chip">' + ((m.sec === "sahla" && m.srcs && m.srcs.length) ? "شرح بالصور" : "الفيديو قريبًا") + "</span>";
     if (m.quiz && m.quiz.length) {
       var res = quizRes(m.id);
       chips += '<span class="quiz-chip chip' + (isDone(m.id) ? " ready" : "") + '">' +
@@ -6444,7 +6883,7 @@ const COURSE = {
     { id: "pk", ar: "PK", en: "Product Knowledge", desc: "معرفة المنتج: حريمي، رجالي، أطفالى، وإكسيسوارات — وداخل كل قسم داخلي وخارجي — ومعاهم فولدر الخامات.", ready: true },
     { id: "odoo", ar: "Odoo", en: "", ready: false },
     { id: "vm", ar: "VM", en: "", ready: false },
-    { id: "sahla", ar: "Sahla", en: "", ready: false },
+    { id: "sahla", ar: "Sahla", en: "تطبيق سهلة", ready: SLMODS.length > 0, desc: "شرح تطبيق سهلة (SAHLA – 2S Application): وحدة العمليات ووحدة RFID، خطوة بخطوة بالمصري، من العرض اللي إدارة الفرع عملته." },
     { id: "allin", ar: "Allin", en: "", ready: false },
     { id: "visits", ar: "2s visits", en: "", ready: false },
     { id: "cashier", ar: "Cashier", en: "خطوات البيع والاستبدال", desc: "خطوات البيع والاستبدال والاسترجاع. المحتوى من إدارة الفرع، والفيديوهات هتتضاف لما توصل.", ready: true },
@@ -6489,6 +6928,10 @@ const COURSE = {
     return null;
   }
   PKMODS.forEach(isoMod);
+  SLMODS.forEach(isoMod);
+  SLMODS.forEach(function (m) {
+    if (!m.srcNote) m.srcNote = "من عرض سهلة (SAHLA – 2S Application) اللي إدارة الفرع عملته. الشرح هنا تدريبي ومبني على نفس العرض.";
+  });
 
   function pkMods(sub, leaf) {
     return PKMODS.filter(function (m) {
@@ -7065,6 +7508,28 @@ const COURSE = {
     return h;
   }
 
+  /* بلوك شريحة عرض سهلة: الشريحة الأصلية، بعدها الشرح بالمصري */
+  function slSrcBlock(m) {
+    var list = m.srcs || [];
+    var h = "";
+    if (list.length) {
+      h += '<div class="srcpage">';
+      h += '<div class="stepbar"><span class="stepno">1</span> شريحة العرض الأصلية</div>';
+      list.forEach(function (sp) {
+        h += '<div class="sp-head"><span>شريحة <span dir="ltr">' + esc(String(sp.p || "")) + '</span> من عرض سهلة</span>' +
+          (sp.tag ? '<span class="pgno">' + esc(sp.tag) + "</span>" : "") + "</div>";
+        h += '<a class="sp-img" href="' + esc(sp.img) + '" target="_blank" rel="noopener"><img loading="lazy" src="' + esc(sp.img) + '" alt="' + esc(sp.alt || ("شريحة " + (sp.p || "") + " من عرض سهلة")) + '"></a>';
+      });
+      h += '<p class="formhint">الصورة دي شريحة العرض زي ما هي. على الموبايل اضغط عليها تفتح بالحجم الكامل، والشرح المكتوب تحت بيغطي نفس الخطوات.</p>';
+      h += "</div>";
+    }
+    h += '<div class="srcpage"><div class="sptext"><div class="col"><h4><span class="stepno">2</span> الشرح <span class="tagline">بالمصري، من نفس الشريحة</span></h4><div class="ar">';
+    if (m.summary) h += '<p class="lead">' + m.summary + "</p>";
+    if (m.plain && m.plain.length) h += m.plain.map(function (x) { return "<p>" + x + "</p>"; }).join("");
+    h += "</div></div></div></div>";
+    return h;
+  }
+
   function plainBlock(m) {
     if (!m.plain || !m.plain.length) return "";
     return '<div class="plainbox"><h3><span class="stepno">5</span><span class="ic">' + IC.info + "</span>بالمصري البسيط: الغرض من الإجراء وإيه اللي عليك</h3>" +
@@ -7101,7 +7566,7 @@ const COURSE = {
     var mvids = videoList(m);
     if (mvids.length > 1) html += '<span class="chip video">فيديو × ' + mvids.length + "</span>";
     else if (mvids.length) html += '<span class="chip video">فيديو ' + esc(m.len || mvids[0].len || "") + "</span>";
-    else html += '<span class="chip">الفيديو قريبًا</span>';
+    else html += '<span class="chip">' + ((m.sec === "sahla" && m.srcs && m.srcs.length) ? "شرح بالصور" : "الفيديو قريبًا") + "</span>";
     if (m.pages) html += '<span class="chip">صفحة <span dir="ltr">' + esc(m.pages) + "</span> في الدليل</span>";
     if (m.sop) html += '<span class="chip">بند <span dir="ltr">' + esc(m.sop) + "</span> في الدليل</span>";
     if (m.quiz && m.quiz.length) {
@@ -7118,10 +7583,14 @@ const COURSE = {
         ? '<span class="ok">الوحدة دي مكتملة ✓</span>'
         : (m.quiz && m.quiz.length ? "الوحدة دي لسه — كمّل الاختبار تحت" : "الوحدة دي لسه — علّمها كمقروء لما تخلص")) + "</span></div>";
 
-    html += srcBlock(m);
-    html += pkSrcBlock(m);
-    html += videoBlock(m);
-    if (!(m.srcs || m.src)) html += plainBlock(m);
+    if (m.sec === "sahla") {
+      html += slSrcBlock(m);
+    } else {
+      html += srcBlock(m);
+      html += pkSrcBlock(m);
+      html += videoBlock(m);
+      if (!(m.srcs || m.src)) html += plainBlock(m);
+    }
     html += formsBlock(m);
 
     if (m.scenes && m.scenes.length) {
