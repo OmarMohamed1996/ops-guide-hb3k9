@@ -7588,7 +7588,7 @@ const COURSE = {
     var html = "";
     html += '<div class="mod-head">';
     html += '<div class="backrow"><a href="#/sec/' + (m.sec || "ops") + '">كل الوحدات</a><a href="#/">كل الأقسام</a></div>';
-    html += '<div class="kicker"><span>' + esc(s.no + ") " + (s.ar || "")) + '</span><span class="dot"></span><span>' + esc(s.en || "") + "</span></div>";
+    html += '<div class="kicker"><span>' + esc((s.no ? s.no + ") " : "") + (s.ar || "")) + '</span><span class="dot"></span><span>' + esc(s.en || "") + "</span></div>";
     html += "<h1>" + esc(m.ar) + "</h1><div class=\"en\">" + esc(m.en) + "</div>";
     html += '<div class="tags">';
     var mvids = videoList(m);
